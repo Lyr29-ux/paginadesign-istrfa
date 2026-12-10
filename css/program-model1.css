@@ -1,0 +1,594 @@
+/* ===== Modelo 1 para páginas de carreras ===== */
+.program-page {
+    padding-bottom: 4rem
+}
+
+.program-hero {
+    background: #0c0c0f;
+    color: #fff;
+    position: relative;
+    overflow: hidden;
+    border-bottom: 6px solid var(--yellow,#f1c40f)
+}
+
+.program-hero .wrap {
+    display: grid;
+    grid-template-columns: 1.05fr .95fr;
+    gap: 2rem;
+    align-items: stretch;
+    padding: 2.4rem 0
+}
+
+.program-copy {
+    padding: 1rem 0 1.5rem;
+    position: relative;
+    z-index: 2
+}
+
+.program-copy .crumb {
+    color: #e8c94b;
+    font-size: .9rem;
+    margin-bottom: 1.25rem
+}
+
+.program-copy .crumb a {
+    color: #e8c94b
+}
+
+.program-copy .eyebrow {
+    display: inline-block;
+    letter-spacing: .16em;
+    font-size: .78rem;
+    font-weight: 800;
+    color: #ffd84a;
+    margin-bottom: 1rem
+}
+
+.program-copy h1 {
+    font-size: clamp(2.3rem,5vw,4.4rem);
+    line-height: .95;
+    margin: 0 0 1rem;
+    font-weight: 900;
+    max-width: 11ch
+}
+
+.program-copy h1 span {
+    color: var(--yellow,#f1c40f)
+}
+
+.program-copy p {
+    font-size: 1.1rem;
+    line-height: 1.7;
+    max-width: 40rem;
+    color: #ececec;
+    margin: 0 0 1.5rem
+}
+
+.program-actions {
+    display: flex;
+    gap: .9rem;
+    flex-wrap: wrap
+}
+
+.program-hero-media {
+    position: relative;
+    min-height: 330px;
+    border-radius: 0 0 0 2rem;
+    overflow: hidden;
+    box-shadow: 0 24px 60px rgba(0,0,0,.35)
+}
+
+.program-hero-media img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block
+}
+
+.program-hero-media::before,.program-hero-media::after {
+    content: "";
+    position: absolute;
+    left: -2rem;
+    top: -2rem;
+    bottom: -2rem;
+    width: 2.2rem;
+    transform: skewX(-20deg);
+    z-index: 2
+}
+
+.program-hero-media::before {
+    background: #d80027;
+    box-shadow: 2.5rem 0 0 #f5d10d
+}
+
+.program-facts {
+    margin-top: -2rem;
+    position: relative;
+    z-index: 4;
+    display: grid;
+    grid-template-columns: repeat(4,minmax(0,1fr));
+    gap: 1rem
+}
+
+.program-fact {
+    background: #fff;
+    border-radius: 1rem;
+    padding: 1.05rem 1rem;
+    box-shadow: 0 18px 40px rgba(13,14,18,.12);
+    border: 1px solid #ececec;
+    display: flex;
+    gap: .85rem;
+    align-items: flex-start
+}
+
+.program-fact-icon {
+    width: 2.6rem;
+    height: 2.6rem;
+    flex: 0 0 2.6rem;
+    border-radius: 999px;
+    background: rgba(241,196,15,.15);
+    display: grid;
+    place-items: center;
+    color: #d6a800;
+    font-weight: 800
+}
+
+.program-fact span {
+    display: block;
+    font-size: .74rem;
+    font-weight: 800;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    color: #7a7a7a;
+    margin-bottom: .32rem
+}
+
+.program-fact strong {
+    display: block;
+    font-size: 1rem;
+    line-height: 1.35;
+    color: #111
+}
+
+.program-fact small,.program-fact a {
+    display: inline-block;
+    color: #4c4c4c;
+    font-size: .92rem;
+    line-height: 1.45
+}
+
+.program-shell {
+    padding-top: 2.2rem
+}
+
+.program-grid {
+    display: grid;
+    grid-template-columns: 1.3fr .95fr;
+    gap: 1.3rem;
+    align-items: start
+}
+
+.program-card {
+    background: #fff;
+    border-radius: 1.2rem;
+    padding: 1.4rem;
+    border: 1px solid #ececec;
+    box-shadow: 0 18px 45px rgba(18,22,28,.06)
+}
+
+.program-card h2,.program-card h3 {
+    margin: 0 0 .8rem;
+    color: #111;
+    line-height: 1.15
+}
+
+.program-card p {
+    color: #333;
+    line-height: 1.75;
+    margin: .2rem 0
+}
+
+.section-tag {
+    display: inline-block;
+    margin-bottom: .7rem;
+    color: #d2002a;
+    font-weight: 800;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+    font-size: .75rem
+}
+
+.skills-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    gap: .75rem
+}
+
+.skills-list li {
+    position: relative;
+    padding-left: 1.5rem;
+    line-height: 1.6;
+    color: #222
+}
+
+.skills-list li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    top: .05rem;
+    color: #f1b900;
+    font-weight: 900
+}
+
+.degree-banner {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 1rem;
+    align-items: center;
+    background: linear-gradient(90deg,#fff5cf 0,#fff8de 55%,#fff 100%);
+    border: 1px solid #f3dfa1;
+    border-radius: 1rem;
+    padding: 1rem 1.2rem;
+    margin: 1.2rem 0
+}
+
+.degree-badge {
+    width: 2.8rem;
+    height: 2.8rem;
+    border-radius: 999px;
+    background: #f5d10d;
+    display: grid;
+    place-items: center;
+    font-weight: 900;
+    color: #111
+}
+
+.program-table-wrap {
+    overflow: auto
+}
+
+.program-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 600px
+}
+
+.program-table th,.program-table td {
+    padding: .82rem .8rem;
+    border-bottom: 1px solid #ececec;
+    text-align: left;
+    vertical-align: top
+}
+
+.program-table th {
+    font-size: .82rem;
+    text-transform: uppercase;
+    letter-spacing: .06em;
+    color: #555;
+    background: #fafafa
+}
+
+.program-table tbody tr:hover {
+    background: #fffdf4
+}
+
+.module-chip {
+    display: inline-grid;
+    place-items: center;
+    width: 2rem;
+    height: 2rem;
+    border-radius: .6rem;
+    background: #d80027;
+    color: #fff;
+    font-weight: 900;
+    font-size: .92rem;
+    margin-right: .65rem;
+    vertical-align: middle
+}
+
+.doc-links {
+    display: flex;
+    gap: .7rem;
+    flex-wrap: wrap;
+    margin-top: .7rem
+}
+
+.doc-links a,.mini-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: .45rem;
+    padding: .72rem .95rem;
+    border-radius: 999px;
+    background: #fff;
+    border: 1px solid #ddd;
+    color: #111;
+    font-weight: 700
+}
+
+.schedule-panels {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem
+}
+
+.schedule-box {
+    border: 1px solid #ececec;
+    border-radius: 1rem;
+    overflow: hidden;
+    background: #fff
+}
+
+.schedule-title {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: .45rem;
+    padding: .8rem;
+    background: #fff7d6;
+    border-bottom: 1px solid #f0df9f;
+    font-weight: 800
+}
+
+.schedule-box table {
+    width: 100%;
+    border-collapse: collapse
+}
+
+.schedule-box td,.schedule-box th {
+    padding: .74rem .8rem;
+    border-bottom: 1px solid #efefef;
+    text-align: left
+}
+
+.schedule-box tr:last-child td {
+    border-bottom: none
+}
+
+.source-note {
+    font-size: .95rem;
+    color: #555;
+    margin-top: 1rem
+}
+
+.program-sidebar {
+    display: grid;
+    gap: 1rem
+}
+
+.highlight-card {
+    background: linear-gradient(180deg,#fff 0,#fff8e5 100%)
+}
+
+.highlight-card ul {
+    padding-left: 1rem;
+    line-height: 1.8;
+    margin: .5rem 0 0
+}
+
+.hero-caption {
+    font-size: .88rem;
+    color: #666;
+    margin-top: .65rem
+}
+
+@media (max-width: 980px) {
+    .program-hero .wrap,.program-grid {
+        grid-template-columns: 1fr
+    }
+    .program-hero-media {
+        min-height: 270px;
+        border-radius: 1.4rem
+    }
+    .program-facts {
+        grid-template-columns: repeat(2,minmax(0,1fr))
+    }
+}
+
+@media (max-width: 640px) {
+    .program-copy h1 {
+        max-width: none
+    }
+    .program-facts {
+        grid-template-columns: 1fr
+    }
+    .schedule-panels {
+        grid-template-columns: 1fr
+    }
+    .program-card {
+        padding: 1rem
+    }
+}
+
+/* V16: tablas académicas completas y legibles */
+.program-page .program-card h2 {
+    font-size: clamp(1.65rem, 3vw, 2.6rem);
+}
+
+.program-page .program-card p + p {
+    margin-top: 1rem;
+}
+
+.program-shell > #modulos, .program-shell > #horarios {
+    margin-top: 1.5rem;
+}
+
+.program-grid, .program-grid > *, .program-sidebar, .program-card {
+    min-width: 0;
+}
+
+.program-table-wrap {
+    max-width: 100%;
+    overflow-x: auto;
+    border: 1px solid #dedede;
+    border-radius: 8px;
+}
+
+.academic-table {
+    width: 100%;
+    min-width: 760px;
+    border-collapse: collapse;
+    font-size: .95rem;
+}
+
+.academic-table th, .academic-table td {
+    border: 1px solid #dedede;
+    padding: 1rem;
+    vertical-align: middle;
+    text-align: left;
+}
+
+.academic-table thead th {
+    background: #141414;
+    color: #fff;
+    border-bottom: 4px solid #ffce00;
+    font-weight: 700;
+}
+
+.academic-table tbody th {
+    background: transparent;
+    color: #141414;
+    text-transform: none;
+    letter-spacing: normal;
+    font-size: inherit;
+}
+
+.academic-table tbody tr:nth-child(even) {
+    background: #f5f5f5;
+}
+
+.academic-table tbody td:nth-child(n+3) {
+    text-align: center;
+    font-variant-numeric: tabular-nums;
+}
+
+.academic-table:not(.schedule-table) th:first-child {
+    width: 30%;
+}
+
+.academic-table:not(.schedule-table) th:nth-child(2) {
+    width: 43%;
+}
+
+.schedule-table {
+    min-width: 420px;
+}
+
+.schedule-table th, .schedule-table td {
+    text-align: center;
+}
+
+.schedule-table tbody .recess {
+    background: #fff2b7;
+    font-weight: 700;
+}
+
+@media(max-width: 640px) {
+    .academic-table th, .academic-table td {
+        padding: .75rem;
+    }
+}
+
+/* V17: cuadrícula completa para las tablas académicas. */
+.program-page .program-table-wrap {
+    border: 1px solid #969696;
+    border-radius: 6px;
+    overflow-x: auto;
+    max-width: 100%;
+}
+
+.program-page .academic-table {
+    border-collapse: collapse;
+    border-spacing: 0;
+    width: 100%;
+    background: #ffffff;
+}
+
+.program-page .academic-table th, .program-page .academic-table td {
+    border: 1px solid #a9a9a9;
+    padding: 14px 16px;
+    vertical-align: middle;
+    line-height: 1.55;
+}
+
+.program-page .academic-table thead th {
+    background: #141414;
+    color: #ffffff;
+    border: 1px solid #666666;
+    border-bottom: 3px solid #ffce00;
+    text-align: center;
+}
+
+.program-page .academic-table tbody th {
+    text-align: left;
+    font-weight: 600;
+}
+
+.program-page .academic-table:not(.schedule-table) {
+    min-width: 760px;
+}
+
+.program-page .academic-table:not(.schedule-table) thead th:nth-child(1) {
+    width: 28%;
+}
+
+.program-page .academic-table:not(.schedule-table) thead th:nth-child(2) {
+    width: 45%;
+}
+
+.program-page .academic-table:not(.schedule-table) thead th:nth-child(n+3) {
+    width: 9%;
+}
+
+.program-page .academic-table:not(.schedule-table) tbody td:nth-child(n+3) {
+    text-align: center;
+    white-space: nowrap;
+}
+
+.program-page .academic-table tbody tr:nth-child(even) {
+    background: #f5f5f5;
+}
+
+.program-page .schedule-table {
+    min-width: 420px;
+    table-layout: fixed;
+}
+
+.program-page .schedule-table th, .program-page .schedule-table td {
+    text-align: center;
+}
+
+.program-page .schedule-table thead th:first-child {
+    width: 20%;
+}
+
+.program-page .schedule-table tbody tr.recess {
+    background: #fff2b7;
+    font-weight: 700;
+}
+
+@media (max-width: 640px) {
+    .program-page .academic-table th, .program-page .academic-table td {
+        padding: 10px 12px;
+    }
+}
+
+/* V18: horarios dentro de la columna de perfil, sin perder la cuadrícula. */
+.program-page .program-grid #horarios {
+    margin-top: 1.2rem;
+}
+
+.program-page .program-grid #horarios .schedule-table {
+    min-width: 360px;
+}
+
+.program-page .program-grid #horarios .schedule-table th, .program-page .program-grid #horarios .schedule-table td {
+    padding: 10px 8px;
+    font-size: clamp(0.85rem, 1.1vw, 0.95rem);
+    text-align: center;
+}
+
+.program-page .program-grid #horarios .schedule-table td {
+    white-space: nowrap;
+}

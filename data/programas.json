@@ -1,0 +1,82 @@
+[
+    {
+        "nombre": "Administración de Empresas",
+        "id": 1,
+        "slug": "administracion",
+        "area": "Gestión",
+        "descripcion": "Gestión de recursos y procesos empresariales.",
+        "icono": "▤",
+        "url": "https://istrfa.edu.pe/web/carrera?id=1",
+        "imagen": "img/programas/administracion.png"
+    },
+    {
+        "nombre": "Arquitectura de Plataformas y Servicios de Tecnologías de Información",
+        "id": 2,
+        "slug": "arquitectura-ti",
+        "area": "Tecnología",
+        "descripcion": "Infraestructura tecnológica, redes y desarrollo de software.",
+        "icono": "⌘",
+        "url": "https://istrfa.edu.pe/web/carrera?id=2",
+        "imagen": "img/programas/arquitectura-ti.png"
+    },
+    {
+        "nombre": "Contabilidad",
+        "id": 3,
+        "slug": "contabilidad",
+        "area": "Gestión",
+        "descripcion": "Procesos contables y gestión financiera.",
+        "icono": "▥",
+        "url": "https://istrfa.edu.pe/web/carrera?id=3",
+        "imagen": "img/programas/contabilidad.png"
+    },
+    {
+        "nombre": "Electricidad Industrial",
+        "id": 4,
+        "slug": "electricidad",
+        "area": "Industria",
+        "descripcion": "Instalaciones, mantenimiento y control eléctrico.",
+        "icono": "ϟ",
+        "url": "https://istrfa.edu.pe/web/carrera?id=4",
+        "imagen": "img/programas/electricidad.png"
+    },
+    {
+        "nombre": "Electrónica Industrial",
+        "id": 5,
+        "slug": "electronica",
+        "area": "Industria",
+        "descripcion": "Sistemas electrónicos y automatización industrial.",
+        "icono": "◉",
+        "url": "https://istrfa.edu.pe/web/carrera?id=5",
+        "imagen": "img/programas/electronica.png"
+    },
+    {
+        "nombre": "Enfermería Técnica",
+        "id": 6,
+        "slug": "enfermeria",
+        "area": "Salud",
+        "descripcion": "Prevención y asistencia en cuidados de salud.",
+        "icono": "✚",
+        "url": "https://istrfa.edu.pe/web/carrera?id=6",
+        "imagen": "img/programas/enfermeria.png"
+    },
+    {
+        "nombre": "Mecánica de Producción Industrial",
+        "id": 8,
+        "slug": "mecanica",
+        "area": "Industria",
+        "descripcion": "Fabricación, mecanizado y soldadura de componentes.",
+        "icono": "⚙",
+        "url": "https://istrfa.edu.pe/web/carrera?id=8",
+        "imagen": "img/programas/mecanica.png"
+    },
+    {
+        "nombre": "Mecatrónica Automotriz",
+        "id": 7,
+        "slug": "mecatronica",
+        "area": "Industria",
+        "descripcion": "Diagnóstico y mantenimiento de sistemas automotrices.",
+        "icono": "◈",
+        "url": "https://istrfa.edu.pe/web/carrera?id=7",
+        "imagen": "img/programas/mecatronica.png"
+    }
+]

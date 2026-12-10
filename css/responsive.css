@@ -1,0 +1,322 @@
+@media(max-width:1100px) {
+    .navigation {
+        display: none;
+        max-height: 65vh;
+        overflow: auto;
+    }
+    .navigation.open {
+        display: block;
+    }
+    .menu-toggle {
+        display: block;
+    }
+    .desktop-cta {
+        margin-left: auto;
+    }
+    .nav-group .dropdown {
+        position: static;
+        max-width: none;
+        box-shadow: none;
+        border-top: 0;
+        border-left: 3px solid var(--gold);
+        padding-left: 15px;
+    }
+    .navigation>a,.nav-group>summary {
+        padding: 12px;
+    }
+    .quick-grid {
+        grid-template-columns: repeat(3,1fr);
+    }
+    .program-grid {
+        grid-template-columns: repeat(3,minmax(0,1fr));
+    }
+    .hero-grid {
+        min-height: 420px;
+    }
+    .hero-visual {
+        min-height: 420px;
+    }
+}
+
+@media(max-width:760px) {
+    .top-inner {
+        font-size: .68rem;
+        flex-wrap: wrap;
+        gap: 5px;
+    }
+    .top-inner a {
+        margin: 0 12px 0 0;
+    }
+    .brand {
+        padding-block: 12px;
+    }
+    .identity {
+        gap: 10px;
+    }
+    .identity img {
+        width: 100px;
+    }
+    .identity span {
+        padding-left: 10px;
+        font-size: .65rem;
+    }
+    .identity strong {
+        font-size: .75rem;
+    }
+    .desktop-cta {
+        display: none;
+    }
+    .hero-grid {
+        grid-template-columns: 1fr;
+    }
+    .hero-copy {
+        padding: 42px 0 25px;
+    }
+    .hero h1 {
+        font-size: clamp(2.9rem,10vw,4.8rem);
+    }
+    .hero-visual {
+        min-height: 260px;
+        border-left: 0;
+        border-top: 5px solid var(--gold);
+    }
+    .admission-inner {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 15px;
+    }
+    .split {
+        grid-template-columns: 1fr;
+    }
+    .program-grid {
+        grid-template-columns: repeat(2,minmax(0,1fr));
+    }
+    .stats-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+    .news-grid {
+        grid-template-columns: 1fr;
+    }
+    .footgrid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    .footnote {
+        flex-direction: column;
+    }
+    .filters input,.filters select {
+        width: 100%;
+    }
+    .filters {
+        align-items: stretch;
+    }
+    .quick-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+    .quick-grid a {
+        min-height: 105px;
+    }
+    .section {
+        padding-block: 45px;
+    }
+    .about-mark {
+        min-height: 200px;
+    }
+}
+
+@media(max-width:420px) {
+    .program-grid {
+        grid-template-columns: 1fr;
+    }
+    .identity span {
+        display: none;
+    }
+    .actions .btn {
+        width: 100%;
+    }
+    .hero-visual {
+        min-height: 220px;
+    }
+    .quick-grid a {
+        padding: 12px;
+    }
+    .program-content h3 {
+        font-size: 1.25rem;
+    }
+}
+
+@media(prefers-reduced-motion:reduce) {
+    *,*::before,*::after {
+        scroll-behavior: auto!important;
+        transition: none!important;
+        animation: none!important;
+    }
+}
+
+/* Ajustes de ancho: evitar que el menú y las cuadrículas excedan la pantalla. */
+.wrap {
+    max-width: calc(100% - 32px);
+    min-width: 0;
+}
+
+.brand>*,.hero-grid>*,.split>*,.quick-grid>* {
+    min-width: 0;
+}
+
+.identity span {
+    overflow-wrap: anywhere;
+}
+
+.quick-grid {
+    grid-template-columns: repeat(6,minmax(0,1fr));
+}
+
+.quick-grid a {
+    overflow-wrap: anywhere;
+}
+
+@media(max-width:1350px) {
+    .navigation {
+        display: none;
+        max-height: 65vh;
+        overflow: auto;
+    }
+    .navigation.open {
+        display: block;
+    }
+    .menu-toggle {
+        display: block;
+        flex-shrink: 0;
+    }
+    .nav-group .dropdown {
+        position: static;
+        max-width: none;
+        min-width: 0;
+        box-shadow: none;
+        border-top: 0;
+        border-left: 3px solid var(--gold);
+        padding-left: 15px;
+    }
+    .navigation>a,.nav-group>summary {
+        padding: 12px;
+    }
+}
+
+@media(max-width:1100px) {
+    .quick-grid {
+        grid-template-columns: repeat(3,minmax(0,1fr));
+    }
+}
+
+@media(max-width:760px) {
+    .quick-grid {
+        grid-template-columns: repeat(2,minmax(0,1fr));
+    }
+    .hero-copy {
+        padding-right: 0;
+    }
+    .identity img {
+        flex-shrink: 0;
+    }
+}
+
+/* V4: portada estable. Las tres diapositivas comparten el mismo espacio.
+   Los tamaños cambian solamente al cambiar el ancho de la pantalla. */
+.hero-grid {
+    grid-template-columns: minmax(0,1fr) minmax(0,1fr);
+    min-height: 0;
+    align-items: stretch;
+}
+
+.hero-copy {
+    align-self: stretch;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 40px 30px 40px 0;
+    min-width: 0;
+}
+
+.hero h1 {
+    font-size: clamp(2.5rem,4.6vw,5.4rem);
+    line-height: 1.05;
+    letter-spacing: -.055em;
+    margin: 0 0 20px;
+    min-height: 4.2em;
+    overflow-wrap: normal;
+}
+
+.hero p {
+    min-height: 3.2em;
+    margin: 0;
+    line-height: 1.6;
+}
+
+.hero-visual {
+    min-height: 0;
+    align-self: stretch;
+    overflow: hidden;
+}
+
+.hero-visual img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    transform: none;
+    animation: none;
+    transition: none;
+}
+
+.hero-copy .actions {
+    margin: 24px 0;
+}
+
+@media(max-width:760px) {
+    .hero-grid {
+        grid-template-columns: minmax(0,1fr);
+    }
+    .hero-copy {
+        padding: 32px 0 24px;
+    }
+    .hero h1 {
+        font-size: clamp(2rem,7vw,3.4rem);
+        min-height: 4.2em;
+    }
+    .hero-visual {
+        height: auto;
+        aspect-ratio: 16/10;
+        min-height: 0;
+    }
+}
+
+@media(max-width:420px) {
+    .hero h1 {
+        font-size: clamp(1.85rem,7vw,2.4rem);
+    }
+    .hero p {
+        min-height: 4.8em;
+    }
+}
+
+/* Las capas ocultas conservan su tamaño sin ocupar filas adicionales. */
+.slide-stack {
+    display: grid;
+    grid-template-columns: minmax(0,1fr);
+    min-width: 0;
+}
+
+.slide-layer {
+    grid-area: 1/1;
+    visibility: hidden;
+    align-self: start;
+}
+
+.slide-layer.is-active {
+    visibility: visible;
+}
+
+.hero .slide-layer {
+    min-height: 0;
+}
