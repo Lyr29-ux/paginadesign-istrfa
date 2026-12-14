@@ -211,9 +211,13 @@ header {
     display: none;
 }
 
+.nav-group .dropdown a > span[aria-hidden="true"] {
+    display: none;
+}
+
 .nav-group>summary:after {
-    content: ' +';
-    color: var(--red);
+    content: '';
+    display: none;
 }
 
 .nav-group[open]>summary {
