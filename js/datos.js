@@ -287,15 +287,50 @@ $(function () {
                     .reverse()
                     .join('/');
 
+                /* DETECTAR LA NOTICIA */
+
+                const detalle = detalles.find(item =>
+                    norm(x.titulo).includes(item.clave)
+                );
+
+                const imagen = detalle
+                    ? root + 'img/noticias/' + detalle.imagen
+                    : x.imagen;
+
                 /* CONSERVAR LAS PÁGINAS INTERIORES */
 
                 if (!portada) {
+
+                    const $imagen = $('<div>')
+                        .addClass('news-card-image')
+                        .append(
+
+                            $('<img>').attr({
+
+                                src: imagen,
+
+                                alt: x.titulo,
+
+                                loading: 'lazy',
+
+                                decoding: 'async'
+
+                            }),
+
+                            $('<time>')
+                                .addClass('news-card-image-date')
+                                .attr('datetime', x.fecha)
+                                .text(fecha)
+
+                        );
 
                     $box.append(
 
                         $('<article>')
                             .addClass('news-card')
                             .append(
+
+                                $imagen,
 
                                 $('<time>')
                                     .attr('datetime', x.fecha)
@@ -315,12 +350,6 @@ $(function () {
 
                 }
 
-                /* DETECTAR LA NOTICIA */
-
-                const detalle = detalles.find(item =>
-                    norm(x.titulo).includes(item.clave)
-                );
-
                 /* CREAR TARJETA */
 
                 const $art = $('<article>')
@@ -337,10 +366,6 @@ $(function () {
                             .attr('aria-hidden', 'true')
 
                     );
-
-                const imagen = detalle
-                    ? root + 'img/noticias/' + detalle.imagen
-                    : x.imagen;
 
                 if (imagen) {
 
