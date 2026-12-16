@@ -1,0 +1,512 @@
+
+/* ==========================================
+   ACTIVIDADES ACADÉMICAS - IES RFA
+   Autora: Susana Rubi Gonzales Valverde
+   ========================================== */
+
+.rfa-actividades,
+.rfa-actividades * {
+    box-sizing: border-box;
+}
+
+.rfa-actividades {
+    padding: 35px 0 45px;
+
+    background: linear-gradient(
+        135deg,
+        #f5f5f7,
+        #eceef2,
+        #fafafa
+    );
+
+    color: #171717;
+}
+
+.actividades-contenedor {
+    width: min(92%, 1280px);
+    margin: 0 auto;
+}
+
+/* ==========================================
+   TARJETAS PRINCIPALES
+   ========================================== */
+
+.actividades-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 25px;
+    margin-bottom: 26px;
+}
+
+.actividad-card {
+    position: relative;
+
+    display: flex;
+    align-items: center;
+
+    gap: 22px;
+    padding: 25px;
+
+    min-height: 155px;
+
+    border: 1px solid var(--borde);
+    border-radius: 18px;
+
+    background: var(--fondo);
+
+    box-shadow: 0 5px 18px #0000000d;
+
+    overflow: hidden;
+
+    transition: transform .3s ease,
+                box-shadow .3s ease;
+}
+
+.actividad-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px #00000019;
+}
+
+/* COLORES */
+
+.actividad-calendario {
+    --fondo: #fff9ed;
+    --borde: #ecd39f;
+    --acento: #d00024;
+    --oscuro: #99001b;
+}
+
+.actividad-orientacion {
+    --fondo: #fff0f3;
+    --borde: #efb4bf;
+    --acento: #ffc400;
+    --oscuro: #c28b00;
+}
+
+/* ESQUINA DECORATIVA */
+
+.actividad-card::after {
+    content: "";
+
+    position: absolute;
+
+    right: 0;
+    bottom: 0;
+
+    width: 52px;
+    height: 52px;
+
+    background: #d00024;
+
+    clip-path: polygon(
+        100% 0,
+        100% 100%,
+        0 100%
+    );
+
+    pointer-events: none;
+}
+
+/* ICONOS */
+
+.actividad-icono {
+    display: grid;
+    place-items: center;
+
+    width: 85px;
+    height: 85px;
+
+    flex-shrink: 0;
+
+    background: linear-gradient(
+        145deg,
+        var(--acento),
+        var(--oscuro)
+    );
+
+    color: #ffffff;
+
+    font-size: 39px;
+
+    border-radius: 16px;
+
+    box-shadow: 0 5px 12px #00000015;
+}
+
+/* TEXTO */
+
+.actividad-texto {
+    min-width: 0;
+    padding-left: 20px;
+
+    border-left: 1px solid #00000035;
+}
+
+.rfa-actividades .actividad-texto h2 {
+    margin: 0 0 10px;
+
+    font-size: clamp(
+        1.2rem,
+        2vw,
+        1.55rem
+    );
+
+    font-weight: 850;
+    line-height: 1.25;
+
+    color: #171717;
+}
+
+.actividad-texto p {
+    margin: 0;
+
+    color: #454545;
+    font-size: .9rem;
+    line-height: 1.65;
+}
+
+.actividad-linea {
+    display: block;
+
+    width: 65px;
+    height: 5px;
+
+    margin-top: 13px;
+
+    border-radius: 10px;
+
+    background: #ffce00;
+}
+
+.actividad-contactar {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+
+    margin-top: 12px;
+    padding-bottom: 5px;
+
+    color: #171717;
+    font-weight: 800;
+    font-size: .85rem;
+
+    border-bottom: 3px solid #ffce00;
+
+    text-decoration: none;
+
+    transition: color .3s ease;
+}
+
+.actividad-contactar:hover {
+    color: #d00024;
+}
+
+/* ==========================================
+   CONTENEDOR DEL DOCUMENTO
+   ========================================== */
+
+.actividades-documento {
+    padding: 17px;
+
+    background: #ffffff;
+
+    border: 1px solid #dddddd;
+    border-radius: 17px;
+
+    box-shadow: 0 6px 22px #00000012;
+}
+
+/* CABECERA NEGRA PREMIUM */
+
+.documento-cabecera {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+
+    gap: 18px;
+    padding: 18px 22px;
+
+    background: linear-gradient(
+        120deg,
+        #292929,
+        #111111
+    );
+
+    color: #ffffff;
+
+    border-radius: 12px;
+    margin-bottom: 8px;
+}
+
+.documento-identidad {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.documento-icono {
+    display: grid;
+    place-items: center;
+
+    width: 52px;
+    height: 62px;
+
+    flex-shrink: 0;
+
+    background: linear-gradient(
+        145deg,
+        #ff2447,
+        #bd0024
+    );
+
+    color: #ffffff;
+
+    border-radius: 8px;
+    font-size: 32px;
+}
+
+.rfa-actividades .documento-identidad h2 {
+    margin: 0 0 6px;
+
+    color: #ffffff;
+
+    font-size: clamp(
+        1.15rem,
+        2vw,
+        1.5rem
+    );
+
+    font-weight: 850;
+}
+
+.documento-identidad p {
+    margin: 0;
+    color: #dddddd;
+    font-size: .85rem;
+}
+
+/* ==========================================
+   BOTONES DEL PDF
+   ========================================== */
+
+.documento-acciones {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: 12px;
+}
+
+.documento-boton {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 9px;
+    padding: 13px 18px;
+
+    border-radius: 9px;
+
+    font-size: .82rem;
+    font-weight: 850;
+
+    text-decoration: none;
+
+    transition: background .3s ease,
+                color .3s ease,
+                transform .3s ease;
+}
+
+.documento-boton:hover {
+    transform: translateY(-2px);
+}
+
+.documento-abrir {
+    background: #ffce00;
+    color: #171717;
+}
+
+.documento-abrir:hover {
+    background: #ffffff;
+    color: #171717;
+}
+
+.documento-descargar {
+    background: #ffffff;
+    color: #171717;
+}
+
+.documento-descargar:hover {
+    background: #d00024;
+    color: #ffffff;
+}
+
+/* ==========================================
+   VISOR DEL PDF
+   ========================================== */
+
+.documento-visor {
+    overflow: hidden;
+
+    background: #292929;
+
+    border: 1px solid #dddddd;
+    border-radius: 6px;
+}
+
+.documento-visor iframe {
+    display: block;
+
+    width: 100%;
+    height: 560px;
+
+    border: 0;
+}
+
+/* ==========================================
+   NOTA INFORMATIVA
+   ========================================== */
+
+.documento-nota {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+
+    margin-top: 16px;
+    padding: 15px 18px;
+
+    background: #f2f3f5;
+
+    border-left: 6px solid #ffce00;
+    border-radius: 9px;
+}
+
+.documento-nota i {
+    flex-shrink: 0;
+
+    font-size: 23px;
+    color: #d00024;
+}
+
+.documento-nota p {
+    margin: 0;
+
+    color: #454545;
+    font-size: .85rem;
+    line-height: 1.6;
+}
+
+.documento-referencia {
+    margin: 15px 0 0;
+    padding-top: 13px;
+
+    border-top: 1px solid #dddddd;
+
+    font-size: .78rem;
+    color: #666666;
+}
+
+/* ==========================================
+   RESPONSIVE - TABLETS
+   ========================================== */
+
+@media (max-width: 1000px) {
+
+    .documento-cabecera {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .actividad-card {
+        gap: 15px;
+        padding: 20px;
+    }
+
+    .actividad-icono {
+        width: 65px;
+        height: 65px;
+
+        font-size: 29px;
+    }
+
+    .actividad-texto {
+        padding-left: 15px;
+    }
+
+}
+
+/* ==========================================
+   RESPONSIVE - CELULARES
+   ========================================== */
+
+@media (max-width: 700px) {
+
+    .rfa-actividades {
+        padding: 25px 0 35px;
+    }
+
+    .actividades-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .actividad-card {
+        min-height: 135px;
+        padding: 18px;
+    }
+
+    .actividades-documento {
+        padding: 10px;
+    }
+
+    .documento-cabecera {
+        padding: 16px;
+    }
+
+    .documento-identidad {
+        gap: 12px;
+    }
+
+    .documento-acciones {
+        width: 100%;
+    }
+
+    .documento-boton {
+        width: 100%;
+    }
+
+    .documento-visor iframe {
+        height: 400px;
+    }
+
+    .documento-nota {
+        align-items: flex-start;
+        padding: 12px;
+    }
+
+}
+
+/* ACCESIBILIDAD */
+
+.rfa-actividades a:focus-visible {
+    outline: 3px solid #ffce00;
+    outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .actividad-card,
+    .documento-boton {
+        transition: none;
+    }
+
+    .actividad-card:hover,
+    .documento-boton:hover {
+        transform: none;
+    }
+
+}
