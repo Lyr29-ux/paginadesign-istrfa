@@ -21,6 +21,8 @@
     <link rel="stylesheet" href="../css/asistente.css"/>
 <script defer src="../js/asistente.js"></script>
 <link rel="stylesheet" href="../css/footer-susana.css"/>
+<link rel="stylesheet" href="../css/historia-susana.css"/>
+<link rel="stylesheet" href="../css/organizacion.css"/>
 </head>
     <body data-root="../">
         <a class="skip" href="#contenido">Saltar al contenido</a>
@@ -76,35 +78,43 @@
                 <a href="contacto.html">Contacto</a>
             </nav>
         </header>
-        <main id="contenido">
-            <section class="inner-hero editorial-hero">
-                <div class="wrap">
-                    <div class="crumb"><a href="../index.html"> Inicio </a> / Nosotros / Organización institucional</div>
-                    <span class="eyebrow">NOSOTROS · IES RFA</span>
-                    <h1>Organización <em> institucional </em></h1>
+        <main id="contenido" class="rfa-historia rfa-organizacion">
+            <!-- Portada: mismo diseño de Reseña histórica -->
+            <section class="historia-portada">
+                <div class="historia-portada-foto" aria-hidden="true"></div>
+                <div class="wrap historia-portada-texto">
+                    <div class="historia-ruta">
+                        <a href="../index.html"><i class="fa-solid fa-house"></i> Inicio</a>
+                        <span>›</span><span>Nosotros</span><span>›</span>
+                        <span>Organización institucional</span>
+                    </div>
+                    <span class="historia-etiqueta">NOSOTROS</span>
+                    <h1>Organización <em>institucional</em></h1>
                     <p>Conoce la estructura de gestión y coordinación institucional.</p>
                 </div>
-                <div aria-hidden="true" class="editorial-hero-photo"><img alt="" src="https://istrfa.edu.pe/web/admin/img/carreras/cei.jpg"/></div>
             </section>
-            <section class="wrap section editorial">
-                <div class="org">
-                    <strong>Dirección general</strong>
-                    <div class="editor-grid">
-                        <article class="editor-card">Consejo asesor</article>
-                        <article class="editor-card">Unidad académica</article>
-                        <article class="editor-card">Secretaría académica</article>
-                        <article class="editor-card">Área de administración</article>
-                        <article class="editor-card">Área de tecnología de la información</article>
-                        <article class="editor-card">Bienestar y coordinación estudiantil</article>
-                    </div>
-                    <strong>Programas de estudios · Docentes · Estudiantes</strong>
+
+            <!-- Organigrama funcional: una sola representación de la estructura -->
+            <section class="wrap organizacion-contenido" aria-labelledby="titulo-organigrama">
+                <div class="organizacion-titulo">
+                    <span class="organizacion-marca" aria-hidden="true"></span>
+                    <h2 id="titulo-organigrama">Organigrama institucional</h2>
                 </div>
-                <p>Esquema simplificado basado en el organigrama PEI 2020–2024; vigencia pendiente de confirmar.</p>
-                <h2>Organigrama institucional</h2>
-                <img alt="Organigrama institucional publicado" class="org-original" loading="lazy" src="https://istrfa.edu.pe/web/docs/organigrama.jpg"/>
-                <a class="btn dark" href="https://istrfa.edu.pe/web/docs/organigrama.jpg" rel="noopener" target="_blank">Ver organigrama original ↗</a>
-                <div class="source-box source-reference"><span> Referencia institucional · información resumida </span> <a class="textlink" data-source="true" href="https://istrfa.edu.pe/web/organizacion_institucional" rel="noopener" target="_blank"> Fuente de los datos ↗ </a></div>
-                <a class="btn yellow" href="../index.html">← Volver al inicio</a>
+                <div class="organizacion-panel">
+                    <p class="organizacion-ayuda">Desliza horizontalmente para explorar el organigrama completo.</p>
+                    <div class="organizacion-scroll" tabindex="0" role="region" aria-label="Organigrama funcional, desplazable horizontalmente en pantallas pequeñas">
+                        <img class="organizacion-diagrama" src="../img/nosotros/organigrama-renovado.svg" width="1440" height="750" alt="Organigrama funcional: Dirección General y Consejo Asesor; cinco áreas y unidades; ocho programas de estudios, docentes y estudiantes." aria-describedby="organizacion-descripcion"/>
+                    </div>
+                    <p id="organizacion-descripcion" class="organizacion-sr">La Dirección General se vincula con el Consejo Asesor y las áreas de Tecnología de la Información, Administración, Secretaría Académica, Bienestar y Coordinación Estudiantil y Unidad Académica. De la Unidad Académica dependen los programas de Administración de Empresas, Arquitectura de Plataformas y Servicios de TI, Contabilidad, Enfermería Técnica, Electricidad Industrial, Electrónica Industrial, Mecatrónica Automotriz y Mecánica de Producción Industrial. El esquema vincula los programas con docentes y estudiantes.</p>
+                    <div class="organizacion-documento">
+                        <p><strong>PEI 2020–2024</strong> · RD n.º 514-2019-IES “RFA”-DG.<br/>Rediseño del organigrama publicado; vigencia pendiente de confirmar.</p>
+                        <a class="organizacion-ampliar" href="../img/nosotros/organigrama-renovado.svg" target="_blank" rel="noopener"><i class="fa-solid fa-expand" aria-hidden="true"></i> Ampliar organigrama ↗</a>
+                        <a class="btn dark" href="https://istrfa.edu.pe/web/docs/organigrama.jpg" rel="noopener" target="_blank">Ver organigrama original ↗</a>
+                    </div>
+                </div>
+                <div class="organizacion-volver">
+                    <a class="btn yellow" href="../index.html">← Volver al inicio</a>
+                </div>
             </section>
         </main>
         <footer class="rfa-footer">

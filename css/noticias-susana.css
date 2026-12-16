@@ -523,3 +523,114 @@
     }
 
 }
+
+/* FOTOGRAFÍAS EN LAS TARJETAS DE LA PÁGINA DE NOTICIAS */
+
+.news-archive > label[for="news-search"] {
+    display: inline-block;
+    margin-right: 10px;
+    color: var(--dark);
+    font-family: inherit;
+    font-size: .95rem;
+    font-weight: 700;
+}
+
+.news-archive #news-search {
+    width: min(100%, 380px);
+    max-width: 100%;
+    min-height: 48px;
+    padding: 11px 15px;
+    border: 1px solid #ccc;
+    border-left: 4px solid var(--gold);
+    border-radius: 7px;
+    color: var(--dark);
+    font-family: inherit;
+    font-size: 1rem;
+}
+
+.news-archive .news-card {
+    border-top: 1px solid var(--border);
+    padding-top: 0;
+}
+
+.news-archive .news-card-image {
+    position: relative;
+    width: calc(100% + 50px);
+    margin: 0 -25px 20px;
+    aspect-ratio: 16 / 10;
+    overflow: hidden;
+    background: #222;
+    border-bottom: 6px solid #ffce00;
+}
+
+.news-archive .news-card:first-child .news-card-image {
+    border-bottom-color: #d00024;
+}
+
+.news-archive .news-card-image::after {
+    position: absolute;
+    inset: 0;
+    content: "";
+    background: #000;
+    opacity: 0;
+    transition: opacity .3s ease;
+}
+
+.news-archive .news-card-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: filter .3s ease, transform .5s ease;
+}
+
+.news-archive .news-card-image-date {
+    position: absolute;
+    z-index: 1;
+    right: 18px;
+    bottom: 18px;
+    left: 18px;
+    color: #ffce00;
+    font-size: .95rem;
+    font-weight: 800;
+    opacity: 0;
+    transform: translateY(8px);
+    transition: opacity .3s ease, transform .3s ease;
+}
+
+.news-archive .news-card:hover .news-card-image::after,
+.news-archive .news-card:focus-within .news-card-image::after {
+    opacity: .42;
+}
+
+.news-archive .news-card:hover .news-card-image img,
+.news-archive .news-card:focus-within .news-card-image img {
+    filter: brightness(.72);
+    transform: scale(1.04);
+}
+
+.news-archive .news-card:hover .news-card-image-date,
+.news-archive .news-card:focus-within .news-card-image-date {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@media (hover: none) {
+    .news-archive .news-card-image::after {
+        opacity: .3;
+    }
+
+    .news-archive .news-card-image-date {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .news-archive .news-card,
+    .news-archive .news-card-image::after,
+    .news-archive .news-card-image img,
+    .news-archive .news-card-image-date {
+        transition: none;
+    }
+}

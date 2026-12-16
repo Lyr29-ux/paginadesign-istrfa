@@ -13,6 +13,7 @@
         <link href="../css/responsive.css" rel="stylesheet"/>
         <link href="../css/interiores.css" rel="stylesheet"/>
         <script defer="" src="../js/interiores.js"></script>
+        <script defer src="../js/biblioteca.js"></script>
         <script defer="" src="../js/jquery-3.7.1.min.js"></script>
         <script defer="" src="../js/main.js"></script>
         <script defer="" src="../js/datos.js"></script>
@@ -20,6 +21,7 @@
         <link href="../css/editorial.css" rel="stylesheet"/>
     <link rel="stylesheet" href="../css/mejoras-susana.css"/>
     <link rel="stylesheet" href="../css/asistente.css"/>
+        <link href="../css/biblioteca.css" rel="stylesheet"/>
 <script defer src="../js/asistente.js"></script>
 <link rel="stylesheet" href="../css/footer-susana.css"/>
 </head>
@@ -87,28 +89,110 @@
                 </div>
                 <div aria-hidden="true" class="editorial-hero-photo"><img alt="" src="https://istrfa.edu.pe/web/admin/img/carreras/cei.jpg"/></div>
             </section>
-            <section class="wrap detail-section">
-                <div class="detail-grid">
-                    <article class="detail-card">
-                        <span class="eyebrow">IES RFA</span>
-                        <h3>Biblioteca institucional</h3>
-                        <p>Consulta de libros físicos y catálogos.</p>
-                        <a class="textlink" href="contacto.html">Consultar catálogo ↗</a>
-                    </article>
-                    <article class="detail-card">
-                        <span class="eyebrow">IES RFA</span>
-                        <h3>Biblioteca virtual</h3>
-                        <p>Acceso mediante cuenta institucional.</p>
-                        <a class="textlink" href="https://elibro.net/es/lc/bibliorfa/login_usuario/?next=/es/lc/bibliorfa/inicio/">Bibloteca virtual ↗</a>
-                    </article>
-                    <article class="detail-card">
-                        <span class="eyebrow">IES RFA</span>
-                        <h3>Digitalia Hispánica</h3>
-                        <p>Colección digital con acceso de usuario.</p>
-                        <a class="textlink" href="https://www.digitaliapublishing.com/">Abrir plataforma ↗</a>
-                    </article>
-                </div>
-                <p class="detail-source">Referencia: <a href="https://istrfa.edu.pe/web/biblioteca" rel="noopener" target="_blank"> documentación institucional ↗ </a></p>
+            <section class="wrap detail-section library-section">
+                <section aria-labelledby="catalogos-title" class="library-institution">
+                    <div class="library-heading">
+                        <div>
+                            <span class="eyebrow">BIBLIOTECA INSTITUCIONAL</span>
+                            <h2 id="catalogos-title">Catálogo de libros</h2>
+                            <p>Consulta los libros físicos disponibles en la biblioteca. Elige tu programa de estudios para ver o descargar su catálogo en PDF.</p>
+                        </div>
+                        <aside class="library-hours">
+                            <i aria-hidden="true" class="fa-regular fa-clock"></i>
+                            <div>
+                                <strong>Horario de atención</strong>
+                                <span>Lunes a viernes</span>
+                                <time datetime="07:45">07:45 a. m.</time> – <time datetime="21:45">09:45 p. m.</time>
+                            </div>
+                        </aside>
+                    </div>
+                    <div class="library-tools">
+                        <label class="library-search" for="catalog-search">
+                            <span><i aria-hidden="true" class="fa-solid fa-magnifying-glass"></i> Buscar por carrera</span>
+                            <span class="library-search-control">
+                                <i aria-hidden="true" class="fa-solid fa-magnifying-glass"></i>
+                                <input autocomplete="off" id="catalog-search" placeholder="Ej. Enfermería o Contabilidad" type="search"/>
+                            </span>
+                        </label>
+                        <p aria-atomic="true" aria-live="polite" class="library-result-count" id="catalog-search-results">8 catálogos disponibles</p>
+                    </div>
+                    <div class="library-catalog-grid">
+                        <article class="library-catalog-card">
+                            <span class="library-catalog-type"><i aria-hidden="true" class="fa-regular fa-file-pdf"></i> Catálogo PDF</span>
+                            <h3>Administración de Empresas</h3>
+                            <a class="library-download" href="https://istrfa.edu.pe/web/docs/biblioteca/catalogo_adm.pdf?v=1" rel="noopener noreferrer" target="_blank" aria-label="Ver o descargar el catálogo PDF de Administración de Empresas">
+                                Ver / descargar
+                            </a>
+                        </article>
+                        <article class="library-catalog-card">
+                            <span class="library-catalog-type"><i aria-hidden="true" class="fa-regular fa-file-pdf"></i> Catálogo PDF</span>
+                            <h3>Arquitectura de Plataformas y Servicios de Tecnologías de Información</h3>
+                            <a class="library-download" href="https://istrfa.edu.pe/web/docs/biblioteca/catalogo_ati.pdf?v=1" rel="noopener noreferrer" target="_blank" aria-label="Ver o descargar el catálogo PDF de Arquitectura de Plataformas y Servicios de Tecnologías de Información">
+                                Ver / descargar
+                            </a>
+                        </article>
+                        <article class="library-catalog-card">
+                            <span class="library-catalog-type"><i aria-hidden="true" class="fa-regular fa-file-pdf"></i> Catálogo PDF</span>
+                            <h3>Contabilidad</h3>
+                            <a class="library-download" href="https://istrfa.edu.pe/web/docs/biblioteca/catalogo_con.pdf?v=1" rel="noopener noreferrer" target="_blank" aria-label="Ver o descargar el catálogo PDF de Contabilidad">
+                                Ver / descargar
+                            </a>
+                        </article>
+                        <article class="library-catalog-card">
+                            <span class="library-catalog-type"><i aria-hidden="true" class="fa-regular fa-file-pdf"></i> Catálogo PDF</span>
+                            <h3>Electricidad Industrial</h3>
+                            <a class="library-download" href="https://istrfa.edu.pe/web/docs/biblioteca/catalogo_eli.pdf?v=1" rel="noopener noreferrer" target="_blank" aria-label="Ver o descargar el catálogo PDF de Electricidad Industrial">
+                                Ver / descargar
+                            </a>
+                        </article>
+                        <article class="library-catalog-card">
+                            <span class="library-catalog-type"><i aria-hidden="true" class="fa-regular fa-file-pdf"></i> Catálogo PDF</span>
+                            <h3>Electrónica Industrial</h3>
+                            <a class="library-download" href="https://istrfa.edu.pe/web/docs/biblioteca/catalogo_elo.pdf?v=1" rel="noopener noreferrer" target="_blank" aria-label="Ver o descargar el catálogo PDF de Electrónica Industrial">
+                                Ver / descargar
+                            </a>
+                        </article>
+                        <article class="library-catalog-card">
+                            <span class="library-catalog-type"><i aria-hidden="true" class="fa-regular fa-file-pdf"></i> Catálogo PDF</span>
+                            <h3>Enfermería Técnica</h3>
+                            <a class="library-download" href="https://istrfa.edu.pe/web/docs/biblioteca/catalogo_ete.pdf?v=1" rel="noopener noreferrer" target="_blank" aria-label="Ver o descargar el catálogo PDF de Enfermería Técnica">
+                                Ver / descargar
+                            </a>
+                        </article>
+                        <article class="library-catalog-card">
+                            <span class="library-catalog-type"><i aria-hidden="true" class="fa-regular fa-file-pdf"></i> Catálogo PDF</span>
+                            <h3>Mecatrónica Automotriz</h3>
+                            <a class="library-download" href="https://istrfa.edu.pe/web/docs/biblioteca/catalogo_mau.pdf?v=1" rel="noopener noreferrer" target="_blank" aria-label="Ver o descargar el catálogo PDF de Mecatrónica Automotriz">
+                                Ver / descargar
+                            </a>
+                        </article>
+                        <article class="library-catalog-card">
+                            <span class="library-catalog-type"><i aria-hidden="true" class="fa-regular fa-file-pdf"></i> Catálogo PDF</span>
+                            <h3>Mecánica de Producción Industrial</h3>
+                            <a class="library-download" href="https://istrfa.edu.pe/web/docs/biblioteca/catalogo_mep.pdf?v=1" rel="noopener noreferrer" target="_blank" aria-label="Ver o descargar el catálogo PDF de Mecánica de Producción Industrial">
+                                Ver / descargar
+                            </a>
+                        </article>
+                    </div>
+                    <p class="library-empty" hidden id="catalog-empty">No encontramos carreras con ese nombre. Prueba con otra búsqueda.</p>
+                </section>
+                <section aria-labelledby="recursos-digitales-title" class="library-digital">
+                    <h2 id="recursos-digitales-title">Bibliotecas virtuales y plataformas</h2>
+                    <div class="detail-grid">
+                        <article class="detail-card">
+                            <span class="eyebrow">IES RFA</span>
+                            <h3>Biblioteca virtual</h3>
+                            <p>Acceso mediante cuenta institucional.</p>
+                            <a class="textlink" href="https://elibro.net/es/lc/bibliorfa/login_usuario/?next=/es/lc/bibliorfa/inicio/">Biblioteca virtual</a>
+                        </article>
+                        <article class="detail-card">
+                            <span class="eyebrow">IES RFA</span>
+                            <h3>Digitalia Hispánica</h3>
+                            <p>Colección digital con acceso de usuario.</p>
+                            <a class="textlink" href="https://www.digitaliapublishing.com/">Abrir plataforma</a>
+                        </article>
+                    </div>
+                </section>
             </section>
         </main>
         <footer class="rfa-footer">

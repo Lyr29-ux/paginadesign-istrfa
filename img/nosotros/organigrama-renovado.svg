@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 750" width="1440" height="750" role="img" aria-labelledby="title desc">
+<title id="title">Organigrama funcional del IES RFA</title>
+<desc id="desc">Rediseño basado en el PEI 2020–2024. Dirección General, Consejo Asesor, cinco áreas y unidades, ocho programas, docentes y estudiantes.</desc>
+<defs>
+  <linearGradient id="red" x2="0" y2="1"><stop stop-color="#c90028"/><stop offset="1" stop-color="#91001c"/></linearGradient>
+  <linearGradient id="gold" x2="0" y2="1"><stop stop-color="#ffda23"/><stop offset="1" stop-color="#ffce00"/></linearGradient>
+  <linearGradient id="paper" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#f5f5f5"/></linearGradient>
+  <filter id="shadow" x="-20%" y="-20%" width="140%" height="155%"><feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#141414" flood-opacity=".15"/></filter>
+  <clipPath id="canvas"><rect width="1440" height="750" rx="10"/></clipPath>
+</defs>
+<g clip-path="url(#canvas)">
+<rect width="1440" height="750" fill="#fff"/>
+<path d="M0 0H170L0 170Z" fill="#f6f6f6"/><path d="M0 0H100L0 100Z" fill="#ededed"/>
+<path d="M1250 750L1440 644V676L1304 750Z" fill="#ffce00"/><path d="M1320 750L1440 686V750Z" fill="#d00024"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#171717">
+<path d="M375 39H505M935 39H1065" stroke="#ffce00" stroke-width="3" stroke-linecap="round"/>
+<text x="715" y="48" font-size="32" font-weight="700" text-anchor="end">Organigrama</text><text x="725" y="48" font-size="32" font-weight="700" fill="#c90028">funcional</text>
+
+<g fill="none" stroke="#282828" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M855 110H1000"/><path d="M720 144V167H290V190"/><path d="M535 167V190"/><path d="M930 190V167H720"/><path d="M720 167V266H490V283"/><path d="M720 266H792.5V283"/><path d="M792.5 351V380H100"/><path d="M792.5 380H1339"/><path d="M720 579V610"/><path d="M720 660V683"/><path d="M100 380V404"/><path d="M100 550V579"/><path d="M277 380V404"/><path d="M277 550V579"/><path d="M454 380V404"/><path d="M454 550V579"/><path d="M631 380V404"/><path d="M631 550V579"/><path d="M808 380V404"/><path d="M808 550V579"/><path d="M985 380V404"/><path d="M985 550V579"/><path d="M1162 380V404"/><path d="M1162 550V579"/><path d="M1339 380V404"/><path d="M1339 550V579"/><path d="M100 579H1339"/></g>
+<rect x="585" y="76" width="270" height="68" rx="12" fill="url(#red)" stroke="none" filter="url(#shadow)"/>
+<g transform="translate(608 93.0) scale(1.4166666666666667)" fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7" r="4"/><path d="M4 21v-3a8 8 0 0 1 16 0v3zM10 12l2 3 2-3M12 15v6"/></g>
+<text x="735.0" y="104.86" text-anchor="middle" font-size="23" font-weight="700" fill="#fff"><tspan x="735.0" dy="0">Dirección</tspan><tspan x="735.0" dy="25">General</tspan></text>
+<rect x="1000" y="80" width="216" height="60" rx="12" fill="url(#paper)" stroke="#dedede" filter="url(#shadow)"/>
+<rect x="1012" y="89.0" width="46" height="42" rx="9" fill="#ffce00"/>
+<g transform="translate(1021 96.0) scale(1.1666666666666667)" fill="none" stroke="#171717" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7" r="3"/><path d="M6 21v-3a6 6 0 0 1 12 0v3M4 11a3 3 0 1 1 1-6M20 11a3 3 0 1 0-1-6M2 20v-3a4 4 0 0 1 4-4M22 20v-3a4 4 0 0 0-4-4"/></g>
+<text x="1070" y="115.6" text-anchor="start" font-size="17.5" font-weight="700" fill="#171717"><tspan x="1070" dy="0">Consejo Asesor</tspan></text>
+<rect x="165" y="190" width="250" height="68" rx="12" fill="url(#paper)" stroke="#dedede" filter="url(#shadow)"/>
+<rect x="177" y="203.0" width="46" height="42" rx="9" fill="#ffce00"/>
+<g transform="translate(186 210.0) scale(1.1666666666666667)" fill="none" stroke="#171717" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="13" rx="1"/><path d="M2 20h20l-2-4H4z"/></g>
+<text x="235" y="219.85" text-anchor="start" font-size="17.5" font-weight="700" fill="#171717"><tspan x="235" dy="0">Área de Tecnología</tspan><tspan x="235" dy="19.5">de la Información</tspan></text>
+<rect x="425" y="190" width="220" height="68" rx="12" fill="url(#paper)" stroke="#dedede" filter="url(#shadow)"/>
+<rect x="437" y="203.0" width="46" height="42" rx="9" fill="#ffce00"/>
+<g transform="translate(446 210.0) scale(1.1666666666666667)" fill="none" stroke="#171717" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h7l2 2h9v12H3zM3 9h18"/></g>
+<text x="495" y="219.85" text-anchor="start" font-size="17.5" font-weight="700" fill="#171717"><tspan x="495" dy="0">Área de</tspan><tspan x="495" dy="19.5">Administración</tspan></text>
+<rect x="820" y="190" width="220" height="68" rx="12" fill="url(#paper)" stroke="#dedede" filter="url(#shadow)"/>
+<rect x="832" y="203.0" width="46" height="42" rx="9" fill="#ffce00"/>
+<g transform="translate(841 210.0) scale(1.1666666666666667)" fill="none" stroke="#171717" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h6"/></g>
+<text x="890" y="219.85" text-anchor="start" font-size="17.5" font-weight="700" fill="#171717"><tspan x="890" dy="0">Secretaría</tspan><tspan x="890" dy="19.5">Académica</tspan></text>
+<rect x="320" y="283" width="340" height="68" rx="12" fill="url(#paper)" stroke="#dedede" filter="url(#shadow)"/>
+<rect x="332" y="296.0" width="46" height="42" rx="9" fill="#ffce00"/>
+<g transform="translate(341 303.0) scale(1.1666666666666667)" fill="none" stroke="#171717" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7" r="3"/><path d="M6 21v-3a6 6 0 0 1 12 0v3M4 11a3 3 0 1 1 1-6M20 11a3 3 0 1 0-1-6M2 20v-3a4 4 0 0 1 4-4M22 20v-3a4 4 0 0 0-4-4"/></g>
+<text x="390" y="312.85" text-anchor="start" font-size="17.5" font-weight="700" fill="#171717"><tspan x="390" dy="0">Área de Bienestar y</tspan><tspan x="390" dy="19.5">Coordinación Estudiantil</tspan></text>
+<rect x="675" y="283" width="235" height="68" rx="12" fill="url(#paper)" stroke="#dedede" filter="url(#shadow)"/>
+<rect x="687" y="296.0" width="46" height="42" rx="9" fill="#ffce00"/>
+<g transform="translate(696 303.0) scale(1.1666666666666667)" fill="none" stroke="#171717" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 10 5-10 5L2 8zM2 12l10 5 10-5M2 16l10 5 10-5"/></g>
+<text x="745" y="312.85" text-anchor="start" font-size="17.5" font-weight="700" fill="#171717"><tspan x="745" dy="0">Unidad</tspan><tspan x="745" dy="19.5">Académica</tspan></text>
+<rect x="20" y="404" width="160" height="146" rx="12" fill="url(#paper)" stroke="#dedede" filter="url(#shadow)"/>
+<path d="M32 548H168" stroke="#d00024" stroke-width="4" stroke-linecap="round"/>
+<rect x="78.0" y="416" width="44" height="38" rx="9" fill="#ffce00"/>
+<g transform="translate(87.0 422) scale(1.0833333333333333)" fill="none" stroke="#171717" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 18v-5h3v5M11 18V9h3v9M17 18V5h3v13M4 9l6-5 4 2 6-4"/></g>
+<text x="100.0" y="476" text-anchor="middle" font-size="15.6" font-weight="700" fill="#171717"><tspan x="100.0" dy="0">Administración</tspan><tspan x="100.0" dy="19">de Empresas</tspan></text>
+<text x="100" y="533" text-anchor="middle" font-size="10.5" fill="#666">Programa de estudios</text>
+<rect x="197" y="404" width="160" height="146" rx="12" fill="url(#paper)" stroke="#dedede" filter="url(#shadow)"/>
+<path d="M209 548H345" stroke="#d00024" stroke-width="4" stroke-linecap="round"/>
+<rect x="255.0" y="416" width="44" height="38" rx="9" fill="#ffce00"/>
+<g transform="translate(264.0 422) scale(1.0833333333333333)" fill="none" stroke="#171717" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="15" rx="2"/><path d="m9 7-3 4 3 4m6-8 3 4-3 4m-2-9-2 10M2 21h20"/></g>
+<text x="277.0" y="476" text-anchor="middle" font-size="15.6" font-weight="700" fill="#171717"><tspan x="277.0" dy="0">Arquitectura de</tspan><tspan x="277.0" dy="19">Plataformas y</tspan><tspan x="277.0" dy="19">Servicios de TI</tspan></text>
+<text x="277" y="533" text-anchor="middle" font-size="10.5" fill="#666">Programa de estudios</text>
+<rect x="374" y="404" width="160" height="146" rx="12" fill="url(#paper)" stroke="#dedede" filter="url(#shadow)"/>
+<path d="M386 548H522" stroke="#d00024" stroke-width="4" stroke-linecap="round"/>
+<rect x="432.0" y="416" width="44" height="38" rx="9" fill="#ffce00"/>
+<g transform="translate(441.0 422) scale(1.0833333333333333)" fill="none" stroke="#171717" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M8 6h8M8 11h1m3 0h1m3 0h1M8 15h1m3 0h1m3 0h1M8 19h1m3 0h1m3 0h1"/></g>
+<text x="454.0" y="476" text-anchor="middle" font-size="15.6" font-weight="700" fill="#171717"><tspan x="454.0" dy="0">Contabilidad</tspan></text>
+<text x="454" y="533" text-anchor="middle" font-size="10.5" fill="#666">Programa de estudios</text>
+<rect x="551" y="404" width="160" height="146" rx="12" fill="url(#paper)" stroke="#dedede" filter="url(#shadow)"/>
+<path d="M563 548H699" stroke="#d00024" stroke-width="4" stroke-linecap="round"/>
+<rect x="609.0" y="416" width="44" height="38" rx="9" fill="#ffce00"/>
+<g transform="translate(618.0 422) scale(1.0833333333333333)" fill="none" stroke="#171717" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5l9-3 9 3v8c0 4-5 7-9 9-4-2-9-5-9-9zM12 7v10M7 12h10"/></g>
+<text x="631.0" y="476" text-anchor="middle" font-size="15.6" font-weight="700" fill="#171717"><tspan x="631.0" dy="0">Enfermería</tspan><tspan x="631.0" dy="19">Técnica</tspan></text>
+<text x="631" y="533" text-anchor="middle" font-size="10.5" fill="#666">Programa de estudios</text>
+<rect x="728" y="404" width="160" height="146" rx="12" fill="url(#paper)" stroke="#dedede" filter="url(#shadow)"/>
+<path d="M740 548H876" stroke="#d00024" stroke-width="4" stroke-linecap="round"/>
+<rect x="786.0" y="416" width="44" height="38" rx="9" fill="#ffce00"/>
+<g transform="translate(795.0 422) scale(1.0833333333333333)" fill="none" stroke="#171717" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m13 2-9 12h8l-1 8 9-12h-8z"/></g>
+<text x="808.0" y="476" text-anchor="middle" font-size="15.6" font-weight="700" fill="#171717"><tspan x="808.0" dy="0">Electricidad</tspan><tspan x="808.0" dy="19">Industrial</tspan></text>
+<text x="808" y="533" text-anchor="middle" font-size="10.5" fill="#666">Programa de estudios</text>
+<rect x="905" y="404" width="160" height="146" rx="12" fill="url(#paper)" stroke="#dedede" filter="url(#shadow)"/>
+<path d="M917 548H1053" stroke="#d00024" stroke-width="4" stroke-linecap="round"/>
+<rect x="963.0" y="416" width="44" height="38" rx="9" fill="#ffce00"/>
+<g transform="translate(972.0 422) scale(1.0833333333333333)" fill="none" stroke="#171717" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 2v4m6-4v4M9 18v4m6-4v4M2 9h4m-4 6h4m12-6h4m-4 6h4"/></g>
+<text x="985.0" y="476" text-anchor="middle" font-size="15.6" font-weight="700" fill="#171717"><tspan x="985.0" dy="0">Electrónica</tspan><tspan x="985.0" dy="19">Industrial</tspan></text>
+<text x="985" y="533" text-anchor="middle" font-size="10.5" fill="#666">Programa de estudios</text>
+<rect x="1082" y="404" width="160" height="146" rx="12" fill="url(#paper)" stroke="#dedede" filter="url(#shadow)"/>
+<path d="M1094 548H1230" stroke="#d00024" stroke-width="4" stroke-linecap="round"/>
+<rect x="1140.0" y="416" width="44" height="38" rx="9" fill="#ffce00"/>
+<g transform="translate(1149.0 422) scale(1.0833333333333333)" fill="none" stroke="#171717" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m3 12 3-7h12l3 7v6H3zM3 12h18M6 18v3m12-3v3M7 15h1m8 0h1"/></g>
+<text x="1162.0" y="476" text-anchor="middle" font-size="15.6" font-weight="700" fill="#171717"><tspan x="1162.0" dy="0">Mecatrónica</tspan><tspan x="1162.0" dy="19">Automotriz</tspan></text>
+<text x="1162" y="533" text-anchor="middle" font-size="10.5" fill="#666">Programa de estudios</text>
+<rect x="1259" y="404" width="160" height="146" rx="12" fill="url(#paper)" stroke="#dedede" filter="url(#shadow)"/>
+<path d="M1271 548H1407" stroke="#d00024" stroke-width="4" stroke-linecap="round"/>
+<rect x="1317.0" y="416" width="44" height="38" rx="9" fill="#ffce00"/>
+<g transform="translate(1326.0 422) scale(1.0833333333333333)" fill="none" stroke="#171717" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m9 2 6 0 1 3 3 1 3 4-2 3 1 4-4 3-3-1-3 3-4-2-1-4-4-2 1-5 4-1z"/><circle cx="12" cy="12" r="4"/></g>
+<text x="1339.0" y="476" text-anchor="middle" font-size="15.6" font-weight="700" fill="#171717"><tspan x="1339.0" dy="0">Mecánica de</tspan><tspan x="1339.0" dy="19">Producción</tspan><tspan x="1339.0" dy="19">Industrial</tspan></text>
+<text x="1339" y="533" text-anchor="middle" font-size="10.5" fill="#666">Programa de estudios</text>
+<rect x="535" y="610" width="370" height="50" rx="12" fill="url(#red)" stroke="none" filter="url(#shadow)"/>
+<g transform="translate(558 618.0) scale(1.4166666666666667)" fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7" r="3"/><path d="M6 21v-3a6 6 0 0 1 12 0v3M4 11a3 3 0 1 1 1-6M20 11a3 3 0 1 0-1-6M2 20v-3a4 4 0 0 1 4-4M22 20v-3a4 4 0 0 0-4-4"/></g>
+<text x="735.0" y="642.36" text-anchor="middle" font-size="23" font-weight="700" fill="#fff"><tspan x="735.0" dy="0">Docentes</tspan></text>
+<rect x="535" y="683" width="370" height="50" rx="12" fill="url(#gold)" stroke="none" filter="url(#shadow)"/>
+<g transform="translate(558 691.0) scale(1.4166666666666667)" fill="none" stroke="#171717" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m2 9 10-5 10 5-10 5zM6 11v6c3 3 9 3 12 0v-6M22 9v9"/></g>
+<text x="735.0" y="715.36" text-anchor="middle" font-size="23" font-weight="700" fill="#171717"><tspan x="735.0" dy="0">Estudiantes</tspan></text>
+</g></g></svg>

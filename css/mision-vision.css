@@ -1,0 +1,229 @@
+/* Misión y visión | Estilos exclusivos de esta página.
+   La portada reutiliza historia-susana.css. No modifica sus reglas globales. */
+.rfa-mision-vision .historia-portada::before {
+    background-image: url('../img/nosotros/mision-vision-equipo.webp');
+    opacity: .12;
+    background-position: left center;
+}
+.rfa-mision-vision .historia-portada-foto::after {
+    background-image: url('../img/nosotros/mision-vision-equipo.webp');
+    background-position: center center;
+}
+.rfa-mision-vision .mv-contenido {
+    padding-block: 34px 40px;
+}
+.rfa-mision-vision .mv-bloques {
+    display: grid;
+    gap: 22px;
+}
+.rfa-mision-vision .mv-bloques article {
+    position: relative;
+    display: grid;
+    grid-template-columns: 46% minmax(0, 1fr);
+    align-items: stretch;
+    min-height: 300px;
+    border-radius: 17px;
+    background: linear-gradient(105deg, #fff, #f1f1f1);
+    box-shadow: 0 7px 22px #00000008;
+}
+.rfa-mision-vision .mv-bloques article:nth-child(2) {
+    grid-template-columns: minmax(0, 1fr) 46%;
+    background: linear-gradient(120deg, #252525, #121212);
+    color: white;
+}
+.rfa-mision-vision .mv-photo {
+    position: relative;
+    min-width: 0;
+    min-height: 300px;
+    isolation: isolate;
+}
+.rfa-mision-vision .mv-photo::before {
+    content: '';
+    position: absolute;
+    inset: 0 2% 0 0;
+    background: #ffce00;
+    clip-path: polygon(20% 0, 100% 0, 81% 100%, 0 100%);
+    border-radius: 17px;
+}
+.rfa-mision-vision .mv-photo img {
+    position: absolute;
+    inset: 7px 0 7px 11px;
+    width: calc(100% - 11px);
+    height: calc(100% - 14px);
+    object-fit: cover;
+    object-position: center 42%;
+    clip-path: polygon(19% 0, 100% 0, 81% 100%, 0 100%);
+    border-radius: 15px;
+}
+.rfa-mision-vision article:nth-child(2) .mv-photo::before {
+    inset: 0;
+}
+.rfa-mision-vision article:nth-child(2) .mv-photo img {
+    inset: 7px;
+    width: calc(100% - 14px);
+    object-position: 55% 47%;
+}
+.rfa-mision-vision article:nth-child(2) .mv-photo::after {
+    content: '';
+    position: absolute;
+    right: 3%;
+    bottom: -3px;
+    width: 23%;
+    height: 36px;
+    background: #c90028;
+    border-radius: 7px;
+    transform: skewX(-26deg);
+}
+.rfa-mision-vision .mv-copy {
+    align-self: center;
+    padding: 36px 32px 36px 14px;
+    min-width: 0;
+}
+.rfa-mision-vision article:nth-child(2) .mv-copy {
+    padding: 36px 8px 36px 38px;
+}
+.rfa-mision-vision .mv-mvtitle {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 20px;
+}
+.rfa-mision-vision .mv-symbol {
+    display: grid;
+    place-items: center;
+    width: 70px;
+    height: 48px;
+    flex-shrink: 0;
+    border-radius: 8px;
+    transform: skewX(-20deg);
+    background: #c90028;
+    color: white;
+}
+.rfa-mision-vision .mv-symbol svg {
+    width: 29px;
+    height: 29px;
+    transform: skewX(20deg);
+}
+.rfa-mision-vision .mv-mvtitle h2 {
+    margin: 0;
+    padding-bottom: 7px;
+    border-bottom: 3px solid #c90028;
+    font: 700 clamp(1.9rem, 3vw, 2.8rem)/1.08 Georgia, 'Times New Roman', serif;
+    letter-spacing: -.035em;
+    color: #171717;
+}
+.rfa-mision-vision article:nth-child(2) .mv-mvtitle h2 {
+    color: #fff;
+    border-color: #ffce00;
+}
+.rfa-mision-vision article:nth-child(2) .mv-mvtitle em {
+    color: #ffce00;
+    font-style: normal;
+}
+.rfa-mision-vision article:nth-child(2) .mv-symbol {
+    background: #ffce00;
+    color: #171717;
+}
+.rfa-mision-vision .mv-copy p {
+    color: #202020;
+    font-size: clamp(.95rem, 1.15vw, 1.1rem);
+    line-height: 1.65;
+    margin: 0 0 22px;
+}
+.rfa-mision-vision article:nth-child(2) .mv-copy p { color: #f1f1f1; }
+.rfa-mision-vision .mv-features {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+}
+.rfa-mision-vision .mv-feature {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    min-width: 0;
+    font-size: .78rem;
+    font-weight: 700;
+    line-height: 1.25;
+}
+.rfa-mision-vision .mv-feature svg {
+    width: 29px;
+    height: 29px;
+    flex-shrink: 0;
+    color: #a77c00;
+}
+.rfa-mision-vision .mv-feature + .mv-feature {
+    border-left: 1px solid #ccc;
+    padding-left: 10px;
+}
+.rfa-mision-vision article:nth-child(2) .mv-feature svg { color: #ffce00; }
+.rfa-mision-vision article:nth-child(2) .mv-feature + .mv-feature { border-color: #666; }
+.rfa-mision-vision .mv-ejes {
+    display: grid;
+    grid-template-columns: 1.15fr repeat(4, minmax(0, 1fr));
+    align-items: center;
+    gap: 12px;
+    background: #efefef;
+    border-radius: 12px;
+    padding: 17px 20px;
+    margin-top: 22px;
+}
+.rfa-mision-vision .mv-ejes > b {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    line-height: 1.2;
+    font-size: 1.15rem;
+}
+.rfa-mision-vision .mv-ejes > b::before {
+    content: '';
+    display: block;
+    width: 16px;
+    height: 34px;
+    flex-shrink: 0;
+    background: #c90028;
+    transform: skewX(-25deg);
+}
+.rfa-mision-vision .mv-ejes .mv-feature { justify-content: center; }
+.rfa-mision-vision .mv-referencia {
+    display: flex;
+    gap: 5px 14px;
+    flex-wrap: wrap;
+    align-items: center;
+    font-size: .77rem;
+    color: #666;
+    margin: 18px 0 10px;
+}
+.rfa-mision-vision .mv-referencia a { color: #a80023; text-decoration: underline; }
+.rfa-mision-vision .mv-volver {
+    color: #171717;
+    background: white;
+    border: 1px solid #dedede;
+    border-radius: 6px;
+    font-size: .85rem;
+}
+.rfa-mision-vision .mv-volver:hover { background: #ffce00; }
+@media (max-width: 1000px) {
+    .rfa-mision-vision .mv-bloques article,
+    .rfa-mision-vision .mv-bloques article:nth-child(2) { grid-template-columns: 1fr; }
+    .rfa-mision-vision .mv-bloques article:nth-child(2) .mv-photo { grid-row: 1; }
+    .rfa-mision-vision .mv-photo { min-height: 0; height: clamp(220px, 48vw, 420px); }
+    .rfa-mision-vision .mv-photo::before { inset: 0; clip-path: none; border-radius: 17px 17px 0 0; }
+    .rfa-mision-vision .mv-photo img,
+    .rfa-mision-vision article:nth-child(2) .mv-photo img { inset: 5px 5px 0; width: calc(100% - 10px); height: calc(100% - 5px); clip-path: none; border-radius: 13px 13px 0 0; }
+    .rfa-mision-vision article:nth-child(2) .mv-photo::after { display: none; }
+    .rfa-mision-vision .mv-copy,
+    .rfa-mision-vision article:nth-child(2) .mv-copy { padding: 28px; }
+    .rfa-mision-vision .mv-ejes { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .rfa-mision-vision .mv-ejes > b { grid-column: 1 / -1; }
+    .rfa-mision-vision .mv-ejes .mv-feature { border: 0; padding: 0; justify-content: flex-start; }
+}
+@media (max-width: 520px) {
+    .rfa-mision-vision .mv-contenido { padding-block: 24px 32px; }
+    .rfa-mision-vision .mv-copy,
+    .rfa-mision-vision article:nth-child(2) .mv-copy { padding: 23px 20px; }
+    .rfa-mision-vision .mv-features { grid-template-columns: 1fr; gap: 12px; }
+    .rfa-mision-vision .mv-features .mv-feature { padding: 0; border: 0; }
+    .rfa-mision-vision .mv-symbol { width: 54px; height: 40px; }
+    .rfa-mision-vision .mv-ejes { padding: 15px; gap: 15px 10px; }
+    .rfa-mision-vision .mv-ejes .mv-feature svg { width: 23px; height: 23px; }
+}

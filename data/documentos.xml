@@ -1,33 +1,39 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version='1.0' encoding='utf-8'?>
 <documentos>
     <documento>
         <nombre>Proyecto educativo institucional (PEI)</nombre>
         <anio>2024</anio>
-        <url>https://istrfa.edu.pe/web/documentos_gestion</url>
+        <url>https://istrfa.edu.pe/web/docs/transparencia/documentos_gestion/pei_2024_2030.pdf</url>
+        <resolucion>R.D. N° 263-2024 IES RFA-DG</resolucion>
     </documento>
     <documento>
         <nombre>Reglamento institucional (RI)</nombre>
         <anio>2024</anio>
-        <url>https://istrfa.edu.pe/web/documentos_gestion</url>
+        <url>https://istrfa.edu.pe/web/docs/transparencia/documentos_gestion/reglamento_institucional_2024_2030.pdf</url>
+        <resolucion>R.D. N° 264-2024 IES RFA-DG</resolucion>
     </documento>
     <documento>
         <nombre>Manual de perfil de puestos (MPP)</nombre>
         <anio>2019</anio>
-        <url>https://istrfa.edu.pe/web/documentos_gestion</url>
+        <url>https://istrfa.edu.pe/web/docs/transparencia/documentos_gestion/manual_perfil_puestos.pdf</url>
+        <resolucion>R.D. N° 521-2019 IES RFA-DG</resolucion>
     </documento>
     <documento>
         <nombre>Plan de seguimiento de egresados (PSE)</nombre>
         <anio>2019</anio>
-        <url>https://istrfa.edu.pe/web/documentos_gestion</url>
+        <url>https://istrfa.edu.pe/web/docs/transparencia/documentos_gestion/plan_seguimiento_egresados.pdf</url>
+        <resolucion>R.D. N° 536-2019 IES RFA-DG</resolucion>
     </documento>
     <documento>
         <nombre>Plan anual de trabajo (PAT)</nombre>
         <anio>2025</anio>
-        <url>https://istrfa.edu.pe/web/documentos_gestion</url>
+        <url>https://istrfa.edu.pe/web/docs/transparencia/documentos_gestion/plan_anual_trabajo_2026.pdf</url>
+        <resolucion>R.D. N° 440-2025 IES RFA-DG</resolucion>
     </documento>
     <documento>
         <nombre>Manual de procesos académicos (MPA)</nombre>
         <anio>2019</anio>
-        <url>https://istrfa.edu.pe/web/documentos_gestion</url>
+        <url>https://istrfa.edu.pe/web/docs/transparencia/documentos_gestion/manual_procesos_academicos.pdf</url>
+        <resolucion>R.D. N° 522-2019 IES RFA-DG</resolucion>
     </documento>
 </documentos>
