@@ -1,0 +1,1143 @@
+
+/* ==================================================
+   PORTADA INSTITUCIONAL IES RFA
+   Autora: Susana Rubi Gonzales Valverde
+   Diseño institucional - Boceto aprobado
+   ================================================== */
+
+:root {
+    --hero-dark: #171717;
+    --hero-yellow: #ffce00;
+    --hero-red: #d00024;
+    --hero-cream: #ffe99a;
+}
+
+
+/* ==================================================
+   01. FONDO DE LA PORTADA
+   ================================================== */
+
+main > .hero {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    padding: 0;
+    margin: 0;
+    min-height: 0;
+
+    color: #ffffff;
+
+    background: linear-gradient(
+        125deg,
+        #262626 0%,
+        #171717 42%,
+        #111111 100%
+    );
+}
+
+main > .hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        125deg,
+        #ffffff05 0%,
+        #ffffff05 18%,
+        transparent 18%,
+        transparent 35%,
+        #ffffff03 35%,
+        #ffffff03 45%,
+        transparent 45%
+    );
+
+    pointer-events: none;
+    z-index: -1;
+}
+
+main > .hero::after,
+main > .hero .hero-art {
+    display: none;
+}
+
+
+/* ==================================================
+   02. DISTRIBUCIÓN PRINCIPAL
+   ================================================== */
+
+main > .hero .hero-grid {
+    position: relative;
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 48%)
+        minmax(0, 52%);
+
+    width: 100%;
+    max-width: none;
+
+    min-height: clamp(440px, 36.5vw, 530px);
+    height: auto;
+
+    padding: 0;
+    margin: 0;
+
+    gap: 0;
+    align-items: stretch;
+}
+
+
+/* ==================================================
+   03. TEXTO DE LA PORTADA
+   ================================================== */
+
+main > .hero .hero-copy {
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: flex-start;
+
+    min-width: 0;
+
+    padding: 36px 8px 36px 5vw;
+    gap: 0;
+
+    z-index: 3;
+}
+
+main > .hero .hero-copy .slide-stack {
+    display: block;
+    width: 100%;
+    height: auto;
+    min-height: 0;
+    margin: 0;
+    flex: 0 0 auto;
+}
+
+main > .hero .slide-layer:not(.is-active) {
+    display: none;
+}
+
+main > .hero .slide-layer.is-active {
+    visibility: visible;
+}
+
+main > .hero .hero-copy .eyebrow {
+    color: var(--hero-yellow);
+
+    font-size: clamp(.7rem, 1.2vw, 1rem);
+    font-weight: 800;
+    letter-spacing: 1.6px;
+
+    margin-bottom: 23px;
+}
+
+
+/* ==================================================
+   04. TÍTULO PRINCIPAL
+   ================================================== */
+
+main > .hero .hero-copy h1 {
+    color: #ffffff;
+
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: clamp(2.1rem, 4.05vw, 4.5rem);
+    font-weight: 850;
+
+    letter-spacing: -.05em;
+    line-height: 1.06;
+
+    min-height: 0;
+    margin: 0 0 20px;
+
+    overflow-wrap: normal;
+}
+
+main > .hero .hero-copy h1 em {
+    color: var(--hero-yellow);
+    font-style: normal;
+}
+
+/* Línea roja decorativa */
+
+main > .hero .hero-copy h1::after {
+    content: "";
+    display: block;
+
+    width: 100px;
+    height: 5px;
+
+    margin-top: 24px;
+
+    background: var(--hero-red);
+    border-radius: 10px;
+}
+
+
+/* ==================================================
+   05. DESCRIPCIÓN
+   ================================================== */
+
+main > .hero .hero-copy p {
+    color: #f0f0f0;
+
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: clamp(.95rem, 1.35vw, 1.18rem);
+
+    line-height: 1.55;
+    font-weight: 400;
+
+    max-width: 560px;
+    min-height: 0;
+
+    margin: 0;
+}
+
+
+/* ==================================================
+   06. BOTONES PRINCIPALES
+   ================================================== */
+
+main > .hero .hero-copy .actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: 15px;
+    margin: 25px 0 16px;
+}
+
+main > .hero .actions .btn {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+
+    min-height: 52px;
+
+    gap: 12px;
+    padding: 13px 22px;
+
+    font-size: .96rem;
+    font-weight: 750;
+
+    border-radius: 10px;
+
+    transition:
+        background-color .25s ease,
+        transform .25s ease,
+        box-shadow .25s ease;
+}
+
+main > .hero .actions .btn i {
+    font-size: 1.2rem;
+}
+
+main > .hero .actions .yellow {
+    color: #141414;
+    background: var(--hero-yellow);
+    border: 1px solid var(--hero-yellow);
+}
+
+main > .hero .actions .outline {
+    color: white;
+    background: transparent;
+    border: 1.5px solid #ffffffcc;
+}
+
+@media (hover: hover) and (pointer: fine) {
+
+    main > .hero .actions .yellow:hover {
+        background: #ffe185;
+        transform: translateY(-3px);
+        box-shadow: 0 6px 20px #ffce0020;
+    }
+
+    main > .hero .actions .outline:hover {
+        background: #ffffff16;
+        transform: translateY(-3px);
+    }
+
+}
+
+
+/* ==================================================
+   07. FOTOGRAFÍA DIAGONAL
+   ================================================== */
+
+main > .hero .hero-visual {
+    position: relative;
+
+    width: 100%;
+    min-width: 0;
+    min-height: 0;
+    height: auto;
+
+    margin: 0;
+    padding: 0;
+
+    align-self: stretch;
+    overflow: hidden;
+
+    background: var(--hero-yellow);
+
+    border: none;
+    border-radius: 0;
+
+    opacity: 1;
+    filter: none;
+
+    clip-path: polygon(
+        14% 9%,
+        100% 3%,
+        100% 100%,
+        0 100%
+    );
+}
+
+main > .hero .hero-visual img {
+    position: absolute;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+    max-width: none;
+
+    margin: 0;
+
+    object-fit: cover;
+    object-position: center center;
+
+    opacity: 1;
+    filter: brightness(1.12) contrast(1.02);
+
+    transform: none;
+    mix-blend-mode: normal;
+
+    clip-path: polygon(
+        16% 9%,
+        100% 3%,
+        100% 100%,
+        2% 100%
+    );
+}
+
+/* Eliminar capas oscuras del diseño anterior */
+
+main > .hero .hero-visual::before {
+    content: none;
+    display: none;
+}
+
+
+/* ==================================================
+   08. FIGURAS GEOMÉTRICAS AMARILLAS
+   ================================================== */
+
+main > .hero .hero-visual::after {
+    content: "";
+    position: absolute;
+
+    inset: auto 0 0 auto;
+
+    width: 53%;
+    height: 32%;
+
+    margin: 0;
+
+    background: linear-gradient(
+        122deg,
+        #ffdc43 0%,
+        #ffdc43 42%,
+        #d8a900 42%,
+        #d8a900 62%,
+        #ffce00 62%
+    );
+
+    clip-path: polygon(
+        88% 65%,
+        100% 0,
+        100% 100%,
+        0 100%
+    );
+
+    transform: none;
+    opacity: 1;
+
+    pointer-events: none;
+    z-index: 2;
+}
+
+
+/* ==================================================
+   09. ETIQUETA SOBRE LA FOTOGRAFÍA
+   ================================================== */
+
+main > .hero .photo-label {
+    position: absolute;
+
+    inset: 11% auto auto 18%;
+
+    display: inline-block;
+
+    padding: 11px 27px;
+
+    color: #141414;
+    background: var(--hero-red);
+
+    font-size: clamp(.65rem, 1.05vw, .9rem);
+    font-weight: 800;
+
+    border: none;
+    border-radius: 0;
+
+    isolation: isolate;
+
+    clip-path: polygon(
+        5% 0,
+        100% 0,
+        95% 100%,
+        0 100%
+    );
+
+    z-index: 5;
+}
+
+main > .hero .photo-label::before {
+    content: "";
+    position: absolute;
+
+    inset: 0 5px 0 0;
+
+    background: var(--hero-yellow);
+    z-index: -1;
+}
+
+main > .hero .visual-number {
+    display: none;
+}
+
+
+/* ==================================================
+   10. CONTROLES DEL CARRUSEL
+   ================================================== */
+
+main > .hero .controls {
+    display: flex;
+    align-items: center;
+
+    gap: 10px;
+    margin: 0;
+}
+
+main > .hero .controls button {
+    display: inline-flex;
+
+    justify-content: center;
+    align-items: center;
+
+    width: 36px;
+    height: 36px;
+
+    color: white;
+    background: #ffffff09;
+
+    border: 1px solid #ffffff40;
+    border-radius: 50%;
+
+    font-size: .8rem;
+
+    transition:
+        background .25s ease,
+        color .25s ease;
+}
+
+main > .hero .controls button:hover {
+    background: #ffe99a;
+    color: #141414;
+}
+
+main > .hero #slide-num {
+    color: #eeeeee;
+
+    font-size: .75rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+
+/* ==================================================
+   11. ACCESOS RÁPIDOS
+   ================================================== */
+
+main > .quick-section {
+    width: 94%;
+    max-width: 1500px;
+
+    padding-block: 28px;
+    margin-inline: auto;
+
+    background: white;
+}
+
+main > .quick-section .quick-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(5, minmax(0, 1fr));
+
+    gap: 10px;
+
+    padding: 0;
+    background: transparent;
+
+    border: none;
+    box-shadow: none;
+}
+
+main > .quick-section .quick-grid a {
+    position: relative;
+
+    display: grid;
+
+    grid-template-columns:
+        auto minmax(0, 1fr) auto;
+
+    align-items: center;
+
+    min-height: 90px;
+
+    padding: 15px;
+    gap: 12px;
+
+    background: #ffffff;
+    color: #171717;
+
+    border: 1px solid #dedede;
+    border-radius: 10px;
+
+    box-shadow: none;
+
+    transition:
+        transform .25s ease,
+        background .25s ease,
+        border-color .25s ease,
+        box-shadow .25s ease;
+}
+
+main > .quick-section .quick-grid a::before {
+    content: none;
+}
+
+main > .quick-section .quick-grid a::after {
+    content: "\203A";
+
+    position: static;
+
+    color: #171717;
+    background: transparent;
+
+    width: auto;
+    height: auto;
+
+    font-size: 1.5rem;
+    line-height: 1;
+
+    transform: none;
+}
+
+main > .quick-section .quick-grid a i {
+    display: block;
+
+    width: auto;
+    height: auto;
+
+    color: #141414;
+    background: transparent;
+
+    font-size: clamp(1.4rem, 2.4vw, 2.1rem);
+}
+
+main > .quick-section .quick-info {
+    display: flex;
+    flex-direction: column;
+
+    min-width: 0;
+    gap: 3px;
+}
+
+main > .quick-section .quick-info strong {
+    color: #171717;
+
+    font-size: clamp(.78rem, 1.1vw, 1rem);
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+main > .quick-section .quick-info small {
+    color: #444444;
+
+    font-size: .72rem;
+    line-height: 1.35;
+}
+
+/* Tarjeta destacada de Admisión */
+
+main > .quick-section .quick-grid a.quick-featured {
+    background: #ffe99a;
+    border-color: #ffe99a;
+}
+
+@media (hover: hover) and (pointer: fine) {
+
+    main > .quick-section .quick-grid a:hover {
+        background: #fff4ce;
+        border-color: #dfc46b;
+
+        transform: translateY(-4px);
+
+        box-shadow: 0 8px 20px #00000010;
+    }
+
+}
+
+
+/* ==================================================
+   12. FRANJA NEGRA DE ESTADÍSTICAS
+   ================================================== */
+
+main > .rfa-metrics {
+    position: relative;
+    isolation: isolate;
+
+    overflow: hidden;
+    padding: 30px 0 20px;
+
+    color: white;
+
+    background: linear-gradient(
+        115deg,
+        #141414,
+        #252525
+    );
+}
+
+main > .rfa-metrics .metrics-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, minmax(0, 1fr));
+
+    gap: 0;
+    width: 94%;
+    max-width: 1500px;
+}
+
+main > .rfa-metrics .metric-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    min-width: 0;
+    min-height: 85px;
+
+    gap: 18px;
+    padding: 10px 20px;
+
+    border-right: 1px solid #ffffff60;
+}
+
+main > .rfa-metrics .metric-item:last-child {
+    border-right: none;
+}
+
+main > .rfa-metrics .metric-item i {
+    flex-shrink: 0;
+
+    color: var(--hero-yellow);
+    font-size: clamp(1.7rem, 3.3vw, 3rem);
+}
+
+main > .rfa-metrics .metric-item strong {
+    display: block;
+
+    color: #ffffff;
+
+    font-size: clamp(1.6rem, 3vw, 2.6rem);
+    font-weight: 800;
+    line-height: 1.15;
+}
+
+main > .rfa-metrics .metric-item p {
+    color: #eeeeee;
+
+    font-size: .87rem;
+    line-height: 1.4;
+
+    margin: 4px 0 0;
+}
+
+main > .rfa-metrics .metric-item .quality-text {
+    font-size: clamp(.95rem, 1.5vw, 1.25rem);
+    line-height: 1.35;
+}
+
+main > .rfa-metrics .metrics-note {
+    color: #cccccc;
+
+    margin: 10px 0 0;
+
+    text-align: center;
+    font-size: .7rem;
+}
+
+
+/* ==================================================
+   13. FRANJA DECORATIVA AMARILLA Y ROJA
+   ================================================== */
+
+main > .rfa-metrics::after {
+    content: "";
+    position: absolute;
+
+    bottom: 0;
+    left: 0;
+    right: 0;
+
+    height: 8px;
+
+    background: linear-gradient(
+        110deg,
+        #ffce00 0%,
+        #ffce00 35%,
+        #f09b00 44%,
+        #d00024 65%,
+        #a8001c 100%
+    );
+}
+
+
+/* ==================================================
+   14. CONVOCATORIAS
+   ================================================== */
+
+main > .admission {
+    background: #fff3c5;
+    border-bottom: 1px solid #e8d9a3;
+}
+
+main > .admission .admission-inner {
+    padding-block: 24px;
+}
+
+main > .admission h2 {
+    font-size: clamp(1.5rem, 2.6vw, 2.3rem);
+    margin-bottom: 6px;
+}
+
+main > .admission p {
+    color: #555555;
+    margin: 0;
+}
+
+main > .admission .eyebrow {
+    color: #896b1b;
+    font-size: .72rem;
+    margin-bottom: 6px;
+}
+
+main > #programas {
+    padding-top: 45px;
+}
+
+
+/* ==================================================
+   15. LAPTOPS PEQUEÑAS Y TABLETS
+   ================================================== */
+
+@media (max-width: 1100px) {
+
+    main > .hero .hero-copy {
+        padding-left: 4vw;
+    }
+
+    main > .hero .hero-copy h1 {
+        font-size: clamp(2rem, 4vw, 3rem);
+    }
+
+    main > .hero .actions .btn {
+        padding: 12px 15px;
+        font-size: .85rem;
+    }
+
+    main > .quick-section .quick-grid {
+        grid-template-columns:
+            repeat(3, minmax(0, 1fr));
+    }
+
+    main > .rfa-metrics .metrics-grid {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+
+    main > .rfa-metrics .metric-item {
+        justify-content: flex-start;
+    }
+
+    main > .rfa-metrics .metric-item:nth-child(2) {
+        border-right: none;
+    }
+
+}
+
+
+/* ==================================================
+   16. CELULARES
+   ================================================== */
+
+@media (max-width: 760px) {
+
+    main > .hero .hero-grid {
+        grid-template-columns: minmax(0, 1fr);
+        min-height: 0;
+    }
+
+    main > .hero .hero-copy {
+        padding: 35px 6% 25px;
+    }
+
+    main > .hero .hero-copy h1 {
+        font-size: clamp(2rem, 8vw, 3.2rem);
+        line-height: 1.1;
+    }
+
+    main > .hero .hero-copy h1::after {
+        width: 70px;
+        margin-top: 18px;
+    }
+
+    main > .hero .hero-copy .eyebrow {
+        font-size: .7rem;
+        margin-bottom: 18px;
+    }
+
+    main > .hero .hero-copy p {
+        font-size: 1rem;
+    }
+
+    main > .hero .hero-visual {
+        min-height: 0;
+        aspect-ratio: 16 / 10;
+
+        border-top: 5px solid var(--hero-yellow);
+
+        clip-path: none;
+    }
+
+    main > .hero .hero-visual img {
+        clip-path: none;
+    }
+
+    main > .hero .hero-visual::after {
+        width: 45%;
+        height: 30%;
+    }
+
+    main > .hero .photo-label {
+        inset: 12px auto auto 12px;
+
+        padding: 9px 18px;
+        font-size: .65rem;
+    }
+
+    main > .quick-section {
+        width: 92%;
+        padding-block: 20px;
+    }
+
+    main > .quick-section .quick-grid {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+        gap: 10px;
+    }
+
+    main > .quick-section .quick-grid a {
+        min-height: 90px;
+        padding: 12px;
+        gap: 8px;
+    }
+
+    main > .quick-section .quick-info strong {
+        font-size: .8rem;
+    }
+
+    main > .quick-section .quick-info small {
+        font-size: .7rem;
+    }
+
+    main > .rfa-metrics {
+        padding: 20px 0;
+    }
+
+    main > .rfa-metrics .metric-item {
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+
+        text-align: center;
+
+        padding: 20px 8px;
+        gap: 10px;
+    }
+
+    main > .rfa-metrics .metric-item i {
+        font-size: 2rem;
+    }
+
+    main > .rfa-metrics .metric-item strong {
+        font-size: 1.8rem;
+    }
+
+    main > .rfa-metrics .metric-item .quality-text {
+        font-size: 1rem;
+    }
+
+}
+
+
+/* ==================================================
+   17. CELULARES PEQUEÑOS
+   ================================================== */
+
+@media (max-width: 420px) {
+
+    main > .hero .hero-copy .actions {
+        width: 100%;
+    }
+
+    main > .hero .actions .btn {
+        width: 100%;
+    }
+
+    main > .quick-section .quick-grid {
+        grid-template-columns: 1fr;
+    }
+
+    main > .quick-section .quick-grid a {
+        min-height: 75px;
+    }
+
+}
+
+
+/* ==================================================
+   18. ACCESIBILIDAD
+   ================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    main > .hero .btn,
+    main > .hero .controls button,
+    main > .quick-section .quick-grid a {
+        transition: none;
+    }
+
+    main > .hero .btn:hover,
+    main > .quick-section .quick-grid a:hover {
+        transform: none;
+    }
+
+}
+
+/* ==================================================
+   PERFECCIONAMIENTO DE LA IMAGEN INSTITUCIONAL
+   ================================================== */
+
+@media (min-width: 761px) {
+
+    main > .hero .hero-visual {
+        background: #ffce00;
+
+        clip-path: polygon(
+            14% 9%,
+            100% 3%,
+            100% 100%,
+            0 100%
+        );
+    }
+
+    main > .hero .hero-visual img {
+        width: 100%;
+        height: 100%;
+
+        object-fit: cover;
+        object-position: 60% center;
+
+        opacity: 1;
+        filter: brightness(1.16) contrast(1.03);
+
+        clip-path: polygon(
+            17% 9%,
+            100% 3%,
+            100% 100%,
+            2.5% 100%
+        );
+    }
+
+    /* Decoración geométrica inferior */
+
+    main > .hero .hero-visual::after {
+        position: absolute;
+        inset: auto 0 0 auto;
+
+        width: 65%;
+        height: 35%;
+
+        background: linear-gradient(
+            120deg,
+            #ffdc35 0%,
+            #ffdc35 48%,
+            #d5a600 48%,
+            #d5a600 65%,
+            #ffce00 65%
+        );
+
+        clip-path: polygon(
+            0 100%,
+            87% 65%,
+            100% 0,
+            100% 100%
+        );
+
+        transform: none;
+        opacity: 1;
+        pointer-events: none;
+    }
+
+}
+
+/* Etiqueta institucional con borde rojo */
+
+main > .hero .photo-label {
+    background: #d00024;
+    padding: 12px 30px 12px 24px;
+
+    clip-path: polygon(
+        5% 0,
+        100% 0,
+        95% 100%,
+        0 100%
+    );
+}
+
+main > .hero .photo-label::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background: #ffce00;
+
+    clip-path: polygon(
+        0 0,
+        98% 0,
+        93% 100%,
+        0 100%
+    );
+
+    z-index: -1;
+}
+
+/* Mantener la fotografía iluminada en celulares */
+
+@media (max-width: 760px) {
+
+    main > .hero .hero-visual img {
+        filter: brightness(1.12);
+        object-position: center;
+    }
+
+}
+
+
+/* ==================================================
+   AMPLIACIÓN DE LA FOTOGRAFÍA PRINCIPAL
+   ================================================== */
+
+@media (min-width: 761px) {
+
+    /* Dar mayor protagonismo a la fotografía */
+
+    main > .hero .hero-grid {
+        grid-template-columns:
+            minmax(0, 42%)
+            minmax(0, 58%);
+    }
+
+    /* Ajustar el espacio del texto */
+
+    main > .hero .hero-copy {
+        padding: 35px 10px 35px 4vw;
+    }
+
+    main > .hero .hero-copy h1 {
+        font-size: clamp(2rem, 3.55vw, 4rem);
+        line-height: 1.08;
+    }
+
+    /* Acercar la fotografía hacia la izquierda */
+
+    main > .hero .hero-visual {
+        clip-path: polygon(
+            9% 6%,
+            100% 0,
+            100% 100%,
+            0 100%
+        );
+    }
+
+    main > .hero .hero-visual img {
+        width: 100%;
+        height: 100%;
+
+        object-fit: cover;
+        object-position: center;
+
+        filter: brightness(1.18);
+
+        clip-path: polygon(
+            11% 6%,
+            100% 0,
+            100% 100%,
+            2% 100%
+        );
+    }
+
+    /* Etiqueta de formación */
+
+    main > .hero .photo-label {
+        inset: 10% auto auto 13%;
+    }
+
+    /* Decoración inferior menos invasiva */
+
+    main > .hero .hero-visual::after {
+        width: 52%;
+        height: 25%;
+    }
+
+}
+
+/* Ajuste de botones en tablets y laptops pequeñas */
+
+@media (min-width: 761px) and (max-width: 1100px) {
+
+    main > .hero .actions .btn {
+        font-size: .82rem;
+        padding: 12px 14px;
+    }
+
+}

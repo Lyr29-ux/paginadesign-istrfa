@@ -1,0 +1,431 @@
+
+/* ============================================
+   IDENTIDAD INSTITUCIONAL - IES RFA
+   Autora: Susana Rubi Gonzales Valverde
+   ============================================ */
+
+.rfa-identidad {
+    position: relative;
+    isolation: isolate;
+
+    padding: 65px 0 55px;
+
+    background:
+        radial-gradient(
+            ellipse at top right,
+            #39301a 0%,
+            transparent 45%
+        ),
+        linear-gradient(
+            135deg,
+            #202020,
+            #101010 65%,
+            #1e1b13
+        );
+
+    color: #ffffff;
+    overflow: hidden;
+}
+
+/* DECORACIONES INSTITUCIONALES */
+
+.rfa-identidad::before {
+    content: "";
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 200px;
+    height: 100px;
+
+    background: #ffce00;
+    clip-path: polygon(0 0, 100% 0, 0 100%);
+
+    z-index: -1;
+}
+
+.rfa-identidad::after {
+    content: "";
+    position: absolute;
+
+    right: 0;
+    bottom: 0;
+
+    width: 250px;
+    height: 90px;
+
+    background: linear-gradient(
+        160deg,
+        #d00024 40%,
+        #ffce00 40%
+    );
+
+    clip-path: polygon(100% 0, 100% 100%, 0 100%);
+
+    z-index: -1;
+}
+
+/* DISTRIBUCIÓN PRINCIPAL */
+
+.rfa-identidad .identidad-grid {
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 44%)
+        minmax(0, 56%);
+
+    align-items: center;
+    gap: 0;
+}
+
+.rfa-identidad .identidad-texto {
+    padding-right: 40px;
+}
+
+/* ETIQUETA SUPERIOR */
+
+.rfa-identidad .identidad-etiqueta {
+    display: inline-block;
+
+    color: #ffce00;
+
+    font-size: .78rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+
+    margin-bottom: 22px;
+}
+
+.rfa-identidad .identidad-etiqueta::after {
+    content: "";
+    display: block;
+
+    width: 55px;
+    height: 4px;
+
+    margin-top: 13px;
+
+    background: #ffce00;
+    border-radius: 3px;
+}
+
+/* TÍTULO PRINCIPAL */
+
+.rfa-identidad h2 {
+    margin: 0 0 20px;
+
+    font-size: clamp(2.3rem, 4vw, 4rem);
+    font-weight: 850;
+    line-height: 1.08;
+
+    letter-spacing: -1.5px;
+    color: #ffffff;
+}
+
+.rfa-identidad h2 em {
+    display: block;
+
+    color: #ffce00;
+    font-style: normal;
+}
+
+.rfa-identidad .identidad-texto p {
+    color: #e0e0e0;
+
+    font-size: 1rem;
+    line-height: 1.8;
+
+    margin: 0 0 28px;
+}
+
+/* BOTONES PREMIUM */
+
+.rfa-identidad .identidad-botones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.rfa-identidad .identidad-botones a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 10px;
+    padding: 14px 17px;
+
+    border-radius: 9px;
+
+    font-size: .87rem;
+    font-weight: 750;
+    text-decoration: none;
+
+    transition: transform .25s ease,
+                background .25s ease,
+                color .25s ease;
+}
+
+.rfa-identidad .identidad-primario {
+    background: #ffce00;
+    color: #171717;
+
+    border: 1px solid #ffce00;
+}
+
+.rfa-identidad .identidad-secundario {
+    background: transparent;
+    color: #ffffff;
+
+    border: 1px solid #999999;
+}
+
+.rfa-identidad .identidad-primario:hover {
+    background: #ffe17a;
+    transform: translateY(-3px);
+}
+
+.rfa-identidad .identidad-secundario:hover {
+    background: #ffffff;
+    color: #171717;
+
+    transform: translateY(-3px);
+}
+
+/* FOTOGRAFÍA REAL DEL INSTITUTO */
+
+.rfa-identidad .identidad-foto {
+    position: relative;
+
+    padding: 6px;
+
+    background: linear-gradient(
+        135deg,
+        #ffe180,
+        #ffce00,
+        #b58a08
+    );
+
+    border-radius: 24px 8px 24px 8px;
+
+    box-shadow: 0 15px 35px #0005;
+}
+
+.rfa-identidad .identidad-foto img {
+    display: block;
+
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+
+    object-fit: cover;
+
+    border-radius: 19px 4px 19px 4px;
+
+    filter: brightness(1.06);
+}
+
+/* ETIQUETA DE UBICACIÓN */
+
+.rfa-identidad .identidad-ubicacion {
+    position: absolute;
+
+    right: 15px;
+    bottom: 17px;
+
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    padding: 11px 16px;
+
+    background: #ffce00;
+    color: #171717;
+
+    border-radius: 30px;
+
+    font-size: .73rem;
+    font-weight: 800;
+
+    box-shadow: 0 4px 15px #0004;
+}
+
+/* SEPARADOR DORADO */
+
+.rfa-identidad .identidad-separador {
+    display: flex;
+    align-items: center;
+
+    gap: 20px;
+    margin: 35px 0 25px;
+
+    color: #ffce00;
+    font-size: 25px;
+}
+
+.rfa-identidad .identidad-separador span {
+    height: 1px;
+    flex: 1;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #c6a34c,
+        transparent
+    );
+}
+
+/* TARJETAS DE VALORES */
+
+.rfa-identidad .identidad-valores {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.rfa-identidad .identidad-valor {
+    display: flex;
+    align-items: center;
+
+    gap: 16px;
+    padding: 20px;
+
+    background: linear-gradient(
+        135deg,
+        #ffffff0d,
+        #ffffff03
+    );
+
+    border: 1px solid #ffffff35;
+    border-radius: 14px;
+
+    transition: transform .3s ease,
+                border-color .3s ease;
+}
+
+.rfa-identidad .identidad-valor:hover {
+    transform: translateY(-5px);
+    border-color: #ffce00;
+}
+
+/* ICONOS DORADOS */
+
+.rfa-identidad .identidad-icono {
+    display: grid;
+    place-items: center;
+
+    width: 58px;
+    height: 58px;
+    flex-shrink: 0;
+
+    background: linear-gradient(
+        135deg,
+        #fff2b8,
+        #ffce00
+    );
+
+    color: #171717;
+
+    border-radius: 12px;
+
+    font-size: 25px;
+}
+
+.rfa-identidad .identidad-valor > div:last-child {
+    padding-left: 15px;
+    border-left: 2px solid #ffce00;
+}
+
+.rfa-identidad .identidad-valor h3 {
+    color: #ffffff;
+
+    font-size: 1.1rem;
+    margin: 0 0 6px;
+}
+
+.rfa-identidad .identidad-valor p {
+    color: #d4d4d4;
+
+    font-size: .85rem;
+    line-height: 1.5;
+    margin: 0;
+}
+
+/* TABLETS */
+
+@media (max-width: 1024px) {
+
+    .rfa-identidad .identidad-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .rfa-identidad .identidad-texto {
+        padding-right: 25px;
+    }
+
+    .rfa-identidad .identidad-valor {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+}
+
+/* CELULARES */
+
+@media (max-width: 700px) {
+
+    .rfa-identidad {
+        padding: 50px 0 45px;
+    }
+
+    .rfa-identidad .identidad-grid {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    .rfa-identidad .identidad-texto {
+        padding-right: 0;
+    }
+
+    .rfa-identidad .identidad-botones {
+        flex-direction: column;
+    }
+
+    .rfa-identidad .identidad-valores {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .rfa-identidad .identidad-valor {
+        flex-direction: row;
+        align-items: center;
+    }
+
+    .rfa-identidad .identidad-ubicacion {
+        font-size: .65rem;
+        padding: 8px 12px;
+    }
+
+    .rfa-identidad::before {
+        width: 100px;
+        height: 40px;
+    }
+
+}
+
+/* ACCESIBILIDAD */
+
+.rfa-identidad a:focus-visible {
+    outline: 3px solid #ffce00;
+    outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .rfa-identidad *,
+    .rfa-identidad *:hover {
+        transition: none;
+        transform: none;
+    }
+
+}

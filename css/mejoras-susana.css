@@ -1,0 +1,646 @@
+
+/* =====================================================
+   MODERNIZACIÓN DEL PORTAL INSTITUCIONAL IES RFA
+   Autora: Susana Rubi Gonzales Valverde
+   Rama: mejoras-susana
+   ===================================================== */
+
+
+/* =====================================================
+   01. VARIABLES COMPLEMENTARIAS
+   ===================================================== */
+
+:root {
+    --rfa-shadow: 0 8px 28px rgba(0, 0, 0, .08);
+    --rfa-radius: 14px;
+    --rfa-transition: .25s ease;
+
+    --rfa-hover: #ffe88a;
+    --rfa-active: #fff2bb;
+    --rfa-cream: #fff5d6;
+    --rfa-gold-soft: #d6b34b;
+    --rfa-gold-dark: #795b13;
+}
+
+
+/* =====================================================
+   02. ESTILOS GENERALES
+   ===================================================== */
+
+body {
+    font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+    -webkit-font-smoothing: antialiased;
+}
+
+
+/* =====================================================
+   03. BARRA SUPERIOR
+   ===================================================== */
+
+.top {
+    background: #141414;
+    font-size: .78rem;
+}
+
+.top-inner {
+    padding-block: 10px;
+}
+
+.top-inner a {
+    transition: color var(--rfa-transition);
+}
+
+.top-inner a:hover {
+    color: var(--gold);
+}
+
+.flag {
+    height: 4px;
+}
+
+
+/* =====================================================
+   04. ENCABEZADO INSTITUCIONAL
+   ===================================================== */
+
+body > header {
+    background: #ffffff;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, .07);
+}
+
+.brand {
+    padding-block: 16px;
+}
+
+.identity {
+    transition: opacity var(--rfa-transition);
+}
+
+.identity:hover {
+    opacity: .85;
+}
+
+.identity strong {
+    font-weight: 750;
+}
+
+.identity img {
+    object-fit: contain;
+}
+
+.institution-details > div {
+    transition: transform var(--rfa-transition);
+}
+
+.institution-details > div:hover {
+    transform: translateY(-3px);
+}
+
+.institution-details b {
+    color: var(--red);
+}
+
+
+/* =====================================================
+   05. BOTONES GENERALES
+   ===================================================== */
+
+.btn {
+    border-radius: 8px;
+    gap: 8px;
+
+    transition:
+        background var(--rfa-transition),
+        transform var(--rfa-transition),
+        box-shadow var(--rfa-transition);
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 16px rgba(0, 0, 0, .12);
+}
+
+.btn.yellow:hover {
+    background: #f0bf00;
+}
+
+.desktop-cta {
+    border-radius: 8px;
+}
+
+
+/* =====================================================
+   06. NAVEGACIÓN PRINCIPAL
+   ===================================================== */
+
+header #nav.navigation {
+    font-weight: 650;
+}
+
+header #nav.navigation > a,
+header #nav .nav-group > summary {
+    color: var(--dark);
+
+    transition:
+        background-color .25s ease,
+        color .25s ease,
+        box-shadow .25s ease;
+}
+
+header #nav .nav-group > summary i {
+    margin-left: 5px;
+    font-size: .7rem;
+    transition: transform .25s ease;
+}
+
+header #nav .nav-group[open] > summary i {
+    transform: rotate(180deg);
+}
+
+
+/* Página actual */
+
+header #nav.navigation > a[aria-current="page"] {
+    box-shadow: inset 0 -3px 0 #c5a13d;
+}
+
+
+/* Categoría abierta */
+
+header #nav .nav-group[open] > summary {
+    background: var(--rfa-active);
+    color: var(--rfa-gold-dark);
+    box-shadow: inset 0 -3px 0 #c5a13d;
+}
+
+
+/* =====================================================
+   07. SUBMENÚS
+   ===================================================== */
+
+header #nav .nav-group .dropdown {
+    background: #ffffff;
+    border-radius: 0 0 12px 12px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, .12);
+    padding: 10px;
+}
+
+header #nav .nav-group:not([open]) > .dropdown {
+    display: none;
+}
+
+header #nav .nav-group[open] > .dropdown {
+    display: block;
+}
+
+header #nav .nav-group .dropdown a {
+    position: relative;
+    padding: 13px 14px;
+    margin: 4px 0;
+
+    border-radius: 8px;
+    border-left: 3px solid transparent;
+    border-bottom: 1px solid #eeeeee;
+
+    color: var(--dark);
+    line-height: 1.4;
+
+    transition:
+        background-color .25s ease,
+        color .25s ease,
+        transform .25s ease,
+        box-shadow .25s ease,
+        border-color .25s ease;
+}
+
+header #nav .nav-group .dropdown a:last-child {
+    border-bottom: none;
+}
+
+
+/* Opción seleccionada */
+
+header #nav .nav-group .dropdown a:active,
+header #nav .nav-group .dropdown a[aria-current="page"] {
+    background: #ffedaf;
+    color: var(--rfa-gold-dark);
+    border-left-color: #c5a13d;
+}
+
+
+/* =====================================================
+   08. EFECTOS DEL MOUSE
+   ===================================================== */
+
+@media (hover: hover) and (pointer: fine) {
+
+    /* Menú principal */
+
+    header #nav.navigation > a:hover,
+    header #nav .nav-group > summary:hover {
+        background: var(--rfa-hover);
+        color: var(--rfa-gold-dark);
+        box-shadow: inset 0 -3px 0 var(--rfa-gold-soft);
+    }
+
+    /* Mantener el color de la categoría abierta */
+
+    header #nav .nav-group[open] > summary,
+    header #nav .nav-group[open] > summary:hover {
+        background: var(--rfa-active);
+        color: var(--rfa-gold-dark);
+        box-shadow: inset 0 -3px 0 #c5a13d;
+    }
+
+    /* Elevación de las opciones internas */
+
+    header #nav .nav-group .dropdown a:hover {
+        background: var(--rfa-cream);
+        color: var(--rfa-gold-dark);
+        border-left-color: var(--rfa-gold-soft);
+
+        transform: translate(3px, -2px);
+
+        box-shadow: 0 5px 12px rgba(0, 0, 0, .07);
+
+        z-index: 2;
+    }
+
+}
+
+
+/* =====================================================
+   09. ANIMACIÓN DEL SUBMENÚ
+   ===================================================== */
+
+@keyframes rfaMenuEntrada {
+
+    from {
+        opacity: 0;
+        transform: translateY(-5px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+@media (min-width: 1025px) {
+
+    header #nav .nav-group[open] > .dropdown {
+        animation: rfaMenuEntrada .22s ease-out;
+    }
+
+}
+
+
+/* =====================================================
+   10. MENÚ PARA COMPUTADORAS
+   ===================================================== */
+
+@media (min-width: 1025px) {
+
+    header .menu-toggle {
+        display: none;
+    }
+
+    header #nav.navigation {
+        display: flex;
+        position: relative;
+
+        align-items: center;
+        justify-content: space-between;
+
+        flex-wrap: wrap;
+        gap: 0;
+
+        width: 100%;
+        max-width: none;
+        max-height: none;
+
+        margin-inline: auto;
+        padding-inline: 3%;
+
+        overflow: visible;
+        visibility: visible;
+        transform: none;
+
+        background: var(--gold);
+    }
+
+    header #nav.navigation::before {
+        display: none;
+    }
+
+    header #nav.navigation > a,
+    header #nav .nav-group > summary {
+        display: flex;
+        align-items: center;
+        gap: 5px;
+
+        padding: 15px 9px;
+
+        font-size: clamp(.72rem, 1vw, .9rem);
+        font-weight: 700;
+        white-space: nowrap;
+    }
+
+    header #nav .nav-group {
+        position: relative;
+    }
+
+    header #nav .nav-group .dropdown {
+        position: absolute;
+
+        top: 100%;
+        left: 0;
+        right: auto;
+
+        width: 270px;
+        min-width: 245px;
+        max-width: 320px;
+        max-height: 60vh;
+
+        overflow-y: auto;
+
+        background: #ffffff;
+
+        border: none;
+        border-top: 3px solid var(--rfa-gold-soft);
+        border-radius: 0 0 12px 12px;
+
+        box-shadow: 0 10px 30px rgba(0, 0, 0, .12);
+
+        padding: 10px;
+        z-index: 50;
+    }
+
+    header #nav .nav-group:nth-last-of-type(-n+3) .dropdown {
+        left: auto;
+        right: 0;
+    }
+
+}
+
+
+/* =====================================================
+   11. MENÚ HAMBURGUESA PARA TABLETS Y CELULARES
+   ===================================================== */
+
+@media (max-width: 1024px) {
+
+    header .institution-details {
+        display: none;
+    }
+
+    header .menu-toggle {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+
+        gap: 8px;
+        padding: 12px 16px;
+
+        min-height: 44px;
+
+        background: var(--gold);
+        color: var(--dark);
+
+        border: none;
+        border-radius: 8px;
+
+        font-weight: 700;
+        flex-shrink: 0;
+
+        transition: background .25s ease;
+    }
+
+    header .menu-toggle:hover {
+        background: var(--rfa-hover);
+    }
+
+    header #nav.navigation {
+        display: none;
+        position: relative;
+
+        width: 100%;
+        max-width: none;
+        max-height: 65vh;
+
+        margin: 0;
+        padding: 10px 15px;
+
+        background: #ffffff;
+
+        overflow-y: auto;
+        overscroll-behavior: contain;
+
+        border-top: 4px solid var(--gold);
+
+        transform: none;
+        visibility: visible;
+    }
+
+    header #nav.navigation.open {
+        display: block;
+    }
+
+    header #nav.navigation::before {
+        display: none;
+    }
+
+    header #nav.navigation > a,
+    header #nav .nav-group > summary {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+        padding: 14px;
+
+        border-bottom: 1px solid #eeeeee;
+
+        font-size: .95rem;
+        border-radius: 6px;
+    }
+
+    header #nav .nav-group .dropdown {
+        position: static;
+
+        width: 100%;
+        min-width: 0;
+        max-width: none;
+        max-height: none;
+
+        box-shadow: none;
+
+        border: none;
+        border-left: 3px solid var(--rfa-gold-soft);
+
+        background: #fafafa;
+        padding: 8px;
+    }
+
+    header #nav .nav-group[open] > summary {
+        background: var(--rfa-active);
+        color: var(--rfa-gold-dark);
+    }
+
+    header #nav .nav-group .dropdown a {
+        font-size: .9rem;
+        overflow-wrap: anywhere;
+    }
+
+}
+
+
+/* =====================================================
+   12. OPTIMIZACIÓN DE LA PORTADA PRINCIPAL
+   ===================================================== */
+
+.hero .hero-copy {
+    justify-content: center;
+    padding-block: 48px;
+}
+
+.hero .hero-copy h1 {
+    min-height: 0;
+
+    margin-bottom: 22px;
+
+    line-height: 1.08;
+    font-size: clamp(2.2rem, 4.3vw, 4.5rem);
+}
+
+.hero .hero-copy p {
+    min-height: 0;
+    margin: 0;
+
+    max-width: 540px;
+
+    line-height: 1.6;
+}
+
+.hero .hero-copy .actions {
+    margin-block: 24px;
+}
+
+
+/* =====================================================
+   13. ADAPTACIÓN PARA CELULARES
+   ===================================================== */
+
+@media (max-width: 760px) {
+
+    header .brand {
+        padding-block: 12px;
+    }
+
+    header .desktop-cta {
+        display: none;
+    }
+
+    header .identity {
+        gap: 10px;
+    }
+
+    header .menu-toggle {
+        padding: 10px 14px;
+    }
+
+    .hero .hero-copy {
+        padding-block: 32px;
+        padding-inline: 0;
+    }
+
+    .hero .hero-copy h1 {
+        font-size: clamp(2rem, 7vw, 3rem);
+    }
+
+    .hero .hero-copy p {
+        font-size: .95rem;
+    }
+
+    .hero .hero-copy .actions {
+        margin-block: 20px;
+    }
+
+}
+
+
+/* =====================================================
+   14. CELULARES PEQUEÑOS
+   ===================================================== */
+
+@media (max-width: 480px) {
+
+    header .identity span {
+        display: none;
+    }
+
+    header .identity img {
+        width: 120px;
+        max-width: 100%;
+    }
+
+    header .menu-toggle {
+        margin-left: auto;
+    }
+
+    .hero .actions .btn {
+        width: 100%;
+    }
+
+}
+
+
+/* =====================================================
+   15. ACCESIBILIDAD Y NAVEGACIÓN POR TECLADO
+   ===================================================== */
+
+header #nav.navigation > a:focus-visible,
+header #nav .nav-group > summary:focus-visible,
+header #nav .nav-group .dropdown a:focus-visible {
+    background: var(--rfa-cream);
+    color: var(--rfa-gold-dark);
+
+    outline: 2px solid var(--rfa-gold-dark);
+    outline-offset: -2px;
+}
+
+
+/* =====================================================
+   16. PREFERENCIAS DE MOVIMIENTO REDUCIDO
+   ===================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    .btn,
+    .identity,
+    .institution-details > div,
+    header #nav.navigation > a,
+    header #nav .nav-group > summary,
+    header #nav .nav-group > summary i,
+    header #nav .nav-group .dropdown,
+    header #nav .nav-group .dropdown a {
+        animation: none;
+        transition: none;
+    }
+
+    .btn:hover,
+    .institution-details > div:hover,
+    header #nav .nav-group .dropdown a:hover {
+        transform: none;
+    }
+
+}
+
+
+/* =====================================================
+   FIN DE LAS MEJORAS IMPLEMENTADAS
+   ===================================================== */

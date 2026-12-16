@@ -1,0 +1,1068 @@
+
+/* ============================================
+   RESEÑA HISTÓRICA - IES RFA
+   Autora: Susana Rubi Gonzales Valverde
+   ============================================ */
+
+.rfa-historia {
+    background: #fafafa;
+    color: #171717;
+}
+
+/* ============================================
+   PORTADA INSTITUCIONAL
+   ============================================ */
+
+.rfa-historia .historia-portada {
+    position: relative;
+    isolation: isolate;
+
+    min-height: 255px;
+
+    display: flex;
+    align-items: center;
+
+    background: linear-gradient(
+        120deg,
+        #252525,
+        #101010
+    );
+
+    border-bottom: 5px solid #ffce00;
+
+    overflow: hidden;
+}
+
+/* FOTOGRAFÍA DE FONDO IZQUIERDO */
+
+.historia-portada::before {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    background: url("../img/nosotros/istrfa.webp")
+                center / cover no-repeat;
+
+    opacity: .07;
+    filter: grayscale(1);
+
+    z-index: -1;
+}
+
+/* FOTOGRAFÍA PRINCIPAL */
+
+.historia-portada-foto {
+    position: absolute;
+
+    top: 0;
+    right: 0;
+    bottom: 0;
+
+    width: 49%;
+
+    background: #c90028;
+
+    clip-path: polygon(
+        15% 0,
+        100% 0,
+        100% 100%,
+        0 100%
+    );
+
+    z-index: -1;
+}
+
+/* FRANJA AMARILLA INCLINADA */
+
+.historia-portada-foto::before {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    background: #ffce00;
+
+    clip-path: polygon(
+        20% 0,
+        100% 0,
+        100% 100%,
+        5% 100%
+    );
+}
+
+/* FACHADA REAL */
+
+.historia-portada-foto::after {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    background: url("../img/nosotros/istrfa.webp")
+                center 38% / cover no-repeat;
+
+    clip-path: polygon(
+        24% 0,
+        100% 0,
+        100% 100%,
+        9% 100%
+    );
+}
+
+/* TEXTO DE PORTADA */
+
+.historia-portada-texto {
+    position: relative;
+    width: 100%;
+
+    padding-top: 35px;
+    padding-bottom: 35px;
+}
+
+.historia-ruta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+
+    gap: 9px;
+    margin-bottom: 20px;
+
+    color: #eeeeee;
+    font-size: .8rem;
+}
+
+.historia-ruta a {
+    color: #ffce00;
+    text-decoration: none;
+}
+
+.historia-etiqueta {
+    display: inline-flex;
+    align-items: center;
+
+    gap: 15px;
+
+    font-size: .8rem;
+    font-weight: 800;
+    letter-spacing: 3px;
+
+    color: #ffce00;
+}
+
+.historia-etiqueta::after {
+    content: "";
+
+    width: 45px;
+    height: 2px;
+
+    background: #ffce00;
+}
+
+.rfa-historia .historia-portada h1 {
+    margin: 12px 0;
+
+    font-family: Georgia, "Times New Roman", serif;
+
+    font-size: clamp(2.5rem, 4.5vw, 4.3rem);
+
+    font-weight: 800;
+    line-height: 1.1;
+
+    color: #ffffff;
+}
+
+.historia-portada h1 em {
+    color: #ffce00;
+    font-style: normal;
+}
+
+.historia-portada p {
+    max-width: 48%;
+    margin: 0;
+
+    color: #eeeeee;
+
+    font-size: .98rem;
+    line-height: 1.6;
+}
+
+/* ============================================
+   CONTENIDO PRINCIPAL
+   ============================================ */
+
+.historia-contenido {
+    padding: 45px 0 50px;
+}
+
+/* INTRODUCCIÓN */
+
+.historia-introduccion {
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 38%)
+        minmax(0, 62%);
+
+    align-items: center;
+
+    margin-bottom: 35px;
+}
+
+.historia-introduccion h2 {
+    margin: 0;
+    padding: 0 25px 0 20px;
+
+    border-left: 5px solid #c90028;
+
+    font-family: Georgia, "Times New Roman", serif;
+
+    font-size: clamp(1.6rem, 2.7vw, 2.5rem);
+
+    line-height: 1.15;
+    color: #171717;
+}
+
+.historia-introduccion h2 em {
+    color: #c90028;
+    font-style: normal;
+}
+
+.historia-introduccion p {
+    margin: 0;
+    padding-left: 30px;
+
+    border-left: 1px solid #ffce00;
+
+    font-size: .96rem;
+    line-height: 1.8;
+
+    color: #454545;
+}
+
+/* SUBTÍTULO CON LÍNEAS DORADAS */
+
+.historia-subtitulo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 12px;
+
+    margin-bottom: 30px;
+}
+
+.historia-subtitulo span {
+    height: 1px;
+    flex: 1;
+
+    background: #e5bc00;
+}
+
+.historia-subtitulo i {
+    display: grid;
+    place-items: center;
+
+    width: 38px;
+    height: 38px;
+
+    flex-shrink: 0;
+
+    background: #ffce00;
+    color: #171717;
+
+    border-radius: 9px;
+
+    font-size: 20px;
+}
+
+.rfa-historia .historia-subtitulo h2 {
+    margin: 0;
+
+    font-size: 1.25rem;
+    font-weight: 850;
+    color: #171717;
+}
+
+/* ============================================
+   LÍNEA DE TIEMPO
+   ============================================ */
+
+.historia-timeline {
+    position: relative;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(6, minmax(0, 1fr));
+
+    gap: 15px;
+    padding-bottom: 25px;
+}
+
+/* LÍNEA HORIZONTAL */
+
+.historia-timeline::before {
+    content: "";
+
+    position: absolute;
+
+    left: 5%;
+    right: 5%;
+    bottom: 34px;
+
+    height: 3px;
+
+    background: linear-gradient(
+        90deg,
+        #cccccc,
+        #999999,
+        #555555
+    );
+
+    border-radius: 5px;
+}
+
+/* CONTENEDOR DE CADA HITO */
+
+.historia-hito {
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    min-width: 0;
+}
+
+/* TARJETAS HISTÓRICAS */
+
+.historia-card {
+    display: flex;
+    flex-direction: column;
+
+    width: 100%;
+    flex: 1;
+
+    background: #ffffff;
+
+    border: 1px solid #e5bc00;
+    border-radius: 13px;
+
+    overflow: hidden;
+
+    box-shadow: 0 5px 15px #0000000b;
+
+    transition: transform .3s ease,
+                box-shadow .3s ease;
+}
+
+.historia-card:hover {
+    transform: translateY(-7px);
+
+    box-shadow: 0 10px 25px #00000020;
+}
+
+/* IMÁGENES */
+
+.historia-imagen {
+    position: relative;
+
+    aspect-ratio: 16 / 10;
+
+    overflow: hidden;
+
+    background: #e9e6dc;
+}
+
+.historia-imagen img {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: transform .5s ease;
+}
+
+.historia-card:hover img {
+    transform: scale(1.06);
+}
+
+.historia-imagen small {
+    position: absolute;
+
+    top: 6px;
+    right: 6px;
+
+    max-width: 90%;
+
+    padding: 4px 6px;
+
+    background: #111d;
+    color: #ffffff;
+
+    border-radius: 4px;
+
+    font-size: .58rem;
+}
+
+/* ILUSTRACIÓN PARA RATIFICACIÓN */
+
+.historia-documento {
+    display: grid;
+    place-items: center;
+
+    background: linear-gradient(
+        135deg,
+        #f5f2e5,
+        #ffe79b
+    );
+}
+
+.historia-documento > i {
+    font-size: 48px;
+    color: #8c6b00;
+}
+
+/* ETIQUETAS DE AÑO */
+
+.historia-imagen time {
+    position: absolute;
+
+    left: 0;
+    bottom: 0;
+
+    padding: 6px 16px;
+
+    background: #ffce00;
+    color: #171717;
+
+    border-radius: 0 10px 0 0;
+
+    font-size: 1.05rem;
+    font-weight: 900;
+}
+
+/* TEXTO DE LAS TARJETAS */
+
+.historia-card-texto {
+    padding: 14px 12px 18px;
+}
+
+.historia-card-texto h3 {
+    margin: 0 0 10px;
+
+    color: #171717;
+
+    font-size: .98rem;
+    font-weight: 850;
+    line-height: 1.3;
+}
+
+.historia-card-texto p {
+    margin: 0;
+
+    color: #454545;
+
+    font-size: .8rem;
+    line-height: 1.65;
+}
+
+/* PUNTOS ROJOS DE LA LÍNEA */
+
+.historia-punto {
+    position: relative;
+
+    width: 20px;
+    height: 20px;
+
+    margin-top: 18px;
+
+    background: #c90028;
+
+    border: 4px solid #ffffff;
+    border-radius: 50%;
+
+    box-shadow: 0 0 0 2px #bcbcbc;
+
+    z-index: 1;
+
+    transition: background .3s ease,
+                box-shadow .3s ease;
+}
+
+.historia-punto::before {
+    content: "";
+
+    position: absolute;
+
+    left: 50%;
+    bottom: 100%;
+
+    width: 1px;
+    height: 17px;
+
+    background: #d2ac00;
+
+    transform: translateX(-50%);
+}
+
+.historia-hito:hover .historia-punto {
+    background: #ffce00;
+
+    box-shadow: 0 0 0 3px #ffce0060;
+}
+
+/* ============================================
+   SEGUIMOS AVANZANDO
+   ============================================ */
+
+.historia-avance {
+    display: flex;
+    align-items: center;
+
+    gap: 22px;
+
+    padding: 22px 28px;
+    margin: 15px auto 30px;
+
+    background: linear-gradient(
+        120deg,
+        #f0f0f0,
+        #f8f8f8
+    );
+
+    border: 1px solid #e9e9e9;
+    border-radius: 15px;
+}
+
+.historia-avance-icono {
+    display: grid;
+    place-items: center;
+
+    width: 58px;
+    height: 58px;
+    flex-shrink: 0;
+
+    background: #c90028;
+    color: #ffffff;
+
+    font-size: 26px;
+
+    border-radius: 12px;
+}
+
+.historia-avance h3 {
+    flex-shrink: 0;
+
+    margin: 0;
+    padding-right: 24px;
+
+    border-right: 1px solid #bbbbbb;
+
+    font-size: 1.15rem;
+    font-weight: 850;
+    color: #171717;
+}
+
+.historia-avance p {
+    margin: 0;
+
+    color: #454545;
+
+    font-size: .9rem;
+    line-height: 1.7;
+}
+
+/* BOTONES FINALES */
+
+.historia-acciones {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.historia-acciones a {
+    font-size: .85rem;
+    font-weight: 800;
+    text-decoration: none;
+
+    transition: background .3s ease,
+                color .3s ease;
+}
+
+.historia-volver {
+    display: inline-flex;
+
+    padding: 13px 22px;
+
+    background: #171717;
+    color: #ffffff;
+
+    border-radius: 9px;
+}
+
+.historia-volver:hover {
+    background: #ffce00;
+    color: #171717;
+}
+
+.historia-fuente {
+    color: #171717;
+
+    padding-bottom: 5px;
+
+    border-bottom: 2px solid #ffce00;
+}
+
+.historia-fuente:hover {
+    color: #c90028;
+}
+
+/* ============================================
+   TABLETS Y PANTALLAS MEDIANAS
+   ============================================ */
+
+@media (max-width: 1150px) {
+
+    .historia-timeline {
+        grid-template-columns:
+            repeat(3, minmax(0, 1fr));
+
+        gap: 24px;
+    }
+
+    .historia-timeline::before,
+    .historia-punto {
+        display: none;
+    }
+
+    .historia-card-texto p {
+        font-size: .9rem;
+    }
+
+    .historia-card-texto h3 {
+        font-size: 1.1rem;
+    }
+
+}
+
+/* ============================================
+   CELULARES
+   ============================================ */
+
+@media (max-width: 700px) {
+
+    .rfa-historia .historia-portada {
+        display: flex;
+        flex-direction: column;
+
+        padding-bottom: 0;
+    }
+
+    .historia-portada-texto {
+        order: 0;
+
+        padding-top: 28px;
+        padding-bottom: 25px;
+    }
+
+    .historia-portada-foto {
+        position: relative;
+
+        order: 1;
+
+        width: 100%;
+        height: 210px;
+
+        clip-path: none;
+
+        z-index: 0;
+    }
+
+    .historia-portada-foto::before {
+        display: none;
+    }
+
+    .historia-portada-foto::after {
+        clip-path: none;
+    }
+
+    .historia-portada p {
+        max-width: 100%;
+    }
+
+    .historia-contenido {
+        padding: 30px 0 40px;
+    }
+
+    .historia-introduccion {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .historia-introduccion p {
+        padding-left: 0;
+        border-left: none;
+    }
+
+    .historia-subtitulo span {
+        display: none;
+    }
+
+    .rfa-historia .historia-subtitulo h2 {
+        font-size: 1.1rem;
+    }
+
+    .historia-timeline {
+        grid-template-columns: 1fr;
+
+        gap: 25px;
+
+        padding-left: 28px;
+    }
+
+    /* Línea de tiempo vertical */
+
+    .historia-timeline::before {
+        display: block;
+
+        top: 10px;
+        bottom: 25px;
+        left: 9px;
+        right: auto;
+
+        width: 3px;
+        height: auto;
+
+        background: #ffce00;
+    }
+
+    .historia-punto {
+        display: block;
+
+        position: absolute;
+
+        top: 25px;
+        left: -28px;
+
+        margin: 0;
+    }
+
+    .historia-punto::before {
+        display: none;
+    }
+
+    .historia-imagen {
+        aspect-ratio: 16 / 8;
+    }
+
+    .historia-card-texto {
+        padding: 18px;
+    }
+
+    .historia-avance {
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        padding: 20px;
+        gap: 12px;
+    }
+
+    .historia-avance h3 {
+        padding-right: 0;
+        border-right: none;
+    }
+
+    .historia-acciones {
+        flex-direction: column;
+        align-items: stretch;
+        text-align: center;
+    }
+
+    .historia-volver {
+        justify-content: center;
+    }
+
+}
+
+/* ACCESIBILIDAD */
+
+.rfa-historia a:focus-visible {
+    outline: 3px solid #ffce00;
+    outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .rfa-historia *,
+    .rfa-historia *:hover {
+        transition: none;
+        transform: none;
+    }
+
+}
+
+
+/* ==========================================
+   RELATO HISTÓRICO INSTITUCIONAL
+   ========================================== */
+
+.rfa-historia .historia-relato {
+    display: grid;
+    grid-template-columns: minmax(0, 40%) minmax(0, 60%);
+    align-items: center;
+
+    gap: 0;
+    margin: 35px 0 50px;
+}
+
+.historia-relato-fotos {
+    display: grid;
+    gap: 20px;
+}
+
+.historia-relato-fotos figure {
+    margin: 0;
+    padding: 8px;
+
+    background: #ffffff;
+    border: 1px solid #e5bc00;
+    border-radius: 15px;
+
+    box-shadow: 0 5px 18px #00000012;
+}
+
+.historia-relato-fotos img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
+
+    background: #eeeeee;
+    border-radius: 10px;
+}
+
+.historia-relato-fotos figcaption {
+    padding: 10px;
+
+    text-align: center;
+    font-size: .8rem;
+    color: #555555;
+}
+
+.historia-relato-texto {
+    padding: 20px 0 20px 40px;
+}
+
+.historia-relato-etiqueta {
+    display: block;
+    margin-bottom: 15px;
+
+    color: #c90028;
+    font-size: .85rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.historia-relato-texto h2 {
+    margin: 0 0 25px;
+
+    font-family: Georgia, serif;
+    font-size: clamp(1.8rem, 3vw, 3rem);
+
+    line-height: 1.2;
+    color: #171717;
+}
+
+.historia-relato-texto p {
+    margin: 0 0 18px;
+
+    font-size: 1rem;
+    line-height: 1.9;
+    color: #454545;
+}
+
+/* ==========================================
+   EVOLUCIÓN INSTITUCIONAL
+   ========================================== */
+
+.historia-evolucion {
+    margin-top: 45px;
+    margin-bottom: 35px;
+}
+
+.historia-evolucion-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.historia-evolucion-card {
+    padding: 25px;
+
+    background: #ffffff;
+
+    border: 1px solid #e9e9e9;
+    border-top: 4px solid #ffce00;
+    border-radius: 14px;
+
+    box-shadow: 0 5px 15px #0000000c;
+
+    transition: transform .3s ease,
+                box-shadow .3s ease;
+}
+
+.historia-evolucion-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px #00000018;
+}
+
+.historia-evolucion-card > i {
+    display: grid;
+    place-items: center;
+
+    width: 48px;
+    height: 48px;
+    margin-bottom: 16px;
+
+    background: #fff0b8;
+    color: #171717;
+
+    border-radius: 10px;
+    font-size: 23px;
+}
+
+.historia-evolucion-card time {
+    display: block;
+    margin-bottom: 10px;
+
+    font-size: 2rem;
+    font-weight: 900;
+    color: #c90028;
+}
+
+.historia-evolucion-card h3 {
+    margin: 0 0 12px;
+
+    color: #171717;
+    font-size: 1.1rem;
+}
+
+.historia-evolucion-card p {
+    margin: 0;
+
+    color: #555555;
+    font-size: .9rem;
+    line-height: 1.7;
+}
+
+/* LICENCIAMIENTO 2024 */
+
+.historia-licencia {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+
+    margin-top: 25px;
+    padding: 30px;
+
+    background: linear-gradient(
+        135deg, #252525, #101010
+    );
+
+    border-left: 6px solid #ffce00;
+    border-radius: 15px;
+
+    color: #ffffff;
+}
+
+.historia-licencia-icono {
+    display: grid;
+    place-items: center;
+
+    width: 85px;
+    height: 85px;
+    flex-shrink: 0;
+
+    background: #ffce00;
+    color: #171717;
+
+    border-radius: 15px;
+    font-size: 40px;
+}
+
+.historia-licencia span {
+    color: #ffce00;
+    font-size: .75rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.historia-licencia h2 {
+    margin: 10px 0;
+    color: #ffffff;
+    font-size: clamp(1.4rem, 2.5vw, 2rem);
+}
+
+.historia-licencia p {
+    margin: 0;
+    color: #dddddd;
+    line-height: 1.6;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+
+    .rfa-historia .historia-relato {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .historia-relato-texto {
+        padding: 0;
+    }
+
+    .historia-relato-fotos {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .historia-evolucion-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .historia-relato-fotos,
+    .historia-evolucion-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .historia-licencia {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 22px;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .historia-evolucion-card {
+        transition: none;
+    }
+
+    .historia-evolucion-card:hover {
+        transform: none;
+    }
+
+}

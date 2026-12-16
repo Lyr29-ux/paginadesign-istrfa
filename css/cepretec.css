@@ -1,0 +1,424 @@
+
+/* ==================================================
+   VENTANA PROMOCIONAL CEPRETEC 2027
+   Autora: Susana Rubi Gonzales Valverde
+   ================================================== */
+
+.cepretec-popup {
+    width: min(440px, calc(100% - 32px));
+    max-width: 440px;
+    max-height: 90dvh;
+
+    padding: 0;
+    margin: auto;
+
+    border: none;
+    border-radius: 20px;
+
+    background: #ffffff;
+    color: #171717;
+
+    overflow: auto;
+
+    box-shadow: 0 25px 80px #0005;
+}
+
+.cepretec-popup[open] {
+    animation: cepretecEntrada .4s ease-out;
+}
+
+.cepretec-popup::backdrop {
+    background: rgba(0, 0, 0, .65);
+    backdrop-filter: blur(5px);
+}
+
+.cepretec-card {
+    position: relative;
+}
+
+/* BOTÓN CERRAR */
+
+.cepretec-close {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+
+    width: 36px;
+    height: 36px;
+
+    display: grid;
+    place-items: center;
+
+    background: #ffffff15;
+    color: white;
+
+    border: 1px solid #ffffff30;
+    border-radius: 50%;
+
+    font-size: 1rem;
+    cursor: pointer;
+
+    z-index: 5;
+
+    transition: background .25s ease;
+}
+
+.cepretec-close:hover {
+    background: #ffffff35;
+}
+
+/* ENCABEZADO PROMOCIONAL */
+
+.cepretec-header {
+    position: relative;
+    isolation: isolate;
+
+    background: linear-gradient(
+        135deg,
+        #292929,
+        #141414
+    );
+
+    padding: 28px 24px 30px;
+    text-align: center;
+    color: white;
+}
+
+.cepretec-brand {
+    display: block;
+    text-align: left;
+
+    color: #ffce00;
+
+    font-size: .9rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+
+    margin-bottom: 16px;
+}
+
+.cepretec-icon {
+    display: block;
+
+    color: #ffce00;
+    font-size: 3rem;
+
+    margin-bottom: 18px;
+}
+
+.cepretec-tag {
+    display: block;
+
+    color: #ffe99a;
+
+    font-size: .65rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+
+    margin-bottom: 10px;
+}
+
+.cepretec-header h2 {
+    color: #ffffff;
+
+    font-size: clamp(2rem, 8vw, 3rem);
+    font-weight: 800;
+    line-height: 1.05;
+
+    margin: 0 0 14px;
+}
+
+.cepretec-header h2 strong {
+    display: block;
+    color: #ffce00;
+    font-size: 1.2em;
+}
+
+.cepretec-header p {
+    color: #ffffff;
+    font-size: .95rem;
+    margin: 0;
+}
+
+/* FRANJA INSTITUCIONAL */
+
+.cepretec-line {
+    height: 6px;
+
+    background: linear-gradient(
+        110deg,
+        #ffce00 0%,
+        #ffce00 50%,
+        #d00024 85%
+    );
+}
+
+/* CONTENIDO */
+
+.cepretec-content {
+    padding: 24px;
+}
+
+.cepretec-description {
+    color: #555555;
+    text-align: center;
+
+    font-size: .9rem;
+    line-height: 1.65;
+
+    margin-bottom: 18px;
+}
+
+.cepretec-benefits {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 22px;
+}
+
+.cepretec-benefits li {
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+    padding: 10px 0;
+
+    font-size: .85rem;
+    color: #333333;
+}
+
+.cepretec-benefits i {
+    width: 30px;
+    flex-shrink: 0;
+
+    color: #96721b;
+    font-size: 1.15rem;
+
+    text-align: center;
+}
+
+/* BOTÓN PRINCIPAL */
+
+.cepretec-button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 12px;
+    width: 100%;
+
+    min-height: 48px;
+    padding: 14px;
+
+    background: #ffce00;
+    color: #141414;
+
+    border-radius: 10px;
+
+    font-size: .95rem;
+    font-weight: 800;
+
+    transition:
+        background .25s ease,
+        transform .25s ease;
+}
+
+.cepretec-button:hover {
+    background: #ffe185;
+    transform: translateY(-2px);
+}
+
+/* BOTÓN SECUNDARIO */
+
+.cepretec-secondary {
+    width: 100%;
+
+    padding: 14px 8px;
+
+    background: transparent;
+    border: none;
+
+    color: #626262;
+    font-size: .85rem;
+
+    cursor: pointer;
+}
+
+.cepretec-secondary:hover {
+    color: #96721b;
+}
+
+.cepretec-footer {
+    display: block;
+    text-align: center;
+
+    color: #777777;
+    font-size: .68rem;
+
+    padding-top: 12px;
+    border-top: 1px solid #eeeeee;
+}
+
+/* ANIMACIÓN DE ENTRADA */
+
+@keyframes cepretecEntrada {
+
+    from {
+        opacity: 0;
+        transform: translateY(25px) scale(.96);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+
+}
+
+/* BLOQUEAR DESPLAZAMIENTO DEL FONDO */
+
+body.cepretec-active {
+    overflow: hidden;
+}
+
+/* ADAPTACIÓN PARA CELULARES */
+
+@media (max-width: 480px) {
+
+    .cepretec-header {
+        padding: 22px 18px;
+    }
+
+    .cepretec-content {
+        padding: 18px;
+    }
+
+    .cepretec-icon {
+        font-size: 2.5rem;
+        margin-bottom: 12px;
+    }
+
+    .cepretec-benefits li {
+        padding: 8px 0;
+        font-size: .8rem;
+    }
+
+}
+
+/* ACCESIBILIDAD */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .cepretec-popup[open] {
+        animation: none;
+    }
+
+    .cepretec-button {
+        transition: none;
+    }
+
+    .cepretec-button:hover {
+        transform: none;
+    }
+
+}
+
+/* ==============================================
+   AJUSTE FINAL DEL AFICHE CEPRETEC
+   ============================================== */
+
+#cepretec-popup {
+    position: fixed;
+    inset: 0;
+
+    width: min(480px, calc(100vw - 32px), 66dvh);
+    max-width: none;
+    max-height: none;
+
+    margin: auto;
+    padding: 0;
+
+    overflow: hidden;
+    border: none;
+    border-radius: 14px;
+
+    background: #171717;
+    box-shadow: 0 20px 60px #0005;
+}
+
+/* Mostrar la imagen completa */
+
+#cepretec-popup .cepretec-poster {
+    display: block;
+    width: 100%;
+    line-height: 0;
+}
+
+#cepretec-popup .cepretec-poster img {
+    display: block;
+    width: 100%;
+    height: auto;
+
+    max-width: none;
+    max-height: none;
+
+    object-fit: contain;
+}
+
+/* Posición del botón de cierre */
+
+#cepretec-popup form {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    margin: 0;
+    z-index: 20;
+}
+
+/* Botón de cierre elegante */
+
+#cepretec-popup .cepretec-close {
+    position: static;
+
+    width: 34px;
+    height: 34px;
+    padding: 0;
+
+    background: rgba(0, 0, 0, .75);
+    color: white;
+
+    border: 1px solid #ffffff60;
+    border-radius: 50%;
+
+    font-size: 24px;
+    line-height: 1;
+
+    transition: background .25s ease,
+                transform .25s ease;
+}
+
+#cepretec-popup .cepretec-close:hover {
+    background: #444444;
+    transform: rotate(90deg);
+}
+
+#cepretec-popup .cepretec-close:focus-visible {
+    outline: 2px solid #ffffff;
+    outline-offset: 3px;
+}
+
+/* Fondo desenfocado */
+
+#cepretec-popup::backdrop {
+    background: rgba(0, 0, 0, .60);
+    backdrop-filter: blur(4px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #cepretec-popup .cepretec-close {
+        transition: none;
+    }
+
+    #cepretec-popup .cepretec-close:hover {
+        transform: none;
+    }
+}

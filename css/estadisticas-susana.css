@@ -1,0 +1,472 @@
+
+/* ============================================
+   NUESTRO IMPACTO EN CIFRAS - IES RFA
+   Autora: Susana Rubi Gonzales Valverde
+   ============================================ */
+
+.stats.rfa-impact {
+    position: relative;
+    isolation: isolate;
+
+    padding: 75px 0 105px;
+
+    background: #fbf7ed;
+    color: #171717;
+
+    overflow: hidden;
+}
+
+/* FOTOGRAFÍA DIFUMINADA DEL INSTITUTO */
+
+.rfa-impact::before {
+    content: "";
+
+    position: absolute;
+    top: 0;
+    right: 0;
+
+    width: 62%;
+    height: 85%;
+
+    background:
+        linear-gradient(
+            90deg,
+            #fbf7ed 0%,
+            #fbf7ed55 45%,
+            transparent 100%
+        ),
+        linear-gradient(
+            0deg,
+            #fbf7ed 0%,
+            #fbf7ed99 35%,
+            transparent 85%
+        ),
+        url("../img/nosotros/istrfa.webp");
+
+    background-size: cover;
+    background-position: center;
+
+    opacity: .65;
+
+    z-index: -1;
+}
+
+/* DECORACIÓN SUPERIOR AMARILLA */
+
+.rfa-impact::after {
+    content: "";
+
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 230px;
+    height: 85px;
+
+    background: linear-gradient(
+        135deg,
+        #ffce00,
+        #ffe17a
+    );
+
+    border-bottom-right-radius: 100%;
+
+    z-index: -1;
+}
+
+/* CONTENEDOR PRINCIPAL */
+
+.rfa-impact .impacto-contenedor {
+    position: relative;
+    z-index: 1;
+}
+
+/* ENCABEZADO */
+
+.rfa-impact .impacto-encabezado {
+    margin-bottom: 42px;
+}
+
+.rfa-impact .impacto-etiqueta {
+    display: inline-block;
+
+    padding-left: 13px;
+    margin-bottom: 18px;
+
+    border-left: 5px solid #ffce00;
+
+    font-size: .85rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+
+    color: #171717;
+}
+
+.rfa-impact .impacto-etiqueta b {
+    color: #c90028;
+}
+
+/* TÍTULO ELEGANTE */
+
+.rfa-impact .impacto-encabezado h2 {
+    margin: 0 0 22px;
+
+    font-family: Georgia, "Times New Roman", serif;
+
+    font-size: clamp(2.2rem, 4.5vw, 4rem);
+    font-weight: 800;
+
+    line-height: 1.15;
+    letter-spacing: -1.5px;
+
+    color: #171717;
+}
+
+.rfa-impact .impacto-encabezado h2 em {
+    position: relative;
+
+    display: inline-block;
+    font-style: normal;
+}
+
+.rfa-impact .impacto-encabezado h2 em::after {
+    content: "";
+
+    position: absolute;
+    bottom: -7px;
+    left: 0;
+
+    width: 100%;
+    height: 9px;
+
+    background: #ffce00;
+
+    border-radius: 80% 40% 70% 30%;
+
+    transform: rotate(-2deg);
+}
+
+.rfa-impact .impacto-encabezado p {
+    color: #555555;
+
+    font-size: 1.1rem;
+    line-height: 1.7;
+
+    margin: 0;
+}
+
+/* CUADRÍCULA DE ESTADÍSTICAS */
+
+.rfa-impact .impacto-grid {
+    display: grid;
+
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+
+    gap: 22px;
+}
+
+/* TARJETAS BLANCAS PREMIUM */
+
+.rfa-impact .impacto-card {
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 235px;
+
+    padding: 25px 15px;
+
+    background: #ffffff;
+
+    border: 1px solid #f0ebe0;
+    border-radius: 22px;
+
+    text-align: center;
+    overflow: hidden;
+
+    box-shadow: 0 8px 22px #00000010;
+
+    transition: transform .35s ease,
+                box-shadow .35s ease;
+}
+
+/* DETALLE DORADO EN LAS ESQUINAS */
+
+.rfa-impact .impacto-card::before {
+    content: "";
+
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 65px;
+    height: 50px;
+
+    background: #ffce00;
+
+    clip-path: polygon(0 0, 100% 0, 0 100%);
+}
+
+/* ANIMACIÓN DE LAS TARJETAS */
+
+.rfa-impact .impacto-card:hover {
+    transform: translateY(-8px);
+
+    box-shadow: 0 15px 35px #b58a0025;
+}
+
+/* ICONOS */
+
+.rfa-impact .impacto-icono {
+    display: grid;
+    place-items: center;
+
+    width: 76px;
+    height: 76px;
+
+    margin-bottom: 15px;
+
+    background: linear-gradient(
+        135deg,
+        #fff1bb,
+        #ffe17a
+    );
+
+    color: #171717;
+
+    border-radius: 20px;
+
+    font-size: 36px;
+
+    transition: background .3s ease,
+                transform .3s ease;
+}
+
+.rfa-impact .impacto-card:hover .impacto-icono {
+    background: #ffce00;
+    transform: scale(1.07);
+}
+
+/* NÚMEROS ANIMADOS */
+
+.rfa-impact .impacto-numero {
+    display: block;
+
+    margin: 0 0 8px;
+
+    font-family: Georgia, "Times New Roman", serif;
+
+    font-size: clamp(2.4rem, 4vw, 3.7rem);
+
+    font-weight: 800;
+    font-variant-numeric: tabular-nums;
+
+    line-height: 1.1;
+    letter-spacing: -1.5px;
+
+    color: #171717;
+}
+
+.rfa-impact .impacto-numero span {
+    color: inherit;
+}
+
+/* NOMBRES DE LAS ESTADÍSTICAS */
+
+.rfa-impact .impacto-card h3 {
+    margin: 0;
+
+    font-size: 1rem;
+    font-weight: 750;
+
+    color: #171717;
+}
+
+/* LÍNEA DORADA INFERIOR */
+
+.rfa-impact .impacto-linea {
+    display: block;
+
+    width: 65px;
+    height: 5px;
+
+    margin-top: 22px;
+
+    background: #ffce00;
+
+    border-radius: 5px;
+
+    transition: width .3s ease;
+}
+
+.rfa-impact .impacto-card:hover .impacto-linea {
+    width: 95px;
+}
+
+/* NOTA INFORMATIVA */
+
+.rfa-impact .impacto-nota {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 14px;
+
+    margin-top: 35px;
+
+    color: #454545;
+}
+
+.rfa-impact .impacto-nota i {
+    font-size: 20px;
+    color: #b58a08;
+}
+
+.rfa-impact .impacto-nota p {
+    margin: 0;
+
+    font-size: .88rem;
+    font-style: italic;
+
+    color: #454545;
+}
+
+.rfa-impact .impacto-nota-linea {
+    flex: 1;
+    max-width: 180px;
+    height: 1px;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #ffce00,
+        transparent
+    );
+}
+
+/* ONDAS DECORATIVAS */
+
+.rfa-impact .impacto-ondas {
+    position: absolute;
+
+    bottom: -1px;
+    left: 0;
+
+    display: block;
+
+    width: 100%;
+    height: 65px;
+
+    pointer-events: none;
+
+    z-index: 0;
+}
+
+/* TABLETS */
+
+@media (max-width: 1024px) {
+
+    .rfa-impact .impacto-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+    }
+
+    .rfa-impact::before {
+        width: 80%;
+        opacity: .45;
+    }
+
+}
+
+/* CELULARES */
+
+@media (max-width: 600px) {
+
+    .stats.rfa-impact {
+        padding: 55px 0 75px;
+    }
+
+    .rfa-impact .impacto-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .rfa-impact .impacto-card {
+        min-height: 190px;
+        padding: 20px 10px;
+        border-radius: 16px;
+    }
+
+    .rfa-impact .impacto-icono {
+        width: 55px;
+        height: 55px;
+        font-size: 26px;
+        border-radius: 13px;
+    }
+
+    .rfa-impact .impacto-numero {
+        font-size: clamp(1.9rem, 7vw, 2.7rem);
+    }
+
+    .rfa-impact .impacto-card h3 {
+        font-size: .85rem;
+    }
+
+    .rfa-impact .impacto-encabezado {
+        margin-bottom: 28px;
+    }
+
+    .rfa-impact .impacto-encabezado p {
+        font-size: .95rem;
+    }
+
+    .rfa-impact .impacto-nota-linea {
+        display: none;
+    }
+
+    .rfa-impact .impacto-nota {
+        text-align: center;
+    }
+
+    .rfa-impact .impacto-ondas {
+        height: 40px;
+    }
+
+    .rfa-impact::before {
+        width: 100%;
+        height: 40%;
+        opacity: .3;
+    }
+
+    .rfa-impact::after {
+        width: 100px;
+        height: 35px;
+    }
+
+}
+
+/* ACCESIBILIDAD */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .rfa-impact *,
+    .rfa-impact *:hover {
+        transition: none;
+        transform: none;
+    }
+
+}
+/* Ajuste del espacio inferior */
+
+.stats.rfa-impact {
+    padding-bottom: 85px;
+}
+
+@media (max-width: 600px) {
+    .stats.rfa-impact {
+        padding-bottom: 60px;
+    }
+}

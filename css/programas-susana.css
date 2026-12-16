@@ -1,0 +1,578 @@
+
+/* ============================================
+   PROGRAMAS DE ESTUDIOS - IES RFA
+   Autora: Susana Rubi Gonzales Valverde
+   ============================================ */
+
+#programas {
+    padding-top: 65px;
+    padding-bottom: 75px;
+}
+
+/* CUADRÍCULA DE CARRERAS */
+
+#program-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 24px;
+    align-items: stretch;
+}
+
+/* TARJETAS PROFESIONALES */
+
+#program-grid > * {
+    position: relative;
+
+    background: #ffffff;
+    border: 1px solid #e7e7e7;
+    border-radius: 14px;
+
+    overflow: hidden;
+
+    box-shadow: 0 5px 18px rgba(0, 0, 0, .045);
+
+    transition: transform .3s ease,
+                box-shadow .3s ease,
+                border-color .3s ease;
+}
+
+#program-grid > *:hover {
+    transform: translateY(-6px);
+
+    border-color: #e6c653;
+
+    box-shadow: 0 14px 30px rgba(0, 0, 0, .10);
+}
+
+/* FOTOGRAFÍAS */
+
+#program-grid img {
+    display: block;
+
+    width: 100%;
+    height: 185px;
+
+    object-fit: cover;
+
+    filter: brightness(1.08);
+    opacity: 1;
+
+    border-bottom: 4px solid #ffce00;
+
+    box-sizing: border-box;
+
+    transition: filter .3s ease;
+}
+
+#program-grid > *:hover img {
+    filter: brightness(1.16);
+}
+
+/* NOMBRES DE LOS PROGRAMAS */
+
+#program-grid h3 {
+    color: #171717;
+
+    font-size: 1.08rem;
+    font-weight: 800;
+    line-height: 1.35;
+
+    margin-bottom: 12px;
+}
+
+/* DESCRIPCIONES */
+
+#program-grid p {
+    color: #606060;
+
+    font-size: .88rem;
+    line-height: 1.7;
+}
+
+/* ENLACES */
+
+#program-grid a {
+    transition: color .25s ease;
+}
+
+#program-grid a:hover {
+    color: #987000;
+}
+
+/* BUSCADOR DE PROGRAMAS */
+
+#programas .filters {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: 14px;
+
+    padding: 18px;
+
+    margin-bottom: 28px;
+
+    background: #f8f7f3;
+    border: 1px solid #eae5d8;
+    border-radius: 12px;
+}
+
+#program-search,
+#programas #area {
+    min-height: 46px;
+
+    padding: 12px 15px;
+
+    background: #ffffff;
+
+    border: 1px solid #dedbd2;
+    border-radius: 8px;
+
+    font-size: .9rem;
+    color: #333333;
+}
+
+#program-search {
+    flex: 1;
+    min-width: 180px;
+}
+
+#program-search:focus,
+#programas #area:focus {
+    outline: 2px solid #ffce00;
+    border-color: #d4ad00;
+}
+
+/* TABLETS */
+
+@media (max-width: 1024px) {
+
+    #program-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    #program-grid img {
+        height: 220px;
+    }
+
+}
+
+/* CELULARES */
+
+@media (max-width: 600px) {
+
+    #programas {
+        padding-top: 40px;
+        padding-bottom: 45px;
+    }
+
+    #program-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    #program-grid img {
+        height: 220px;
+    }
+
+    #programas .filters {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    #program-search,
+    #programas #area {
+        width: 100%;
+        min-width: 0;
+        font-size: 16px;
+        box-sizing: border-box;
+    }
+
+}
+
+/* ACCESIBILIDAD */
+
+@media (prefers-reduced-motion: reduce) {
+
+    #program-grid > *,
+    #program-grid img {
+        transition: none;
+    }
+
+    #program-grid > *:hover {
+        transform: none;
+    }
+
+}
+
+
+/* ============================================
+   IDENTIDAD VISUAL DE LAS CARRERAS
+   ============================================ */
+
+#program-grid .program-card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+/* CONTENEDOR DE LA FOTOGRAFÍA */
+
+#program-grid .program-image {
+    position: relative;
+
+    height: 185px;
+    min-height: 185px;
+
+    overflow: hidden;
+
+    background: #f1eee5;
+    border-bottom: 4px solid #ffce00;
+}
+
+#program-grid .program-image img {
+    position: absolute;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    border-bottom: none;
+    opacity: 1;
+
+    filter: brightness(1.08);
+
+    transition: transform .45s ease,
+                filter .3s ease;
+}
+
+#program-grid .program-card:hover img {
+    transform: scale(1.05);
+    filter: brightness(1.14);
+}
+
+/* CONTENIDO DE LAS TARJETAS */
+
+#program-grid .program-content {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+
+    padding: 22px;
+    gap: 10px;
+
+    background: #ffffff;
+}
+
+/* ICONO DE CADA CARRERA */
+
+#program-grid .program-icon {
+    display: grid;
+    place-items: center;
+
+    width: 48px;
+    height: 48px;
+
+    flex-shrink: 0;
+
+    margin-bottom: 3px;
+
+    background: #fff0b8;
+    color: #272727;
+
+    border: 1px solid #f3dfa0;
+    border-radius: 12px;
+
+    font-size: 22px;
+
+    transition: background .3s ease,
+                transform .3s ease;
+}
+
+#program-grid .program-card:hover .program-icon {
+    background: #ffce00;
+    transform: translateY(-3px);
+}
+
+/* ETIQUETAS POR ÁREA */
+
+#program-grid .program-area {
+    align-self: flex-start;
+
+    display: inline-flex;
+
+    padding: 5px 10px;
+
+    background: #f2f2f2;
+    color: #454545;
+
+    border-radius: 5px;
+
+    font-size: .68rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+/* GESTIÓN */
+
+#program-grid [data-area="gestion"] .program-area {
+    background: #f1e9d8;
+    color: #795b26;
+}
+
+/* TECNOLOGÍA */
+
+#program-grid [data-area="tecnologia"] .program-area {
+    background: #e4edff;
+    color: #28558c;
+}
+
+/* SALUD */
+
+#program-grid [data-area="salud"] .program-area {
+    background: #e0f2e9;
+    color: #23694d;
+}
+
+/* INDUSTRIA */
+
+#program-grid [data-area="industria"] .program-area {
+    background: #ffebd8;
+    color: #92501c;
+}
+
+/* TÍTULOS Y DESCRIPCIONES */
+
+#program-grid .program-content h3 {
+    margin: 3px 0;
+
+    font-size: 1.08rem;
+    font-weight: 800;
+    line-height: 1.35;
+
+    color: #171717;
+}
+
+#program-grid .program-content p {
+    margin: 0 0 15px;
+
+    color: #626262;
+    line-height: 1.7;
+}
+
+/* ENLACE INFERIOR */
+
+#program-grid .program-content .program-link {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 8px;
+
+    margin-top: auto;
+    padding-top: 15px;
+
+    border-top: 1px solid #eae5d9;
+
+    color: #171717;
+    font-size: .85rem;
+    font-weight: 750;
+
+    text-decoration: none;
+}
+
+#program-grid .program-link i {
+    display: grid;
+    place-items: center;
+
+    width: 30px;
+    height: 30px;
+
+    background: #fff0b8;
+    color: #594400;
+
+    border-radius: 50%;
+
+    transition: background .25s ease,
+                transform .25s ease;
+}
+
+#program-grid .program-link:hover i {
+    background: #ffce00;
+    transform: translateX(3px);
+}
+
+/* MENSAJE SIN RESULTADOS */
+
+#program-grid > .empty {
+    grid-column: 1 / -1;
+
+    padding: 30px;
+
+    background: #faf8f0;
+    border: 1px dashed #d8c894;
+
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: none;
+}
+
+#program-grid > .empty:hover {
+    transform: none;
+}
+
+/* TABLETS Y CELULARES */
+
+@media (max-width: 1024px) {
+
+    #program-grid .program-image {
+        height: 220px;
+        min-height: 220px;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    #program-grid .program-content {
+        padding: 20px;
+    }
+
+    #program-grid .program-content h3 {
+        font-size: 1.15rem;
+    }
+
+    #program-grid .program-image {
+        height: 210px;
+        min-height: 210px;
+    }
+
+}
+
+/* ACCESIBILIDAD */
+
+@media (prefers-reduced-motion: reduce) {
+
+    #program-grid .program-card *,
+    #program-grid .program-card {
+        transition: none;
+    }
+
+    #program-grid .program-card:hover img,
+    #program-grid .program-card:hover .program-icon,
+    #program-grid .program-link:hover i {
+        transform: none;
+    }
+
+}
+
+
+/* ============================================
+   BOTONES PREMIUM - PROGRAMAS DE ESTUDIOS
+   ============================================ */
+
+#program-grid .program-content .program-link {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 10px;
+    margin-top: auto;
+    padding: 12px 14px;
+
+    background: #171717;
+    color: #ffffff;
+
+    border: none;
+    border-radius: 9px;
+
+    font-size: .85rem;
+    font-weight: 750;
+
+    text-decoration: none;
+
+    box-shadow: 0 4px 10px #00000015;
+
+    transition: background .3s ease,
+                color .3s ease,
+                box-shadow .3s ease,
+                transform .3s ease;
+}
+
+/* CÍRCULO AMARILLO DE LA FLECHA */
+
+#program-grid .program-link i {
+    display: grid;
+    place-items: center;
+
+    width: 32px;
+    height: 32px;
+
+    flex-shrink: 0;
+
+    background: #ffce00;
+    color: #171717;
+
+    border-radius: 50%;
+
+    font-size: 14px;
+
+    transform: rotate(-45deg);
+
+    transition: background .3s ease,
+                color .3s ease,
+                transform .3s ease;
+}
+
+/* EFECTO AL PASAR EL CURSOR */
+
+#program-grid .program-content .program-link:hover {
+    background: #ffce00;
+    color: #171717;
+
+    transform: translateY(-2px);
+
+    box-shadow: 0 6px 18px #ffce0040;
+}
+
+#program-grid .program-link:hover i {
+    background: #171717;
+    color: #ffce00;
+
+    transform: translate(2px, -2px) rotate(-45deg);
+}
+
+/* EFECTO AL PRESIONAR */
+
+#program-grid .program-content .program-link:active {
+    transform: scale(.97);
+}
+
+/* ACCESIBILIDAD */
+
+#program-grid .program-link:focus-visible {
+    outline: 3px solid #b58c00;
+    outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    #program-grid .program-content .program-link,
+    #program-grid .program-link i {
+        transition: none;
+    }
+
+    #program-grid .program-content .program-link:hover,
+    #program-grid .program-content .program-link:active {
+        transform: none;
+    }
+
+    #program-grid .program-link:hover i {
+        transform: rotate(-45deg);
+    }
+
+}

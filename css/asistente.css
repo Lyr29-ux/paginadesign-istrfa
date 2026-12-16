@@ -1,0 +1,433 @@
+
+/* ============================================
+   ASISTENTE VIRTUAL INSTITUCIONAL RFA
+   Autora: Susana Rubi Gonzales Valverde
+   ============================================ */
+
+#rfa-chat {
+    --chat-gold: #ffce00;
+    --chat-cream: #fff3c5;
+    --chat-dark: #171717;
+
+    position: fixed;
+    right: 22px;
+    bottom: 78px;
+
+    z-index: 900;
+
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+#rfa-chat [hidden] {
+    display: none !important;
+}
+
+/* BOTÓN FLOTANTE */
+
+#rfa-chat .chat-launcher {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 12px;
+    padding: 15px 20px;
+
+    background: var(--chat-gold);
+    color: var(--chat-dark);
+
+    border: 0;
+    border-radius: 40px;
+
+    font-weight: 750;
+    font-size: .9rem;
+
+    box-shadow: 0 6px 25px #0003;
+
+    cursor: pointer;
+
+    transition: transform .25s ease,
+                background .25s ease;
+}
+
+#rfa-chat .chat-launcher:hover {
+    transform: translateY(-4px);
+    background: #ffe185;
+}
+
+#rfa-chat .chat-launcher i {
+    font-size: 1.5rem;
+}
+
+/* VENTANA DEL CHAT */
+
+#rfa-chat .chat-panel {
+    position: absolute;
+    bottom: 70px;
+    right: 0;
+
+    display: flex;
+    flex-direction: column;
+
+    width: 370px;
+    max-width: calc(100vw - 28px);
+
+    height: 530px;
+    height: min(530px, calc(100dvh - 175px));
+
+    background: white;
+
+    border: 1px solid #e5e5e5;
+    border-radius: 18px;
+
+    overflow: hidden;
+
+    box-shadow: 0 15px 50px #0003;
+
+    animation: rfaChatEntrada .25s ease;
+}
+
+/* ENCABEZADO */
+
+#rfa-chat .chat-header {
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+    padding: 15px;
+
+    background: var(--chat-dark);
+    color: white;
+
+    flex-shrink: 0;
+}
+
+#rfa-chat .chat-avatar {
+    display: grid;
+    place-items: center;
+
+    width: 46px;
+    height: 46px;
+
+    flex-shrink: 0;
+
+    border-radius: 50%;
+    background: var(--chat-gold);
+    color: var(--chat-dark);
+
+    font-size: 1.5rem;
+}
+
+#rfa-chat .chat-heading {
+    flex: 1;
+    min-width: 0;
+}
+
+#rfa-chat .chat-heading strong {
+    display: block;
+    font-size: 1.1rem;
+}
+
+#rfa-chat .chat-status {
+    display: flex;
+    align-items: center;
+
+    gap: 6px;
+
+    font-size: .73rem;
+    color: #dddddd;
+}
+
+#rfa-chat .chat-status::before {
+    content: "";
+
+    width: 7px;
+    height: 7px;
+
+    background: #76c792;
+    border-radius: 50%;
+}
+
+#rfa-chat .chat-header button {
+    background: transparent;
+    color: white;
+
+    border: 0;
+    border-radius: 7px;
+
+    width: 30px;
+    height: 34px;
+
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+#rfa-chat .chat-header button:hover {
+    background: #ffffff20;
+}
+
+/* FRANJA INSTITUCIONAL */
+
+#rfa-chat .chat-line {
+    height: 4px;
+    flex-shrink: 0;
+
+    background: linear-gradient(
+        110deg,
+        #ffce00 70%,
+        #d00024 70%
+    );
+}
+
+/* ÁREA DE CONVERSACIÓN */
+
+#rfa-chat .chat-messages {
+    display: flex;
+    flex-direction: column;
+
+    flex: 1;
+    min-height: 0;
+
+    gap: 12px;
+    padding: 16px;
+
+    background: #f7f7f7;
+
+    overflow-y: auto;
+    overscroll-behavior: contain;
+
+    scrollbar-width: thin;
+    scrollbar-color: #d4b64e transparent;
+}
+
+#rfa-chat .chat-date {
+    text-align: center;
+    font-size: .7rem;
+    color: #777;
+}
+
+#rfa-chat .chat-message {
+    max-width: 90%;
+
+    padding: 12px 14px;
+
+    font-size: .88rem;
+    line-height: 1.6;
+
+    overflow-wrap: anywhere;
+}
+
+#rfa-chat .chat-message.bot {
+    align-self: flex-start;
+
+    background: #ffffff;
+    color: #333333;
+
+    border: 1px solid #e8e8e8;
+    border-radius: 4px 14px 14px 14px;
+}
+
+#rfa-chat .chat-message.user {
+    align-self: flex-end;
+
+    background: #ffe99a;
+    color: #242424;
+
+    border-radius: 14px 4px 14px 14px;
+}
+
+/* PREGUNTAS FRECUENTES */
+
+#rfa-chat .chat-options {
+    display: grid;
+    gap: 7px;
+}
+
+#rfa-chat .chat-option {
+    display: flex;
+    align-items: center;
+
+    gap: 10px;
+    width: 100%;
+
+    padding: 11px 12px;
+
+    background: white;
+    color: #333;
+
+    border: 1px solid #e8ddba;
+    border-radius: 9px;
+
+    text-align: left;
+    font-size: .8rem;
+
+    cursor: pointer;
+
+    transition: background .2s ease,
+                transform .2s ease;
+}
+
+#rfa-chat .chat-option i:first-child {
+    width: 20px;
+    text-align: center;
+    color: #96721b;
+}
+
+#rfa-chat .chat-option i:last-child {
+    margin-left: auto;
+    font-size: .65rem;
+}
+
+#rfa-chat .chat-option:hover {
+    background: var(--chat-cream);
+    transform: translateX(2px);
+}
+
+/* ENLACES EN LAS RESPUESTAS */
+
+#rfa-chat .chat-link {
+    display: block;
+
+    margin-top: 9px;
+    padding: 9px 12px;
+
+    background: var(--chat-cream);
+    color: #795b13;
+
+    border: 1px solid #e5d39b;
+    border-radius: 7px;
+
+    font-size: .8rem;
+    font-weight: 700;
+
+    text-decoration: none;
+}
+
+#rfa-chat .chat-link:hover {
+    background: #ffe99a;
+}
+
+/* CAMPO DE TEXTO */
+
+#rfa-chat .chat-form {
+    display: flex;
+    align-items: center;
+
+    gap: 8px;
+    padding: 12px;
+
+    background: white;
+
+    border-top: 1px solid #eeeeee;
+}
+
+#rfa-chat .chat-input {
+    flex: 1;
+    min-width: 0;
+
+    height: 44px;
+    min-height: 44px;
+    padding: 10px 13px;
+
+    background: #f7f7f7;
+    color: #242424;
+
+    border: 1px solid #dddddd;
+    border-radius: 22px;
+
+    font-size: 16px;
+}
+
+#rfa-chat .chat-input:focus {
+    border-color: #c5a13d;
+    outline: 2px solid #ffe99a;
+    outline-offset: 0;
+}
+
+#rfa-chat .chat-send {
+    display: grid;
+    place-items: center;
+
+    width: 44px;
+    height: 44px;
+
+    flex-shrink: 0;
+
+    background: var(--chat-gold);
+    color: #171717;
+
+    border: 0;
+    border-radius: 50%;
+
+    cursor: pointer;
+}
+
+#rfa-chat .chat-send:hover {
+    background: #ffe185;
+}
+
+#rfa-chat .chat-footer {
+    padding: 0 10px 10px;
+    background: white;
+
+    text-align: center;
+    color: #777777;
+    font-size: .65rem;
+}
+
+/* ANIMACIÓN */
+
+@keyframes rfaChatEntrada {
+    from {
+        opacity: 0;
+        transform: translateY(15px) scale(.97);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* CELULARES */
+
+@media (max-width: 600px) {
+
+    #rfa-chat {
+        right: 14px;
+        bottom: 72px;
+    }
+
+    #rfa-chat .chat-launcher {
+        width: 56px;
+        height: 56px;
+        padding: 0;
+    }
+
+    #rfa-chat .chat-launcher span {
+        display: none;
+    }
+
+    #rfa-chat .chat-panel {
+        width: calc(100vw - 28px);
+        max-width: 370px;
+        bottom: 66px;
+    }
+
+}
+
+/* ACCESIBILIDAD */
+
+@media (prefers-reduced-motion: reduce) {
+
+    #rfa-chat *,
+    #rfa-chat .chat-panel {
+        animation: none;
+        transition: none;
+    }
+
+    #rfa-chat .chat-launcher:hover,
+    #rfa-chat .chat-option:hover {
+        transform: none;
+    }
+
+}

@@ -17,7 +17,21 @@
         <script defer="" src="js/datos.js"></script>
         <link href="css/premium.css" rel="stylesheet"/>
         <link href="css/editorial.css" rel="stylesheet"/>
-    </head>
+        <link href="css/innovacion-susana.css" rel="stylesheet"/>
+
+<link href="css/mejoras-susana.css" rel="stylesheet"/>
+<link href="css/portada-susana.css" rel="stylesheet"/>
+<link rel="stylesheet" href="css/cepretec.css"/>
+<link rel="stylesheet" href="css/programas-susana.css"/>
+<link rel="stylesheet" href="css/nosotros-susana.css"/>
+<link rel="stylesheet" href="css/estadisticas-susana.css"/>
+<link rel="stylesheet" href="css/noticias-susana.css"/>
+<link rel="stylesheet" href="css/comunidad-susana.css"/>
+<link rel="stylesheet" href="css/footer-susana.css"/>
+
+<link rel="stylesheet" href="css/asistente.css"/>
+<script defer src="js/asistente.js"></script>
+</head>
     <body data-root="">
         <a class="skip" href="#contenido">Saltar al contenido</a>
         <div class="top">
@@ -73,37 +87,261 @@
             </nav>
         </header>
         <main id="contenido">
-            <section class="hero">
-                <div aria-hidden="true" class="hero-art"></div>
-                <div class="wrap hero-grid">
-                    <div class="hero-copy">
-                        <span class="eyebrow gold">FORMACIÓN TECNOLÓGICA · CHICLAYO</span>
-                        <h1 id="hero-title">El futuro no se espera. <br/> <em> Se construye. </em></h1>
-                        <p id="hero-text">Explora los ocho programas de estudios y descubre tu próximo paso profesional.</p>
-                        <div class="actions"><a class="btn yellow" href="#programas"> Explora los programas ↗ </a> <a class="btn outline" href="pages/historia.html"> Conoce el instituto </a></div>
-                        <div class="controls">
-                            <button aria-label="Anterior" id="prev">←</button>
-                            <span id="slide-num">01 / 03</span>
-                            <button aria-label="Siguiente" id="next">→</button>
-                            <button aria-label="Pausar carrusel" id="pause">Ⅱ</button>
-                        </div>
-                    </div>
-                    <div class="hero-visual"><img alt="Laboratorio de informática del instituto" id="hero-photo" src="https://istrfa.edu.pe/web/admin/img/carreras/cei.jpg"/> <span class="photo-label"> FORMACIÓN EN ACCIÓN / IES RFA </span> <span class="visual-number"> 08 <span> PROGRAMAS </span> </span></div>
+
+    <!-- PORTADA PRINCIPAL -->
+
+    <section class="hero">
+
+        <div class="wrap hero-grid">
+
+            <div class="hero-copy">
+
+                <span class="eyebrow gold">
+                    FORMACIÓN TECNOLÓGICA · CHICLAYO
+                </span>
+
+                <h1 id="hero-title">
+                    El futuro no se espera.
+                    <br>
+                    <em>Se construye.</em>
+                </h1>
+
+                <p id="hero-text">
+                    Explora nuestros programas de estudios
+                    técnicos profesionales y potencia tu
+                    talento con una formación pública de
+                    calidad, moderna y con enfoque en el
+                    mundo laboral.
+                </p>
+
+                <div class="actions">
+
+                    <a class="btn yellow" href="#programas">
+                        <i class="fa-solid fa-arrow-right"
+                           aria-hidden="true"></i>
+                        Explora los programas
+                    </a>
+
+                    <a class="btn outline"
+                       href="pages/historia.html">
+
+                        <i class="fa-solid fa-building-columns"
+                           aria-hidden="true"></i>
+
+                        Conoce el instituto
+
+                    </a>
+
                 </div>
-            </section>
-            <section class="admission">
-                <div class="wrap admission-inner">
-                    <div>
-                        <span class="eyebrow">CONVOCATORIAS</span>
-                        <h2>CEPRETEC 2027</h2>
-                        <p>Consulta información y requisitos en el portal oficial.</p>
-                    </div>
-                    <a class="btn dark" href="pages/cepretec.html">Conocer más ↗</a>
+
+                <div class="controls">
+
+                    <button id="prev" aria-label="Anterior">
+                        <i class="fa-solid fa-arrow-left"></i>
+                    </button>
+
+                    <span id="slide-num">01 / 03</span>
+
+                    <button id="next" aria-label="Siguiente">
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+
+                    <button id="pause"
+                            aria-label="Pausar carrusel">
+                        Ⅱ
+                    </button>
+
                 </div>
-            </section>
-            <section class="wrap quick-section">
-                <div class="quick-grid"><a href="pages/admision.html"> <span class="quick-num"> 01 </span> <strong> Admisión </strong> </a> <a href="https://campusiesrfa.com/" rel="noopener" target="_blank"> <span class="quick-num"> 02 </span> <strong> Campus virtual </strong> </a> <a href="pages/tupa.html"> <span class="quick-num"> 03 </span> <strong> Trámites </strong> </a> <a href="pages/biblioteca.html"> <span class="quick-num"> 04 </span> <strong> Biblioteca </strong> </a> <a href="pages/bolsa-laboral.html"> <span class="quick-num"> 05 </span> <strong> Bolsa laboral </strong> </a> <a href="pages/documentos.html"> <span class="quick-num"> 06 </span> <strong> Transparencia </strong> </a></div>
-            </section>
+
+            </div>
+
+            <div class="hero-visual">
+
+                <img id="hero-photo"
+                     src="https://istrfa.edu.pe/web/admin/img/carreras/cei.jpg"
+                     alt="Laboratorio de informática del instituto">
+
+                <span class="photo-label">
+                    FORMACIÓN EN ACCIÓN / IES RFA
+                </span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ACCESOS RÁPIDOS -->
+
+    <section class="wrap quick-section">
+
+        <div class="quick-grid">
+
+            <a href="pages/admision.html"
+               class="quick-featured">
+
+                <i class="fa-solid fa-graduation-cap"
+                   aria-hidden="true"></i>
+
+                <span class="quick-info">
+                    <strong>Admisión</strong>
+                    <small>Proceso e inscripciones</small>
+                </span>
+
+            </a>
+
+            <a href="#programas">
+
+                <i class="fa-solid fa-book-open"
+                   aria-hidden="true"></i>
+
+                <span class="quick-info">
+                    <strong>Programas de estudios</strong>
+                    <small>Conoce nuestra oferta</small>
+                </span>
+
+            </a>
+
+            <a href="pages/tupa.html">
+
+                <i class="fa-solid fa-file-lines"
+                   aria-hidden="true"></i>
+
+                <span class="quick-info">
+                    <strong>Trámites</strong>
+                    <small>Solicitudes y constancias</small>
+                </span>
+
+            </a>
+
+            <a href="https://campusiesrfa.com/"
+               target="_blank" rel="noopener">
+
+                <i class="fa-solid fa-laptop"
+                   aria-hidden="true"></i>
+
+                <span class="quick-info">
+                    <strong>Campus virtual</strong>
+                    <small>Accede a tus cursos</small>
+                </span>
+
+            </a>
+
+            <a href="mailto:mesadepartes@istrfa.edu.pe">
+
+                <i class="fa-solid fa-users"
+                   aria-hidden="true"></i>
+
+                <span class="quick-info">
+                    <strong>Mesa de partes</strong>
+                    <small>Presenta tus documentos</small>
+                </span>
+
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- ESTADÍSTICAS INSTITUCIONALES -->
+
+    <section class="rfa-metrics"
+             aria-label="Estadísticas institucionales">
+
+        <div class="wrap metrics-grid">
+
+            <article class="metric-item">
+
+                <i class="fa-solid fa-users"
+                   aria-hidden="true"></i>
+
+                <div>
+                    <strong data-count="8">8</strong>
+                    <p>Programas de estudios</p>
+                </div>
+
+            </article>
+
+            <article class="metric-item">
+
+                <i class="fa-solid fa-graduation-cap"
+                   aria-hidden="true"></i>
+
+                <div>
+                    <strong>
+                        +<span data-count="1400">1400</span>
+                    </strong>
+
+                    <p>Estudiantes en formación</p>
+                </div>
+
+            </article>
+
+            <article class="metric-item">
+
+                <i class="fa-solid fa-chalkboard-user"
+                   aria-hidden="true"></i>
+
+                <div>
+                    <strong>
+                        +<span data-count="80">80</span>
+                    </strong>
+
+                    <p>Docentes especializados</p>
+                </div>
+
+            </article>
+
+            <article class="metric-item">
+
+                <i class="fa-solid fa-award"
+                   aria-hidden="true"></i>
+
+                <div>
+                    <strong class="quality-text">
+                        Formación pública<br>
+                        de calidad
+                    </strong>
+                </div>
+
+            </article>
+
+        </div>
+    </section>
+
+
+    <!-- CONVOCATORIA -->
+
+    <section class="admission">
+
+        <div class="wrap admission-inner">
+
+            <div>
+                <span class="eyebrow">CONVOCATORIAS</span>
+
+                <h2>CEPRETEC 2027</h2>
+
+                <p>
+                    Consulta información y requisitos
+                    en el portal oficial.
+                </p>
+            </div>
+
+            <a class="btn dark" href="pages/cepretec.html">
+                Conocer más
+                <i class="fa-solid fa-arrow-right"
+                   aria-hidden="true"></i>
+            </a>
+
+        </div>
+
+    </section>
+
+
+
+
             <section class="wrap section" id="programas">
                 <div class="section-heading">
                     <span class="eyebrow">01 / FORMACIÓN</span>
@@ -123,117 +361,911 @@
                 </div>
                 <div aria-live="polite" class="program-grid" id="program-grid"></div>
             </section>
-            <section class="about">
-                <div class="wrap split">
-                    <div class="about-mark"><span> IES </span> <strong> R <span> F </span> A. </strong> <small> CHICLAYO · PERÚ </small></div>
-                    <div>
-                        <div class="section-heading">
-                            <span class="eyebrow">02 / NOSOTROS</span>
-                            <h2>Educación que transforma.</h2>
-                            <p>Conoce la historia, la organización y el propósito de nuestra institución.</p>
-                        </div>
-                        <a class="btn dark" href="pages/mision-vision.html">Misión y visión ↗</a>
-                        <a class="textlink" href="pages/historia.html">Historia ↗</a>
-                    </div>
+
+<!-- NUESTRA IDENTIDAD INSTITUCIONAL -->
+
+<section class="rfa-identidad">
+
+    <div class="wrap">
+
+        <div class="identidad-grid">
+
+            <div class="identidad-texto">
+
+                <span class="identidad-etiqueta">
+                    02 / NUESTRA IDENTIDAD
+                </span>
+
+                <h2>
+                    Educación que
+                    <em>transforma.</em>
+                </h2>
+
+                <p>
+                    Formamos profesionales preparados para
+                    afrontar los desafíos del mundo laboral,
+                    impulsando la innovación, la tecnología
+                    y el desarrollo de nuestra comunidad.
+                </p>
+
+                <div class="identidad-botones">
+
+                    <a href="pages/historia.html"
+                       class="identidad-primario">
+
+                        <i class="fa-solid fa-book-open"
+                           aria-hidden="true"></i>
+
+                        Nuestra historia
+
+                        <i class="fa-solid fa-arrow-right"
+                           aria-hidden="true"></i>
+
+                    </a>
+
+                    <a href="pages/mision-vision.html"
+                       class="identidad-secundario">
+
+                        <i class="fa-solid fa-bullseye"
+                           aria-hidden="true"></i>
+
+                        Misión y visión
+
+                        <i class="fa-solid fa-arrow-right"
+                           aria-hidden="true"></i>
+
+                    </a>
+
                 </div>
-            </section>
-            <section class="stats">
-                <div class="wrap">
-                    <div class="section-heading">
-                        <span class="eyebrow">03 / COMUNIDAD</span>
-                        <h2>Nuestra institución en cifras.</h2>
-                        <p>Datos publicados en el portal institucional; sujetos a actualización.</p>
-                    </div>
-                    <div class="stats-grid">
-                        <div>
-                            <strong>+ <span data-count="80"> 80 </span></strong>
-                            <p>Docentes</p>
-                        </div>
-                        <div>
-                            <strong>+ <span data-count="1400"> 1400 </span></strong>
-                            <p>Estudiantes activos</p>
-                        </div>
-                        <div>
-                            <strong>+ <span data-count="1500"> 1500 </span></strong>
-                            <p>Títulos entregados</p>
-                        </div>
-                        <div>
-                            <strong>+ <span data-count="30"> 30 </span></strong>
-                            <p>Reconocimientos</p>
-                        </div>
-                    </div>
-                </div>
-            </section>
-            <section class="wrap section">
-                <div class="split innovation">
-                    <div>
-                        <div class="section-heading">
-                            <span class="eyebrow">04 / INNOVACIÓN</span>
-                            <h2>Ideas que se convierten en realidad.</h2>
-                            <p>Descubre los proyectos de investigación y el espacio de fabricación digital del instituto.</p>
-                        </div>
-                        <a class="btn yellow" href="pages/investigacion.html">Explorar investigación ↗</a>
-                        <a class="textlink" href="pages/fablab.html">Fab Lab ↗</a>
-                    </div>
-                    <div aria-hidden="true" class="tech-art">
-                        <span>RFA / LAB</span>
-                        <div>+</div>
-                        <strong>IDEAS <br/> EN ACCIÓN.</strong>
-                    </div>
-                </div>
-            </section>
-            <section class="news-bg">
-                <div class="wrap section">
-                    <div class="section-heading">
-                        <span class="eyebrow">05 / ACTUALIDAD</span>
-                        <h2>Lo que pasa en RFA.</h2>
-                        <p>Noticias y actividades publicadas por la institución.</p>
-                    </div>
-                    <div class="news-grid" id="news-grid"></div>
-                    <a class="textlink" href="pages/noticias.html">Todas las noticias de esta selección ↗</a>
-                </div>
-            </section>
-            <section class="wrap section">
-                <div class="split">
-                    <div class="section-heading">
-                        <span class="eyebrow">06 / COMUNIDAD</span>
-                        <h2>Acompañamos tu formación.</h2>
-                        <p>Accede al bienestar institucional, convenios y recursos para estudiantes.</p>
-                    </div>
-                    <div class="service-list"><a href="pages/bienestar.html"> Bienestar institucional  </a> <a href="pages/convenios.html"> Convenios  </a> <a href="https://seguimientoegresados.istrfa.edu.pe/" rel="noopener" target="_blank"> Seguimiento de egresados  </a> <a href="pages/noticias.html"> Videos y publicaciones institucionales  </a></div>
-                </div>
-            </section>
-            <section class="admission">
-                <div class="wrap admission-inner">
-                    <h2>Tu próxima meta comienza aquí.</h2>
-                    <a class="btn dark" href="pages/admision.html">Consultar admisión ↗</a>
-                </div>
-            </section>
-        </main>
-        <footer>
-            <div class="wrap footgrid">
-                <div>
-                    <strong class="footbrand">IES <span> RFA </span></strong>
-                    <p>República Federal de Alemania <br/> Chiclayo · Perú</p>
-                    <p class="muted">Propuesta académica de modernización. No es el portal oficial.</p>
-                </div>
-                <div>
-                    <h3>Explora</h3>
-                    <a href="index.html#programas">Programas de estudios</a>
-                    <a href="pages/documentos.html">Transparencia</a>
-                    <a href="pages/noticias.html">Noticias</a>
-                </div>
-                <div>
-                    <h3>Contáctanos</h3>
-                    <p>Elvira García y García 755, Chiclayo</p>
-                    <a href="tel:+5174613071">074 613071</a>
-                    <a href="mailto:mesadepartes@istrfa.edu.pe">mesadepartes@istrfa.edu.pe</a>
-                    <p>Lunes a viernes · 08:00–17:00</p>
-                </div>
+
             </div>
-            <div class="wrap footnote">Propuesta académica · Fundamentos de Desarrollo Web <a href="pages/privacidad.html"> Privacidad ↗ </a></div>
-        </footer>
-        <div class="flag"></div>
+
+            <div class="identidad-foto">
+
+                <img src="img/nosotros/istrfa.webp"
+                     alt="Entrada principal del Instituto República Federal de Alemania"
+                     loading="lazy"
+                     width="1920"
+                     height="1080">
+
+                <span class="identidad-ubicacion">
+
+                    <i class="fa-solid fa-location-dot"
+                       aria-hidden="true"></i>
+
+                    IES RFA · CHICLAYO, PERÚ
+
+                </span>
+
+            </div>
+
+        </div>
+
+        <div class="identidad-separador">
+
+            <span></span>
+
+            <i class="fa-solid fa-graduation-cap"
+               aria-hidden="true"></i>
+
+            <span></span>
+
+        </div>
+
+        <div class="identidad-valores">
+
+            <article class="identidad-valor">
+
+                <div class="identidad-icono">
+                    <i class="fa-solid fa-graduation-cap"
+                       aria-hidden="true"></i>
+                </div>
+
+                <div>
+                    <h3>Formación</h3>
+                    <p>Calidad educativa con enfoque en el empleo.</p>
+                </div>
+
+            </article>
+
+            <article class="identidad-valor">
+
+                <div class="identidad-icono">
+                    <i class="fa-solid fa-lightbulb"
+                       aria-hidden="true"></i>
+                </div>
+
+                <div>
+                    <h3>Innovación</h3>
+                    <p>Desarrollo tecnológico y mejora continua.</p>
+                </div>
+
+            </article>
+
+            <article class="identidad-valor">
+
+                <div class="identidad-icono">
+                    <i class="fa-solid fa-handshake"
+                       aria-hidden="true"></i>
+                </div>
+
+                <div>
+                    <h3>Compromiso</h3>
+                    <p>Responsabilidad social y aporte a la comunidad.</p>
+                </div>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- NUESTRO IMPACTO EN CIFRAS -->
+
+<section class="stats rfa-impact">
+
+    <div class="wrap impacto-contenedor">
+
+        <div class="impacto-encabezado">
+
+            <span class="impacto-etiqueta">
+                <b>03 /</b> NUESTRA COMUNIDAD
+            </span>
+
+            <h2>
+                Nuestro impacto en <em>cifras.</em>
+            </h2>
+
+            <p>
+                Formamos profesionales y construimos oportunidades.
+            </p>
+
+        </div>
+
+        <div class="impacto-grid">
+
+            <!-- DOCENTES -->
+
+            <article class="impacto-card">
+
+                <div class="impacto-icono">
+                    <i class="fa-solid fa-users"
+                       aria-hidden="true"></i>
+                </div>
+
+                <strong class="impacto-numero">
+                    +<span data-count="80">80</span>
+                </strong>
+
+                <h3>Docentes</h3>
+
+                <span class="impacto-linea"></span>
+
+            </article>
+
+            <!-- ESTUDIANTES -->
+
+            <article class="impacto-card">
+
+                <div class="impacto-icono">
+                    <i class="fa-solid fa-graduation-cap"
+                       aria-hidden="true"></i>
+                </div>
+
+                <strong class="impacto-numero">
+                    +<span data-count="1400">1400</span>
+                </strong>
+
+                <h3>Estudiantes activos</h3>
+
+                <span class="impacto-linea"></span>
+
+            </article>
+
+            <!-- TÍTULOS -->
+
+            <article class="impacto-card">
+
+                <div class="impacto-icono">
+                    <i class="fa-solid fa-scroll"
+                       aria-hidden="true"></i>
+                </div>
+
+                <strong class="impacto-numero">
+                    +<span data-count="1500">1500</span>
+                </strong>
+
+                <h3>Títulos entregados</h3>
+
+                <span class="impacto-linea"></span>
+
+            </article>
+
+            <!-- RECONOCIMIENTOS -->
+
+            <article class="impacto-card">
+
+                <div class="impacto-icono">
+                    <i class="fa-solid fa-trophy"
+                       aria-hidden="true"></i>
+                </div>
+
+                <strong class="impacto-numero">
+                    +<span data-count="30">30</span>
+                </strong>
+
+                <h3>Reconocimientos</h3>
+
+                <span class="impacto-linea"></span>
+
+            </article>
+
+        </div>
+
+    </div>
+
+    <!-- ONDAS DECORATIVAS INSTITUCIONALES -->
+
+    <svg class="impacto-ondas"
+         viewBox="0 0 1440 100"
+         preserveAspectRatio="none"
+         aria-hidden="true">
+
+        <path fill="#ffce00"
+              d="M0,0 C350,10 430,140 850,90
+                 C1100,65 1260,40 1440,0
+                 L1440,100 L0,100 Z"/>
+
+        <path fill="#c90028"
+              d="M0,45 C330,5 500,140 900,100
+                 C1180,85 1320,70 1440,40
+                 L1440,100 L0,100 Z"/>
+
+    </svg>
+
+</section>
+
+<!-- 04 / INNOVACIÓN -->
+
+<section class="rfa-innovacion">
+
+    <div class="wrap innovacion-grid">
+
+        <div class="innovacion-texto">
+
+            <span class="innovacion-etiqueta">
+                <b>04 /</b> INNOVACIÓN
+            </span>
+
+            <h2>
+                Ideas que se
+                <em>convierten en realidad.</em>
+            </h2>
+
+            <span class="innovacion-linea"></span>
+
+            <p>
+                Descubre los proyectos de investigación y el
+                espacio de fabricación digital del instituto.
+            </p>
+
+            <div class="innovacion-botones">
+
+                <a href="pages/investigacion.html"
+                   class="innovacion-btn innovacion-btn-primario">
+
+                    Explorar investigación
+                    <i class="fa-solid fa-arrow-up-right-from-square"
+                       aria-hidden="true"></i>
+
+                </a>
+
+                <a href="pages/fablab.html"
+                   class="innovacion-btn innovacion-btn-secundario">
+
+                    Fab Lab
+                    <i class="fa-solid fa-arrow-up-right-from-square"
+                       aria-hidden="true"></i>
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="innovacion-media">
+
+            <div class="innovacion-marco">
+                <img src="img/innovacion/fablab-01.jpg"
+                     alt="Equipo institucional durante una jornada de mentoría en el Fab Lab del IES RFA"
+                     loading="lazy">
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+
+<!-- 05 / ACTUALIDAD INSTITUCIONAL -->
+
+<section class="rfa-actualidad" id="noticias">
+
+    <div class="wrap actualidad-contenedor">
+
+        <div class="actualidad-encabezado">
+
+            <span class="actualidad-etiqueta">
+                05 / ACTUALIDAD
+            </span>
+
+            <h2>
+                Lo que pasa en <em>RFA<span>.</span></em>
+            </h2>
+
+            <p>
+                Noticias y actividades publicadas por la institución.
+            </p>
+
+            <span class="actualidad-linea"></span>
+
+        </div>
+
+        <!-- NOTICIAS GENERADAS AUTOMÁTICAMENTE -->
+
+        <div id="news-grid"
+             class="actualidad-grid"
+             aria-live="polite">
+        </div>
+
+        <!-- BOTÓN TODAS LAS NOTICIAS -->
+
+        <div class="actualidad-final">
+
+            <span></span>
+
+            <a href="pages/noticias.html"
+               class="actualidad-todas">
+
+                Todas las noticias
+
+                <i class="fa-solid fa-arrow-right"
+                   aria-hidden="true"></i>
+
+            </a>
+
+            <span></span>
+
+        </div>
+
+    </div>
+
+    <!-- ONDAS INSTITUCIONALES -->
+
+    <svg class="actualidad-ondas"
+         viewBox="0 0 1440 80"
+         preserveAspectRatio="none"
+         aria-hidden="true">
+
+        <path fill="#ffce00"
+              d="M0,0 Q720,145 1440,0
+                 L1440,80 L0,80 Z"/>
+
+        <path fill="#c90028"
+              d="M0,45 Q250,5 720,80
+                 Q1100,100 1440,25
+                 L1440,80 L0,80 Z"/>
+
+    </svg>
+
+</section>
+
+
+<!-- 06 / NUESTRA COMUNIDAD -->
+
+<section class="rfa-comunidad">
+
+    <div class="comunidad-grid">
+
+        <!-- IMAGEN DE ESTUDIANTES -->
+
+        <div class="comunidad-foto">
+
+            <img src="img/comunidad.png"
+                 alt="Imagen ilustrativa de estudiantes con uniforme del RFA frente al instituto"
+                 loading="lazy">
+
+        </div>
+
+        <!-- CONTENIDO -->
+
+        <div class="comunidad-contenido">
+
+            <span class="comunidad-etiqueta">
+                06 / NUESTRA COMUNIDAD
+            </span>
+
+            <h2>
+                Tu futuro, nuestro
+                <em>compromiso.</em>
+            </h2>
+
+            <p class="comunidad-descripcion">
+                Te acompañamos en cada etapa de tu
+                formación profesional.
+            </p>
+
+            <span class="comunidad-linea"></span>
+
+            <div class="comunidad-servicios">
+
+                <!-- BIENESTAR -->
+
+                <a href="pages/bienestar.html"
+                   class="comunidad-card">
+
+                    <div class="comunidad-icono">
+                        <i class="fa-solid fa-hand-holding-heart"
+                           aria-hidden="true"></i>
+                    </div>
+
+                    <div class="comunidad-info">
+                        <h3>Bienestar institucional</h3>
+                        <p>Apoyo y orientación estudiantil.</p>
+                    </div>
+
+                    <span class="comunidad-flecha"
+                          aria-hidden="true">↗</span>
+
+                </a>
+
+                <!-- CONVENIOS -->
+
+                <a href="pages/convenios.html"
+                   class="comunidad-card">
+
+                    <div class="comunidad-icono">
+                        <i class="fa-solid fa-handshake"
+                           aria-hidden="true"></i>
+                    </div>
+
+                    <div class="comunidad-info">
+                        <h3>Convenios</h3>
+                        <p>Alianzas estratégicas y oportunidades.</p>
+                    </div>
+
+                    <span class="comunidad-flecha"
+                          aria-hidden="true">↗</span>
+
+                </a>
+
+                <!-- EGRESADOS -->
+
+                <a href="https://seguimientoegresados.istrfa.edu.pe/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="comunidad-card">
+
+                    <div class="comunidad-icono">
+                        <i class="fa-solid fa-graduation-cap"
+                           aria-hidden="true"></i>
+                    </div>
+
+                    <div class="comunidad-info">
+                        <h3>Seguimiento de egresados</h3>
+                        <p>Conectados con tu desarrollo profesional.</p>
+                    </div>
+
+                    <span class="comunidad-flecha"
+                          aria-hidden="true">↗</span>
+
+                </a>
+
+                <!-- VIDEOS -->
+
+                <a href="pages/noticias.html"
+                   class="comunidad-card">
+
+                    <div class="comunidad-icono">
+                        <i class="fa-solid fa-circle-play"
+                           aria-hidden="true"></i>
+                    </div>
+
+                    <div class="comunidad-info">
+                        <h3>Videos y publicaciones</h3>
+                        <p>Conoce nuestra comunidad institucional.</p>
+                    </div>
+
+                    <span class="comunidad-flecha"
+                          aria-hidden="true">↗</span>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- ONDAS DECORATIVAS -->
+
+    <svg class="comunidad-ondas"
+         viewBox="0 0 1440 90"
+         preserveAspectRatio="none"
+         aria-hidden="true">
+
+        <path fill="#ffce00"
+              d="M0,10 C350,85 650,100 950,45
+                 C1150,10 1300,0 1440,20
+                 L1440,90 L0,90 Z"/>
+
+        <path fill="#c90028"
+              d="M0,40 C350,110 650,90 950,65
+                 C1150,35 1300,20 1440,45
+                 L1440,90 L0,90 Z"/>
+
+    </svg>
+
+</section>
+
+
+
+
+<!-- FRANJA FINAL DE ADMISIÓN -->
+
+<section class="rfa-admision-final">
+
+    <div class="wrap admision-final-grid">
+
+        <div class="admision-final-marca"
+             aria-hidden="true">
+
+            <span></span>
+            <span></span>
+
+        </div>
+
+        <div class="admision-final-texto">
+
+            <span class="admision-final-etiqueta">
+                EMPIEZA TU HISTORIA CON NOSOTROS
+            </span>
+
+            <h2>
+                Tu próxima meta <em>comienza aquí.</em>
+            </h2>
+
+        </div>
+
+        <a href="pages/admision.html"
+           class="admision-final-boton">
+
+            <i class="fa-solid fa-calendar-days"
+               aria-hidden="true"></i>
+
+            Consultar admisión
+
+            <span aria-hidden="true">↗</span>
+
+        </a>
+
+    </div>
+
+</section>
+
+        </main>
+
+<!-- PIE DE PÁGINA INSTITUCIONAL -->
+
+<footer class="rfa-footer">
+
+    <div class="wrap footer-premium-grid">
+
+        <!-- IDENTIDAD INSTITUCIONAL -->
+
+        <div class="footer-columna">
+
+            <div class="footer-identidad">
+
+                <div class="footer-marca"
+                     aria-hidden="true">
+
+                    <span></span>
+                    <span></span>
+
+                </div>
+
+                <strong>
+                    IES <em>RFA.</em>
+                </strong>
+
+            </div>
+
+            <h3 class="footer-nombre">
+                República Federal de Alemania
+            </h3>
+
+            <span class="footer-linea"></span>
+
+            <p class="footer-eslogan">
+                Formación tecnológica para construir
+                un mejor futuro.
+            </p>
+
+            <!-- REDES SOCIALES -->
+
+            <div class="footer-redes">
+
+                <a href="https://www.facebook.com/istrfa"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="Facebook del instituto">
+
+                    <i class="fa-brands fa-facebook-f"
+                       aria-hidden="true"></i>
+
+                </a>
+
+                <a href="https://www.instagram.com/federalalemana/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="Instagram del instituto">
+
+                    <i class="fa-brands fa-instagram"
+                       aria-hidden="true"></i>
+
+                </a>
+
+                <a href="https://www.youtube.com/channel/UC-foS1tCEaQ-xjxclqDFHfg"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="YouTube del instituto">
+
+                    <i class="fa-brands fa-youtube"
+                       aria-hidden="true"></i>
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- ENLACES RÁPIDOS -->
+
+        <div class="footer-columna">
+
+            <h3 class="footer-titulo">
+
+                <i class="fa-solid fa-layer-group"
+                   aria-hidden="true"></i>
+
+                Explora RFA
+
+            </h3>
+
+            <nav class="footer-enlaces"
+                 aria-label="Enlaces del pie de página">
+
+                <a href="index.html#programas">
+                    Programas de estudios
+                </a>
+
+                <a href="pages/admision.html">
+                    Admisión
+                </a>
+
+                <a href="pages/historia.html">
+                    Nuestra institución
+                </a>
+
+                <a href="pages/noticias.html">
+                    Noticias
+                </a>
+
+                <a href="pages/documentos.html">
+                    Transparencia
+                </a>
+
+            </nav>
+
+        </div>
+
+        <!-- CONTACTO INSTITUCIONAL -->
+
+        <div class="footer-columna">
+
+            <h3 class="footer-titulo">
+
+                <i class="fa-solid fa-phone"
+                   aria-hidden="true"></i>
+
+                Contáctanos
+
+            </h3>
+
+            <div class="footer-contactos">
+
+                <div class="footer-contacto">
+
+                    <i class="fa-solid fa-location-dot"
+                       aria-hidden="true"></i>
+
+                    <span>
+                        Elvira García y García 755,
+                        Chiclayo
+                    </span>
+
+                </div>
+
+                <a href="tel:+5174613071"
+                   class="footer-contacto">
+
+                    <i class="fa-solid fa-phone"
+                       aria-hidden="true"></i>
+
+                    <span>074 613071</span>
+
+                </a>
+
+                <a href="mailto:mesadepartes@istrfa.edu.pe"
+                   class="footer-contacto">
+
+                    <i class="fa-solid fa-envelope"
+                       aria-hidden="true"></i>
+
+                    <span>
+                        mesadepartes@istrfa.edu.pe
+                    </span>
+
+                </a>
+
+                <div class="footer-contacto">
+
+                    <i class="fa-regular fa-clock"
+                       aria-hidden="true"></i>
+
+                    <span>
+                        Lunes a viernes · 08:00–17:00
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- UBICACIÓN -->
+
+        <div class="footer-columna">
+
+            <h3 class="footer-titulo">
+
+                <i class="fa-solid fa-map-location-dot"
+                   aria-hidden="true"></i>
+
+                Ubicación
+
+            </h3>
+
+            <div class="footer-ubicacion">
+
+                <div class="footer-mapa-icono">
+
+                    <i class="fa-solid fa-map"
+                       aria-hidden="true"></i>
+
+                    <i class="fa-solid fa-location-dot"
+                       aria-hidden="true"></i>
+
+                </div>
+
+                <div class="footer-ubicacion-info">
+
+                    <p>
+                        Chiclayo,<br>
+                        Lambayeque, Perú
+                    </p>
+
+                    <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Instituto+Republica+Federal+de+Alemania+Elvira+Garcia+y+Garcia+755+Chiclayo+Peru"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="footer-como-llegar">
+
+                        Cómo llegar ↗
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- INFORMACIÓN INFERIOR -->
+
+    <div class="wrap footer-premium-inferior">
+
+        <p>
+            2026 · IES RFA — Propuesta académica
+            de modernización. No es el portal oficial.
+        </p>
+
+        <div class="footer-creditos">
+
+            <span>Fundamentos de Desarrollo Web</span>
+
+            <a href="pages/privacidad.html">
+                Privacidad ↗
+            </a>
+
+        </div>
+
+    </div>
+
+    <!-- ONDAS INSTITUCIONALES -->
+
+    <svg class="footer-ondas"
+         viewBox="0 0 1440 70"
+         preserveAspectRatio="none"
+         aria-hidden="true">
+
+        <path fill="#ffce00"
+              d="M0,5 C350,65 650,65 950,30
+                 C1150,5 1300,0 1440,15
+                 L1440,70 L0,70 Z"/>
+
+        <path fill="#c90028"
+              d="M0,25 C350,80 650,70 950,45
+                 C1150,20 1300,15 1440,35
+                 L1440,70 L0,70 Z"/>
+
+    </svg>
+
+</footer>
+
+
+    
         <button aria-label="Volver arriba" class="back">↑</button>
+
+
+<!-- VENTANA PROMOCIONAL CEPRETEC 2027 -->
+
+<dialog id="cepretec-popup"
+        class="cepretec-popup"
+        aria-label="Campaña CEPRETEC 2027">
+
+    <form method="dialog">
+
+        <button class="cepretec-close"
+                type="submit"
+                aria-label="Cerrar publicidad"
+                autofocus>
+            &times;
+        </button>
+
+    </form>
+
+    <a href="pages/cepretec.html"
+       class="cepretec-poster">
+
+        <img src="img/cepretec-2027.webp"
+             alt="CEPRETEC 2027. Impulsa tu futuro desde hoy. Descubre más.">
+
+    </a>
+
+</dialog>
+
+
+
+<script defer src="js/cepretec.js"></script>
+
     </body>
 </html>
+

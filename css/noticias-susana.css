@@ -1,0 +1,525 @@
+
+/* ============================================
+   NOTICIAS Y ACTUALIDAD - IES RFA
+   Autora: Susana Rubi Gonzales Valverde
+   ============================================ */
+
+.rfa-actualidad {
+    position: relative;
+    isolation: isolate;
+
+    padding: 65px 0 95px;
+
+    background: #ffffff;
+    color: #171717;
+
+    overflow: hidden;
+}
+
+/* FOTOGRAFÍA INSTITUCIONAL DIFUMINADA */
+
+.rfa-actualidad::before {
+    content: "";
+
+    position: absolute;
+    top: 0;
+    right: 0;
+
+    width: 58%;
+    height: 320px;
+
+    background:
+        linear-gradient(
+            90deg,
+            #ffffff,
+            #ffffff30
+        ),
+        linear-gradient(
+            0deg,
+            #ffffff,
+            transparent
+        ),
+        url("../img/nosotros/istrfa.webp");
+
+    background-size: cover;
+    background-position: center;
+
+    filter: grayscale(1);
+    opacity: .38;
+
+    z-index: -1;
+}
+
+/* DECORACIONES SUPERIORES */
+
+.rfa-actualidad::after {
+    content: "";
+
+    position: absolute;
+    top: -45px;
+    right: 25px;
+
+    width: 65px;
+    height: 220px;
+
+    background: #ffce00;
+
+    transform: skewX(-35deg);
+
+    box-shadow: 85px -25px 0 #c90028;
+
+    z-index: -1;
+}
+
+.rfa-actualidad .actualidad-contenedor {
+    position: relative;
+    z-index: 1;
+}
+
+/* ENCABEZADO */
+
+.rfa-actualidad .actualidad-encabezado {
+    margin-bottom: 35px;
+}
+
+.rfa-actualidad .actualidad-etiqueta {
+    display: inline-flex;
+    align-items: center;
+
+    gap: 14px;
+    margin-bottom: 14px;
+
+    color: #c90028;
+
+    font-size: .85rem;
+    font-weight: 850;
+    letter-spacing: 1.5px;
+}
+
+.rfa-actualidad .actualidad-etiqueta::before {
+    content: "";
+
+    width: 35px;
+    height: 12px;
+
+    background: #c90028;
+
+    transform: skewX(-30deg);
+    border-radius: 2px;
+}
+
+.rfa-actualidad h2 {
+    margin: 0 0 18px;
+
+    color: #171717;
+
+    font-size: clamp(2.4rem, 4.5vw, 4rem);
+    font-weight: 900;
+    line-height: 1.15;
+    letter-spacing: -1.8px;
+}
+
+/* RESALTADO AMARILLO RFA */
+
+.rfa-actualidad h2 em {
+    position: relative;
+    display: inline-block;
+    isolation: isolate;
+
+    padding: 0 14px;
+
+    color: #171717;
+    font-weight: 900;
+    font-style: italic;
+}
+
+.rfa-actualidad h2 em::before {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    background: #ffce00;
+    transform: skewX(-12deg);
+
+    border-radius: 9px;
+
+    z-index: -1;
+}
+
+.rfa-actualidad h2 em span {
+    color: #c90028;
+}
+
+.rfa-actualidad .actualidad-encabezado p {
+    margin: 0;
+
+    color: #555555;
+
+    font-size: 1.05rem;
+    line-height: 1.7;
+}
+
+.rfa-actualidad .actualidad-linea {
+    display: block;
+
+    width: 58px;
+    height: 5px;
+    margin-top: 18px;
+
+    background: #ffce00;
+    border-radius: 5px;
+}
+
+/* CUADRÍCULA DE NOTICIAS */
+
+.rfa-actualidad #news-grid {
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 24px;
+    align-items: stretch;
+}
+
+/* TARJETAS */
+
+.rfa-actualidad #news-grid .news-card {
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+
+    min-width: 0;
+    padding: 0;
+
+    background: #ffffff;
+
+    border: 1px solid #e9e9e9;
+    border-radius: 18px;
+
+    overflow: hidden;
+
+    box-shadow: 0 7px 20px #00000012;
+
+    transition:
+        transform .35s ease,
+        box-shadow .35s ease;
+}
+
+.rfa-actualidad #news-grid .news-card:hover {
+    transform: translateY(-7px);
+
+    box-shadow: 0 15px 32px #00000020;
+}
+
+/* FOTOGRAFÍAS */
+
+.rfa-actualidad .noticia-imagen {
+    position: relative;
+
+    display: grid;
+    place-items: center;
+
+    aspect-ratio: 16 / 10;
+
+    overflow: hidden;
+
+    background: #fff2bf;
+    color: #8c6a00;
+
+    font-size: 40px;
+}
+
+.rfa-actualidad .noticia-imagen img {
+    position: absolute;
+    inset: 0;
+
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center;
+
+    opacity: 1;
+    filter: brightness(1.05);
+
+    transition: transform .5s ease;
+}
+
+.rfa-actualidad .news-card:hover img {
+    transform: scale(1.05);
+}
+
+/* ESQUINA AMARILLA */
+
+.rfa-actualidad .noticia-imagen::after {
+    content: "";
+
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 60px;
+    height: 60px;
+
+    background: #ffce00;
+
+    clip-path: polygon(0 0, 100% 0, 0 100%);
+
+    z-index: 2;
+}
+
+/* CONTENIDO */
+
+.rfa-actualidad .noticia-contenido {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+
+    align-items: flex-start;
+
+    padding: 20px;
+
+    gap: 12px;
+}
+
+/* ETIQUETA ROJA DE FECHA */
+
+.rfa-actualidad .noticia-fecha {
+    display: inline-flex;
+    align-items: center;
+
+    gap: 8px;
+
+    padding: 8px 20px 8px 12px;
+
+    background: #c90028;
+    color: #ffffff;
+
+    clip-path: polygon(
+        0 0,
+        100% 0,
+        91% 100%,
+        0 100%
+    );
+
+    border-radius: 4px;
+
+    font-size: .78rem;
+    font-weight: 800;
+}
+
+.rfa-actualidad .noticia-fecha i {
+    color: #ffffff;
+}
+
+/* TÍTULOS */
+
+.rfa-actualidad .noticia-contenido h3 {
+    margin: 0;
+
+    font-size: 1.25rem;
+    font-weight: 850;
+    line-height: 1.35;
+
+    color: #171717;
+}
+
+/* DESCRIPCIONES */
+
+.rfa-actualidad .noticia-contenido p {
+    margin: 0 0 8px;
+
+    color: #555555;
+
+    font-size: .9rem;
+    line-height: 1.65;
+}
+
+/* LEER PUBLICACIÓN */
+
+.rfa-actualidad .noticia-contenido .noticia-link {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 12px;
+
+    width: 100%;
+    margin-top: auto;
+
+    color: #171717;
+
+    text-decoration: none;
+    font-size: .9rem;
+    font-weight: 800;
+}
+
+.rfa-actualidad .noticia-link span {
+    padding-bottom: 5px;
+    border-bottom: 3px solid #ffce00;
+}
+
+.rfa-actualidad .noticia-link i {
+    display: grid;
+    place-items: center;
+
+    width: 40px;
+    height: 40px;
+
+    flex-shrink: 0;
+
+    background: #fff0b8;
+    color: #171717;
+
+    border-radius: 12px 12px 5px 12px;
+
+    transition: background .3s ease,
+                transform .3s ease;
+}
+
+.rfa-actualidad .noticia-link:hover i {
+    background: #ffce00;
+    transform: translateX(3px);
+}
+
+/* BOTÓN NEGRO PREMIUM */
+
+.rfa-actualidad .actualidad-final {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 24px;
+    margin-top: 38px;
+}
+
+.rfa-actualidad .actualidad-final > span {
+    width: 65px;
+    height: 4px;
+
+    background: #ffce00;
+    border-radius: 8px;
+}
+
+.rfa-actualidad .actualidad-todas {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 20px;
+    padding: 16px 35px;
+
+    background: #171717;
+    color: #ffffff;
+
+    border-radius: 40px;
+
+    font-size: 1rem;
+    font-weight: 800;
+    text-decoration: none;
+
+    box-shadow: 0 5px 15px #0003;
+
+    transition: background .3s ease,
+                color .3s ease,
+                transform .3s ease;
+}
+
+.rfa-actualidad .actualidad-todas:hover {
+    background: #ffce00;
+    color: #171717;
+
+    transform: translateY(-3px);
+}
+
+/* ONDAS INFERIORES */
+
+.rfa-actualidad .actualidad-ondas {
+    position: absolute;
+    bottom: -1px;
+    left: 0;
+
+    display: block;
+
+    width: 100%;
+    height: 60px;
+
+    pointer-events: none;
+
+    z-index: 0;
+}
+
+/* TABLETS */
+
+@media (max-width: 1024px) {
+
+    .rfa-actualidad #news-grid {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+/* CELULARES */
+
+@media (max-width: 650px) {
+
+    .rfa-actualidad {
+        padding: 45px 0 70px;
+    }
+
+    .rfa-actualidad #news-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .rfa-actualidad::before {
+        width: 100%;
+        opacity: .2;
+    }
+
+    .rfa-actualidad::after {
+        width: 30px;
+        height: 100px;
+        right: 10px;
+    }
+
+    .rfa-actualidad h2 {
+        font-size: 2.3rem;
+    }
+
+    .rfa-actualidad .actualidad-final > span {
+        display: none;
+    }
+
+    .rfa-actualidad .actualidad-todas {
+        width: 100%;
+        padding: 15px 20px;
+    }
+
+    .rfa-actualidad .actualidad-ondas {
+        height: 40px;
+    }
+
+}
+
+/* ACCESIBILIDAD */
+
+.rfa-actualidad a:focus-visible {
+    outline: 3px solid #b58a00;
+    outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .rfa-actualidad *,
+    .rfa-actualidad *:hover {
+        transition: none !important;
+        transform: none;
+    }
+
+}
