@@ -23,6 +23,8 @@
     <link rel="stylesheet" href="../css/asistente.css"/>
 <script defer src="../js/asistente.js"></script>
 <link rel="stylesheet" href="../css/footer-susana.css"/>
+    <link rel="stylesheet" href="../css/manuales.css"/>
+    <script defer src="../js/manuales.js"></script>
 </head>
     <body data-root="../">
         <a class="skip" href="#contenido">Saltar al contenido</a>
@@ -88,35 +90,27 @@
                 </div>
                 <div aria-hidden="true" class="editorial-hero-photo"><img alt="" src="https://istrfa.edu.pe/web/admin/img/carreras/cei.jpg"/></div>
             </section>
-            <section class="wrap detail-section">
-                <div class="detail-grid">
-                    <article class="detail-card">
-                        <span class="eyebrow">IES RFA</span>
-                        <h3>Campus virtual</h3>
-                        <p>Manuales para docentes y alumnos.</p>
-                        <a class="textlink" href="https://campusiesrfa.com/">Abrir campus ↗</a>
-                    </article>
-                    <article class="detail-card">
-                        <span class="eyebrow">IES RFA</span>
-                        <h3>Intranet</h3>
-                        <p>Manuales para docentes y alumnos.</p>
-                        <a class="textlink" href="https://intranet.istrfa.edu.pe/">Abrir intranet ↗</a>
-                    </article>
-                    <article class="detail-card">
-                        <span class="eyebrow">IES RFA</span>
-                        <h3>Biblioteca virtual</h3>
-                        <p>Guía de usuario.</p>
-                        <a class="textlink" href="biblioteca.html">Ver biblioteca ↗</a>
-                    </article>
-                    <article class="detail-card">
-                        <span class="eyebrow">IES RFA</span>
-                        <h3>Bolsa laboral</h3>
-                        <p>Guía de usuario.</p>
-                        <a class="textlink" href="bolsa-laboral.html">Ver servicio ↗</a>
-                    </article>
-                </div>
-                <p>Los manuales originales se encuentran en el índice institucional; aún no se han incorporado sus archivos individuales.</p>
-                <p class="detail-source">Referencia: <a href="https://istrfa.edu.pe/web/manuales" rel="noopener" target="_blank"> documentación institucional ↗ </a></p>
+            <section class="wrap manuals-section" aria-label="Manuales de uso de plataformas">
+                <aside class="manuals-sidebar">
+                    <h2><i class="fa-solid fa-layer-group" aria-hidden="true"></i> Plataformas</h2>
+                    <div class="manuals-menu" role="group" aria-label="Seleccionar plataforma">
+                        <button type="button" data-platform="campus" aria-pressed="true"><i class="fa-solid fa-graduation-cap"></i><span>Campus institucional</span><i class="fa-solid fa-angle-right"></i></button>
+                        <button type="button" data-platform="intranet" aria-pressed="false"><i class="fa-solid fa-desktop"></i><span>Intranet</span><i class="fa-solid fa-angle-right"></i></button>
+                        <button type="button" data-platform="biblioteca" aria-pressed="false"><i class="fa-solid fa-book-open"></i><span>Biblioteca virtual</span><i class="fa-solid fa-angle-right"></i></button>
+                        <button type="button" data-platform="bolsa" aria-pressed="false"><i class="fa-solid fa-briefcase"></i><span>Bolsa laboral</span><i class="fa-solid fa-angle-right"></i></button>
+                    </div>
+                </aside>
+                <article class="manuals-panel">
+                    <h2 id="manual-platform"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i> Campus institucional</h2>
+                    <div id="manual-roles" class="manuals-roles" role="group" aria-label="Seleccionar rol"></div>
+                    <p id="manual-description" aria-live="polite">Manual del rol docente</p>
+                    <div class="manuals-viewer">
+                        <div class="manuals-toolbar"><span><i class="fa-solid fa-book-open"></i> <span id="manual-label">Rol Docente</span></span><button id="manual-reload" type="button" title="Recargar visor"><i class="fa-solid fa-rotate-right"></i> Recargar</button><button id="manual-fullscreen" type="button"><i class="fa-solid fa-expand"></i> Ampliar</button></div>
+                        <iframe id="manual-frame" title="Manual del rol docente" src="https://drive.google.com/file/d/1tBdH_hkuwWpdfI4zbKRS2C8_yipsDl8E/preview" allow="fullscreen; autoplay" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                    </div>
+                    <p class="manuals-note" id="manual-note">Si el visor no carga, comprueba tu conexión y vuelve a intentarlo.</p>
+                    <noscript>Activa JavaScript para seleccionar los demás manuales.</noscript>
+                </article>
             </section>
         </main>
         <footer class="rfa-footer">
