@@ -118,6 +118,18 @@ p {
     margin: 12px 0;
 }
 
+.research-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px 24px;
+    margin-top: 16px;
+}
+
+.research-actions .textlink {
+    margin: 0;
+}
+
 .skip {
     position: absolute;
     left: 10px;
