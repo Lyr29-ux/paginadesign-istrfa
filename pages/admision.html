@@ -23,6 +23,7 @@
     <link rel="stylesheet" href="../css/asistente.css"/>
 <script defer src="../js/asistente.js"></script>
 <link rel="stylesheet" href="../css/footer-susana.css"/>
+    <link rel="stylesheet" href="../css/admision.css"/>
 </head>
     <body data-root="../">
         <a class="skip" href="#contenido">Saltar al contenido</a>
@@ -83,38 +84,35 @@
                 <div class="wrap">
                     <div class="crumb"><a href="../index.html"> Inicio </a> / Admisión / Admisión</div>
                     <span class="eyebrow">ADMISIÓN · IES RFA</span>
-                    <h1>Admisión</h1>
+                    <h1>Admisión <span class="adm-year">2026</span></h1>
                     <p>Información del proceso 2026, ya concluido. Próxima convocatoria por confirmar.</p>
                 </div>
                 <div aria-hidden="true" class="editorial-hero-photo"><img alt="" src="https://istrfa.edu.pe/web/admin/img/carreras/cei.jpg"/></div>
             </section>
-            <section class="wrap detail-section">
-                <div class="detail-grid">
-                    <article class="detail-card">
-                        <span class="eyebrow">IES RFA</span>
-                        <h3>Ordinario</h3>
-                        <p>Inscripción: S/ 275 en el proceso 2026.</p>
-                    </article>
-                    <article class="detail-card">
-                        <span class="eyebrow">IES RFA</span>
-                        <h3>Exonerado</h3>
-                        <p>Importes según modalidad: S/ 305 o S/ 370 para profesionales.</p>
-                    </article>
-                    <article class="detail-card">
-                        <span class="eyebrow">IES RFA</span>
-                        <h3>Examen 2026</h3>
-                        <p>26 de abril de 2026.</p>
-                    </article>
+            <section class="wrap adm-panel" aria-labelledby="adm-title">
+                <h2 id="adm-title" class="adm-heading">Información del proceso de admisión</h2>
+                <div class="adm-summary">
+                    <article class="adm-card adm-exam"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i><div><h3>Examen de admisión</h3><p><i class="fa-regular fa-calendar"></i> Domingo 26 de abril de 2026</p></div></article>
+                    <article class="adm-card adm-status"><i class="fa-solid fa-circle-check" aria-hidden="true"></i><h3>Estado del proceso</h3><span>Proceso concluido</span></article>
+                    <article class="adm-card"><i class="fa-solid fa-users" aria-hidden="true"></i><h3>Inscripción ordinaria</h3><p>19 de febrero al 24 de abril</p></article>
+                    <article class="adm-card"><i class="fa-solid fa-user-graduate" aria-hidden="true"></i><h3>Inscripción exonerada</h3><p>19 de febrero al 20 de marzo</p></article>
+                    <article class="adm-card"><i class="fa-solid fa-bullhorn" aria-hidden="true"></i><h3>Publicación de resultados</h3><p>26 de abril de 2026</p></article>
                 </div>
-                <h2>Documentación para postulantes ordinarios</h2>
-                <ul>
-                    <li>Certificado de secundaria o constancia de logros.</li>
-                    <li>Documento de identidad y dos fotografías tamaño carnet.</li>
-                    <li>Comprobante de tesorería, formulario y declaración jurada.</li>
-                    <li>Correo activo.</li>
-                </ul>
-                <p>Las modalidades exoneradas requieren acreditación específica. Las fechas e importes no se presentan como convocatoria vigente.</p>
-                <a class="btn yellow" href="contacto.html">Consultar próxima convocatoria</a>
+                <div class="adm-grid">
+                    <article class="adm-card adm-require" id="requisitos"><h2><i class="fa-regular fa-file-lines"></i> Requisitos para postulantes</h2><p>Modalidad ordinaria</p><ul><li>Certificado de secundaria o constancia de logros.</li><li>Documento de identidad y dos fotografías tamaño carnet.</li><li>Comprobante de tesorería, formulario y declaración jurada.</li><li>Correo activo.</li></ul><a class="adm-btn" href="#modalidades">Ver modalidades</a></article>
+                    <article class="adm-card" id="cronograma"><h2><i class="fa-regular fa-calendar-days"></i> Actividades y fechas del proceso</h2><div class="adm-table-wrap"><table><thead><tr><th scope="col">Actividades</th><th scope="col">Fechas (2026)</th></tr></thead><tbody><tr><td>Inscripciones de postulantes ordinarios</td><td>19 de febrero – 24 de abril</td></tr>
+<tr><td>Inscripciones de postulantes exonerados</td><td>19 de febrero – 20 de marzo</td></tr>
+<tr><td>Examen de selección para exonerados</td><td>25 de marzo</td></tr>
+<tr><td>Publicación de resultados de exonerados</td><td>25 de marzo</td></tr>
+<tr><td>Examen de admisión</td><td>26 de abril</td></tr>
+<tr><td>Publicación de resultados del examen de admisión</td><td>26 de abril</td></tr></tbody></table></div></article>
+                </div>
+                <aside class="adm-note"><i class="fa-solid fa-circle-info" aria-hidden="true"></i><div><strong>Nota importante:</strong> Los que cumplen servicio militar, licenciados de las Fuerzas Armadas, comités de autodefensa o comunidades nativas tienen derecho a un 50% de descuento en su inscripción como postulantes ordinarios, presentando constancia que los acredite como tal.</div></aside>
+                <div class="adm-actions"><a class="adm-btn" href="#cronograma"><i class="fa-regular fa-calendar"></i> Ver cronograma</a><a class="adm-btn adm-yellow" href="#modalidades"><i class="fa-solid fa-users"></i> Consultar modalidad</a><a class="adm-btn" href="#requisitos"><i class="fa-regular fa-file-lines"></i> Ver requisitos</a></div>
+                <section id="modalidades" class="adm-modalidades" aria-labelledby="adm-mod-title"><h2 id="adm-mod-title" class="adm-heading">Modalidades de postulación</h2><div class="adm-modes">
+                    <details class="adm-card"><summary><i class="fa-solid fa-users"></i> Postulante ordinario</summary><p>Inscripción en el proceso 2026: <strong>S/ 275</strong>.</p><p>Periodo: 19 de febrero al 24 de abril de 2026.</p><p>Examen: 26 de abril de 2026.</p><a class="adm-btn" href="#requisitos">Consultar documentación</a></details>
+                    <details class="adm-card"><summary><i class="fa-solid fa-user-graduate"></i> Postulante exonerado</summary><p>Importes del proceso 2026: <strong>S/ 305 o S/ 370 para profesionales</strong>, según modalidad.</p><p>Periodo: 19 de febrero al 20 de marzo de 2026.</p><p>Examen de selección: 25 de marzo de 2026.</p><p>Las modalidades exoneradas requieren acreditación específica.</p></details>
+                </div><p class="adm-history">Las fechas y los importes corresponden al proceso concluido de 2026. Próxima convocatoria por confirmar.</p><a class="adm-btn" href="contacto.html">Consultar próxima convocatoria</a></section>
             </section>
         </main>
         <footer class="rfa-footer">

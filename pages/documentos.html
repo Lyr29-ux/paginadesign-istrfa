@@ -21,6 +21,8 @@
     <link rel="stylesheet" href="../css/asistente.css"/>
 <script defer src="../js/asistente.js"></script>
 <link rel="stylesheet" href="../css/footer-susana.css"/>
+    <link rel="stylesheet" href="../css/documentos.css"/>
+    <script defer src="../js/documentos.js"></script>
 </head>
     <body data-root="../">
         <a class="skip" href="#contenido">Saltar al contenido</a>
@@ -85,19 +87,20 @@
                 </div>
                 <div aria-hidden="true" class="editorial-hero-photo"><img alt="" src="https://istrfa.edu.pe/web/admin/img/carreras/cei.jpg"/></div>
             </section>
-            <section class="wrap section">
-                <div class="filters">
-                    <label for="doc-search">Buscar documento</label>
-                    <input id="doc-search" type="search"/>
-                    <select aria-label="Año" id="doc-year">
-                        <option value="">Todos los años</option>
-                        <option>2019</option>
-                        <option>2024</option>
-                        <option>2025</option>
-                    </select>
+            <section class="wrap gestion-section">
+                <div class="gestion-filters">
+                    <label for="gestion-search">Buscar documento</label>
+                    <div class="gestion-input"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i><input id="gestion-search" type="search" placeholder="Escribe el nombre del documento..."/></div>
+                    <label for="gestion-year">Filtrar por año</label>
+                    <select id="gestion-year"><option value="">Todos los años</option></select>
                 </div>
-                <div aria-live="polite" class="service-list" id="doc-list"></div>
-                <p>Los enlaces conducen al índice oficial de documentos, donde se encuentran los PDF.</p>
+                <div id="gestion-list" class="gestion-grid" aria-live="polite"></div>
+                <p id="gestion-count" class="gestion-count" role="status"></p>
+                <dialog id="gestion-dialog" class="gestion-dialog">
+                    <div class="gestion-dialog-head"><h2 id="gestion-title"></h2><button id="gestion-close" type="button" aria-label="Cerrar visor">✕</button></div>
+                    <iframe id="gestion-frame" title="Visor del documento PDF"></iframe>
+                    <div class="gestion-dialog-foot"><a id="gestion-direct" target="_blank" rel="noopener noreferrer">Abrir PDF directamente si el visor no carga ↗</a></div>
+                </dialog>
             </section>
         </main>
         <footer class="rfa-footer">
