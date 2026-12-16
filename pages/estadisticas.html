@@ -23,6 +23,7 @@
     <link rel="stylesheet" href="../css/asistente.css"/>
 <script defer src="../js/asistente.js"></script>
 <link rel="stylesheet" href="../css/footer-susana.css"/>
+<link rel="stylesheet" href="../css/dashboard-susana.css">
 </head>
     <body data-root="../">
         <a class="skip" href="#contenido">Saltar al contenido</a>
@@ -88,32 +89,185 @@
                 </div>
                 <div aria-hidden="true" class="editorial-hero-photo"><img alt="" src="https://istrfa.edu.pe/web/admin/img/carreras/cei.jpg"/></div>
             </section>
-            <section class="wrap detail-section">
-                <div class="detail-grid">
-                    <article class="detail-card">
-                        <span class="eyebrow">IES RFA</span>
-                        <h3>459</h3>
-                        <p>Ingresantes 2026</p>
-                    </article>
-                    <article class="detail-card">
-                        <span class="eyebrow">IES RFA</span>
-                        <h3>1270</h3>
-                        <p>Matriculados 2026</p>
-                    </article>
-                    <article class="detail-card">
-                        <span class="eyebrow">IES RFA</span>
-                        <h3>422</h3>
-                        <p>Egresados 2025</p>
-                    </article>
-                    <article class="detail-card">
-                        <span class="eyebrow">IES RFA</span>
-                        <h3>154</h3>
-                        <p>Titulados 2025</p>
-                    </article>
+
+<!-- DASHBOARD ESTADÍSTICO - SUSANA -->
+
+<section class="rfa-dashboard" id="rfa-dashboard">
+
+    <div class="dashboard-contenedor">
+
+        <!-- INDICADORES PRINCIPALES -->
+
+        <div class="dashboard-kpis">
+
+            <article class="dashboard-kpi kpi-rojo">
+
+                <div class="kpi-icono">
+                    <i class="fa-solid fa-users"></i>
                 </div>
-                <h2>Evolución de indicadores</h2>
-                <div class="table-scroll" tabindex="0">
-                    <table class="detail-table">
+
+                <div class="kpi-info">
+                    <span>INGRESANTES 2026</span>
+                    <strong data-valor="459">459</strong>
+
+                    <small class="kpi-positivo">
+                        ↑ 1.1% respecto a 2025
+                    </small>
+                </div>
+
+            </article>
+
+            <article class="dashboard-kpi kpi-dorado">
+
+                <div class="kpi-icono">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                </div>
+
+                <div class="kpi-info">
+                    <span>MATRICULADOS 2026</span>
+                    <strong data-valor="1270">1270</strong>
+
+                    <small class="kpi-negativo">
+                        ↓ 8.2% respecto a 2025
+                    </small>
+                </div>
+
+            </article>
+
+            <article class="dashboard-kpi kpi-azul">
+
+                <div class="kpi-icono">
+                    <i class="fa-solid fa-user-graduate"></i>
+                </div>
+
+                <div class="kpi-info">
+                    <span>EGRESADOS 2025</span>
+                    <strong data-valor="422">422</strong>
+
+                    <small class="kpi-positivo">
+                        ↑ 5.8% respecto a 2024
+                    </small>
+                </div>
+
+            </article>
+
+            <article class="dashboard-kpi kpi-morado">
+
+                <div class="kpi-icono">
+                    <i class="fa-solid fa-scroll"></i>
+                </div>
+
+                <div class="kpi-info">
+                    <span>TITULADOS 2025</span>
+                    <strong data-valor="154">154</strong>
+
+                    <small class="kpi-negativo">
+                        ↓ 20.6% respecto a 2024
+                    </small>
+                </div>
+
+            </article>
+
+        </div>
+
+        <!-- GRÁFICOS ESTADÍSTICOS -->
+
+        <div class="dashboard-graficos">
+
+            <article class="dashboard-panel">
+
+                <div class="dashboard-panel-cabecera">
+
+                    <h2>
+                        <i class="fa-solid fa-chart-line"></i>
+                        Evolución académica
+                    </h2>
+
+                    <select id="filtroIndicador"
+                            aria-label="Seleccionar indicador">
+
+                        <option value="ingresantes">
+                            Ingresantes
+                        </option>
+
+                        <option value="matriculados">
+                            Matriculados
+                        </option>
+
+                        <option value="egresados">
+                            Egresados
+                        </option>
+
+                        <option value="titulados">
+                            Titulados
+                        </option>
+
+                    </select>
+
+                </div>
+
+                <p class="dashboard-descripcion">
+                    Comportamiento histórico 2020 - 2026
+                </p>
+
+                <div class="dashboard-canvas">
+
+                    <canvas id="graficoEvolucion"
+                            role="img"
+                            aria-label="Gráfico de evolución académica">
+                    </canvas>
+
+                </div>
+
+            </article>
+
+            <article class="dashboard-panel">
+
+                <div class="dashboard-panel-cabecera">
+
+                    <h2>
+                        <i class="fa-solid fa-chart-column"></i>
+                        Comparativo de indicadores
+                    </h2>
+
+                </div>
+
+                <p class="dashboard-descripcion">
+                    Últimos datos disponibles por indicador
+                </p>
+
+                <div class="dashboard-canvas">
+
+                    <canvas id="graficoComparativo"
+                            role="img"
+                            aria-label="Comparación de indicadores académicos">
+                    </canvas>
+
+                </div>
+
+            </article>
+
+        </div>
+
+        <!-- TABLA Y REPORTES -->
+
+        <div class="dashboard-inferior">
+
+            <article class="dashboard-panel dashboard-tabla">
+
+                <div class="dashboard-panel-cabecera">
+
+                    <h2>
+                        <i class="fa-solid fa-chart-simple"></i>
+                        Evolución de indicadores
+                    </h2>
+
+                </div>
+
+                <div class="dashboard-tabla-scroll">
+
+                    <table id="tablaEstadisticas">
+
                         <thead>
                             <tr>
                                 <th scope="col">Indicador</th>
@@ -126,9 +280,16 @@
                                 <th scope="col">2026</th>
                             </tr>
                         </thead>
+
                         <tbody>
+
                             <tr>
-                                <td>Ingresantes</td>
+                                <th scope="row">
+                                    <i class="fa-solid fa-users"
+                                       style="color:#d00024"></i>
+                                    Ingresantes
+                                </th>
+
                                 <td>550</td>
                                 <td>530</td>
                                 <td>547</td>
@@ -137,8 +298,14 @@
                                 <td>454</td>
                                 <td>459</td>
                             </tr>
+
                             <tr>
-                                <td>Matriculados</td>
+                                <th scope="row">
+                                    <i class="fa-solid fa-graduation-cap"
+                                       style="color:#c48c00"></i>
+                                    Matriculados
+                                </th>
+
                                 <td>1460</td>
                                 <td>1440</td>
                                 <td>1435</td>
@@ -147,8 +314,14 @@
                                 <td>1384</td>
                                 <td>1270</td>
                             </tr>
+
                             <tr>
-                                <td>Egresados</td>
+                                <th scope="row">
+                                    <i class="fa-solid fa-user-graduate"
+                                       style="color:#247bcd"></i>
+                                    Egresados
+                                </th>
+
                                 <td>287</td>
                                 <td>353</td>
                                 <td>327</td>
@@ -157,8 +330,14 @@
                                 <td>422</td>
                                 <td>—</td>
                             </tr>
+
                             <tr>
-                                <td>Titulados</td>
+                                <th scope="row">
+                                    <i class="fa-solid fa-scroll"
+                                       style="color:#8622b9"></i>
+                                    Titulados
+                                </th>
+
                                 <td>78</td>
                                 <td>73</td>
                                 <td>232</td>
@@ -167,11 +346,76 @@
                                 <td>154</td>
                                 <td>—</td>
                             </tr>
+
                         </tbody>
+
                     </table>
+
                 </div>
-                <p class="detail-source">Referencia: <a href="https://istrfa.edu.pe/web/estadisticas" rel="noopener" target="_blank"> documentación institucional ↗ </a></p>
-            </section>
+
+                <p class="dashboard-nota">
+                    — Datos no disponibles en la serie publicada.
+                </p>
+
+            </article>
+
+            <!-- REPORTES -->
+
+            <aside class="dashboard-reportes">
+
+                <div class="reportes-icono">
+
+                    <i class="fa-solid fa-file-lines"></i>
+
+                </div>
+
+                <h2>Reportes y documentos</h2>
+
+                <p>
+                    Consulta y descarga los indicadores
+                    académicos del IES RFA.
+                </p>
+
+                <button type="button"
+                        id="descargarPDF"
+                        class="reporte-boton reporte-amarillo">
+
+                    <i class="fa-solid fa-file-pdf"></i>
+
+                    Guardar reporte en PDF
+
+                </button>
+
+                <button type="button"
+                        id="descargarCSV"
+                        class="reporte-boton reporte-blanco">
+
+                    <i class="fa-solid fa-file-excel"></i>
+
+                    Descargar datos para Excel
+
+                </button>
+
+                <small>Serie histórica 2020 - 2026</small>
+
+            </aside>
+
+        </div>
+
+        <div class="dashboard-pie">
+
+            <i class="fa-solid fa-circle-info"></i>
+
+            Indicadores académicos del Instituto de Educación
+            Superior Público República Federal de Alemania.
+
+        </div>
+
+    </div>
+
+</section>
+
+
         </main>
         <footer class="rfa-footer">
 
@@ -442,5 +686,10 @@
 </footer>
         
         <button aria-label="Volver arriba" class="back">↑</button>
+        <!-- Librería de gráficos -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.9/dist/chart.umd.min.js"></script>
+
+<!-- Dashboard estadístico -->
+<script src="../js/dashboard-susana.js"></script>
     </body>
 </html>
